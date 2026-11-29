@@ -197,6 +197,12 @@ put('/plans/index.html', shell({title: '契約の形ごとの詳細', body: md(f
 put('/industries/index.html', shell({title: '業種メモ', body: md(fs.readFileSync(path.join(root, 'INDUSTRIES.md'), 'utf8')), crumbs: '<span>／</span><span>業種メモ</span>'}), '.html');
 putHtml('/show/index.html', path.join(root, 'exp/022_feedback_kit/show/index.html'));
 put('/patterns/index.html', shell({title: '型の判断', body: md(fs.readFileSync(path.join(root, 'PATTERNS.md'), 'utf8')), crumbs: '<span>／</span><span>型の判断</span>'}), '.html');
+// 調査記事（articles_lab/YYYY-MM-DD_slug/article.html → /a/<slug>/）
+const artRoot = path.join(root, 'articles_lab');
+if (fs.existsSync(artRoot)) for (const d of fs.readdirSync(artRoot)) {
+  const f = path.join(artRoot, d, 'article.html');
+  if (/^\d{4}-\d{2}-\d{2}_/.test(d) && fs.existsSync(f)) putHtml('/a/' + d.replace(/^\d{4}-\d{2}-\d{2}_/, '') + '/index.html', f);
+}
 put('/robots.txt', 'User-agent: *\nDisallow: /\n', '.txt');
 
 // ---------- Worker ----------
