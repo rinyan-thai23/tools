@@ -1,0 +1,22 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>{{TITLE}}</title>
+<style>
+:root{--bg:#fff;--fg:#1f2933;--mute:#667;--acc:#2a7;--box:#f3f7f5;--line:#dde}
+@media(prefers-color-scheme:dark){:root{--bg:#161a1d;--fg:#e8ecef;--mute:#9aa;--acc:#4c9;--box:#1f2528;--line:#334}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.85 system-ui,"Hiragino Sans","Noto Sans JP",sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 16px 80px}
+h1{font-size:1.6rem;line-height:1.4}h2{font-size:1.25rem;margin-top:2.4em;border-left:5px solid var(--acc);padding-left:10px}
+.who,.box{background:var(--box);border-radius:10px;padding:12px 16px}
+.mute{color:var(--mute);font-size:.9rem}
+svg{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border-bottom:1px solid var(--line);padding:6px;text-align:left}
+.cta{background:var(--acc);color:#fff;border-radius:12px;padding:18px;margin-top:40px}.cta a{color:#fff;font-weight:700}
+</style></head><body><main>
+<h1>{{TITLE}}</h1>
+<p class="who"><b>誰のための記事か</b><br>{{WHO}}</p>
+<h2>3分で読む結論</h2>{{CONCLUSIONS}}
+<h2>図で見る</h2>{{FIGURES}}
+<h2>場面で読む</h2>{{SCENES}}
+<h2>すぐ使えること</h2>{{ACTIONS}}
+<h2>方法・費用・限界</h2><div class="box mute">{{METHOD}}</div>
+<div class="cta">{{CTA}}</div>
+</main></body></html>
