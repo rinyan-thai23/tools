@@ -39,6 +39,7 @@
 | 021 | お店の総合診断書（002の強化版） | 見本完了 | https://lab.byokkit.com/c/021/ | https://lab.byokkit.com/c/021/lp/ |
 | 022 | 外の反応を取る準備（聞き取りキット） | 準備完了 | https://lab.byokkit.com/c/022/ | — |
 | 023 | 猫の自動トイレ：記事（飼い主向け）と開発前調査レポート（依頼主向け） | 見本完了 | https://lab.byokkit.com/c/023/ | 記事 https://lab.byokkit.com/c/023/lp/ ／ レポート https://lab.byokkit.com/c/023/report/ |
+| 024 | サウナ専業の出店前調査（依頼主向けレポート） | 見本完了 | https://lab.byokkit.com/c/024/ | レポート https://lab.byokkit.com/c/024/report/ |
 
 ## 特記
 - 000 の調査レポート：https://lab.byokkit.com/c/000/report/ （LPではなく簡易コンサルの見本）
