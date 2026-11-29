@@ -66,7 +66,7 @@ product_research/
 ## 8. 公開と記録
 1. `exp/NNN_<ジャンル>/` に README・data（数字のみ）・report を置く（番号は100番台。作る前に `ls exp` で重複確認。共有ファイルは小さく編集し、push前に `git pull --rebase origin main`）。
 2. `deploy/build-lab.mjs` の NAMES に追加 → `node build-lab.mjs` → `CLOUDFLARE_ACCOUNT_ID=04b402248ae5c56d6d24177a0f812040 CLOUDFLARE_API_TOKEN=proxy-injected npx --yes wrangler@4 deploy -c wrangler.lab.jsonc`。公開後は約25秒古い。確認は `?t=$RANDOM`。
-3. `INDEX.tsv`・`URLS.md`・`README.md` を更新。mainに直接commit/push（PRなし）。
+3. `INDEX.tsv`・`URLS.md`・`README.md` を更新。さらに `mcp/HOME.tsv`（date, group, title, for_who, url。タブ区切り）に1行足す（groupは「依頼主向けレポート」）。mainに直接commit/push（PRなし）。
 
 ## つまずきの記録（同じ失敗を避ける）
 - 「自動トイレ」検索には消耗品が混ざる。本体の絞り込みが必須。
