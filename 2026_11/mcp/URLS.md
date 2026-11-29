@@ -43,6 +43,7 @@
 | 023 | 猫の自動トイレ：記事（飼い主向け）と開発前調査レポート（依頼主向け） | 見本完了 | https://lab.byokkit.com/c/023/ | 記事 https://lab.byokkit.com/c/023/lp/ ／ レポート https://lab.byokkit.com/c/023/report/ |
 | 024 | 出店前の調査（サウナ専業／パデル・ピックルボール）依頼主向けレポート | 見本完了 | https://lab.byokkit.com/c/024/ | サウナ https://lab.byokkit.com/c/024/report/ ／ パデル・ピックルボール https://lab.byokkit.com/c/024/report/racket/ |
 | 400 | アフィリエイター週報 第1号：メンズ脱毛 | 見本完了 | https://lab.byokkit.com/c/400/ | レポート https://lab.byokkit.com/c/400/report/ |
+| 401 | アフィリエイター週報 第2号：入りやすさランキング | 見本完了 | https://lab.byokkit.com/c/401/ | レポート https://lab.byokkit.com/c/401/report/ |
 
 ## 特記
 - 000 の調査レポート：https://lab.byokkit.com/c/000/report/ （LPではなく簡易コンサルの見本）
