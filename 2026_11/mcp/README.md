@@ -72,3 +72,4 @@ cd deploy && CLOUDFLARE_ACCOUNT_ID=04b402248ae5c56d6d24177a0f812040 CLOUDFLARE_A
 
 ## 商品調査の仕組み
 - `product_research/`：Amazon口コミ起点の開発前調査レポートを、設定ファイル1枚で回す仕組み（手順は `product_research/PLAYBOOK.md`）。
+- `business_research/`：出店前・新規事業の調査レポート（A：不満の地図型／B：新ジャンル先行指標型）を、設定ファイル1枚で回す仕組み（手順は `business_research/PLAYBOOK.md`）。取得系は `--go` なしだと見積りだけで止まる。

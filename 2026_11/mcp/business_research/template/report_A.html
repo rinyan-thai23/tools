@@ -1,0 +1,48 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>{{TITLE}}（見本）</title>
+<style>{{CSS}}</style></head><body><main>
+<p class="note">市場調査レポート（見本）｜取得日 {{DATE}}｜対象：{{CITY}}の{{GENRE}}｜出典：Googleマップ</p>
+<h1>{{TITLE}}<br>「どの街が空いているか／先発の店は何で不満を持たれているか」</h1>
+<p>{{LEAD}}</p>
+<div class="k">{{KPIS}}</div>
+
+<h2>0. 3分で読む結論</h2>
+<div class="hl"><ol>{{CONCLUSIONS}}</ol></div>
+<p class="note">この調査で最終的に喜ぶ人：{{END_USER}}</p>
+
+<h2>1. 市場の大きさと評価の分布</h2>
+<ul>{{MARKET_BULLETS}}</ul>
+<p class="note">「{{GENRE}}」の定義：{{DEF_NOTE}}</p>
+
+<h2>2. 地図：どこに、どんな店があるか</h2>
+<div class="lg"><span><i style="background:#2f8a57"></i>★4.5以上</span><span><i style="background:#d08a1e"></i>★4.0〜4.4</span><span><i style="background:#b3372f"></i>★4.0未満</span><span>丸の大きさ＝口コミ数</span></div>
+{{MAP}}
+<p class="note">灰色の文字は目印です。{{MAP_NOTE}}</p>
+
+<h2>3. 区別の「空き具合」と「不満の溜まり具合」</h2>
+<p class="note">{{AREA_NOTE}} 並びは「10万人あたりの店数」が少ない順。</p>
+<div class="sc"><table><tr><th>区</th><th class="n">店数</th><th class="n">人口(概算)</th><th class="n">10万人あたり</th><th class="n">加重★</th><th class="n">★1〜2の割合</th><th class="n">口コミ数</th></tr>{{AREA_ROWS}}</table></div>
+<ul>{{AREA_BULLETS}}</ul>
+
+<h2>4. 先発の店は、何で不満を持たれているか</h2>
+<p>低評価（★1〜2）の本文{{THEME_TOTAL}}件を、言葉の数え上げで分類しました（1件に複数あれば重複して数えます）。</p>
+<div class="sc"><table><tr><th>不満の種類</th><th class="n">件数</th><th class="n">割合</th><th class="n">該当した店</th></tr>{{THEME_ROWS}}</table></div>
+<p class="note">言葉による機械的な分類のため、粗い数字です。<b>どの分類にも当たらなかった低評価が約{{UNCLASS}}%</b>あります。{{THEME_NOTE}}</p>
+<h3>低評価の「リアルな声」：場面で読む（本文は写さず、状況を言い換え）</h3>
+{{SCENES}}
+
+<h2>5. 要求仕様のたたき台（これから作る店が満たすべきこと）</h2>
+<p class="note">先発店の不満から逆算した、仮の仕様です。<span class="must">必須</span>＝外すと同じ不満が出る／<span class="should">推奨</span>／<span class="could">あると差がつく</span></p>
+<ul>{{SPEC}}</ul>
+
+<h2>6. 勝ち筋の仮説（3案）</h2>
+{{PLAYS}}
+<h3>やらないほうがよさそうなこと</h3>
+<ul>{{AVOID}}</ul>
+
+<h2>7. 出店前に、追加で確認すべき10項目</h2>
+<ol>{{CHECKS}}</ol>
+
+<h2>8. 調査の方法と限界</h2>
+<ul>{{METHOD}}</ul>
+<p class="note">実費：{{COST}}。納品物の想定：本レポート、生データ（店舗一覧・区別集計・不満の分類表のCSV）、30分の説明。</p>
+</main></body></html>

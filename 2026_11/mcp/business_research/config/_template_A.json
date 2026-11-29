@@ -1,0 +1,17 @@
+{
+  "slug": "ジャンル名_都市名（例：sauna_osaka）",
+  "type": "A",
+  "label_ja": "ジャンル名（都市）",
+  "genre_ja": "ジャンル名",
+  "city_ja": "大阪中心（半径20km）",
+  "exp_dir": "exp/2xx_名前",
+  "who": {"client": "誰が依頼するか（例：出店を考える会社）", "decides": "明日、何を決めるか（参入するか／どこに出すか／何を外さないか）", "end_user": "最終的に喜ぶ人（その店の客）"},
+  "area": {"center": [34.69, 135.50], "radius_km": 20, "location_code": 2392, "language_code": "ja"},
+  "list": {"categories": ["英語のカテゴリID（categories.mjs で引く）"], "min_votes": 1, "chunk": 250, "max": 500, "expected_total": 300, "country": "JP"},
+  "define": {"include_categories": ["主カテゴリ（英語表示名）"], "title_regex": "店名に必須の語", "exclude_category_regex": "混ざる別業態の主カテゴリ", "exclude_title_regex": null, "include_cids": [], "exclude_cids": {}, "expect_count": null, "note": "対象の定義を一文で（レポートにそのまま出る）"},
+  "areas": [{"key": "Kita", "label": "北区", "pop": 0, "aliases": []}],
+  "area_note": "人口は記憶の概算（依頼時に要確認）。昼間人口が大きい都心は過大に出る。",
+  "map": {"lng": [135.3, 135.7], "lat": [34.55, 34.85], "width": 720, "aria": "分布地図", "labels": [["梅田", 34.705, 135.498]]},
+  "reviews": {"min_votes": 20, "plans": [{"sort": "lowest_rating", "depth": 20}, {"sort": "highest_rating", "depth": 10}]},
+  "themes": [{"k": "不満の種類（例：清掃・衛生）", "words": ["数え上げに使う語"]}]
+}
