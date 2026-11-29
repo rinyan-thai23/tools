@@ -69,3 +69,6 @@ node deploy/build-lab.mjs
 cd deploy && CLOUDFLARE_ACCOUNT_ID=04b402248ae5c56d6d24177a0f812040 CLOUDFLARE_API_TOKEN=proxy-injected npx wrangler@4 deploy -c wrangler.lab.jsonc
 ```
 - 仕組み：`deploy/build-lab.mjs` が README・INDEX・PATTERNS・各 `exp/NNN_*` を読んで、静的ページを作り、1つのWorkerに埋め込む（既存の `dfs-tools` とは別のWorker）
+
+## 商品調査の仕組み
+- `product_research/`：Amazon口コミ起点の開発前調査レポートを、設定ファイル1枚で回す仕組み（手順は `product_research/PLAYBOOK.md`）。

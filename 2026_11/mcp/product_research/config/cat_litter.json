@@ -1,0 +1,147 @@
+{
+ "slug": "cat_litter",
+ "label_ja": "猫の自動トイレ",
+ "who": {
+  "client": "これから自動猫トイレを作る（または作り直す）会社",
+  "decisions": [
+   "参入するか",
+   "何を作るか",
+   "何を外してはいけないか"
+  ],
+  "end_user": "猫を飼っていて、トイレの世話を減らしたい人"
+ },
+ "search": {
+  "keyword": "猫 自動トイレ",
+  "location_code": 2392,
+  "language_code": "ja_JP",
+  "depth": 100
+ },
+ "body": {
+  "must_all": [
+   "自動",
+   "トイレ"
+  ],
+  "must_any": [],
+  "exclude": [
+   "半自動",
+   "クリスタル状"
+  ],
+  "min_price": 10000,
+  "note": "価格1万円以上でほぼ消耗品は落ちる。半自動・砂セットは本体ではないので除外"
+ },
+ "price_bands": [
+  20000,
+  30000,
+  40000,
+  50000,
+  80000
+ ],
+ "brands": [
+  {
+   "name": "Neakasa",
+   "patterns": [
+    "neakasa"
+   ]
+  },
+  {
+   "name": "PETKIT",
+   "patterns": [
+    "petkit",
+    "ペットキット"
+   ]
+  },
+  {
+   "name": "PetSnowy",
+   "patterns": [
+    "petsnowy"
+   ]
+  },
+  {
+   "name": "HHOLOVE",
+   "patterns": [
+    "hholove"
+   ]
+  },
+  {
+   "name": "FEELNEEDY",
+   "patterns": [
+    "feelneedy"
+   ]
+  },
+  {
+   "name": "Litter-Robot",
+   "patterns": [
+    "litter-robot",
+    "リッターロボット"
+   ]
+  },
+  {
+   "name": "Garvee",
+   "patterns": [
+    "garvee",
+    "ガービー"
+   ]
+  },
+  {
+   "name": "UBPET",
+   "patterns": [
+    "ubpet"
+   ]
+  },
+  {
+   "name": "CATLINK/OFT",
+   "patterns": [
+    "catlink",
+    "【oft】"
+   ]
+  }
+ ],
+ "consumable_words": [
+  "ゴミ袋",
+  "ごみ袋",
+  "猫砂",
+  "消臭",
+  "交換用",
+  "マット"
+ ],
+ "top_n": 10,
+ "volume_keywords": [
+  "猫 自動トイレ",
+  "自動 猫トイレ",
+  "全自動 猫トイレ",
+  "猫トイレ 自動",
+  "猫 トイレ 自動 おすすめ",
+  "自動猫トイレ 比較",
+  "猫 自動トイレ 臭い",
+  "自動猫トイレ 砂 飛び散り",
+  "猫 自動トイレ 故障",
+  "自動猫トイレ 後悔",
+  "猫 トイレ 臭い 対策",
+  "猫砂 おすすめ",
+  "猫 自動トイレ ゴミ袋",
+  "リッターロボット",
+  "ペットキット 自動トイレ",
+  "ネアカサ"
+ ],
+ "reviews": {
+  "summary_top_n": 10,
+  "critical_products": 5,
+  "critical_max": 10
+ },
+ "reproduce_from": "exp/023_cat_litter_genre_test/data/cat_litter_raw.json",
+ "expect": {
+  "body_count": 61,
+  "bands": {
+   "~2万": 8,
+   "2~3万": 27,
+   "3~4万": 7,
+   "4~5万": 11,
+   "5~8万": 6,
+   "8万~": 2
+  }
+ },
+ "legacy_body": {
+  "note": "023のレポートは除外語なしで61商品。うち半自動・砂セットが混ざっていた（再現確認用）",
+  "exclude": []
+ }
+}

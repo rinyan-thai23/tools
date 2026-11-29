@@ -1,0 +1,571 @@
+{
+ "genre": "cat_litter",
+ "legacy": true,
+ "search_total": 104,
+ "unique": 95,
+ "body_count": 61,
+ "dropped": {
+  "dup": 9,
+  "no_price": 0,
+  "below_min": 32,
+  "missing_must": 2,
+  "excluded": 0
+ },
+ "body_with_bought": 10,
+ "rating_median": 4,
+ "price_median": 28624,
+ "bands": {
+  "~2万": {
+   "n": 8,
+   "votes": 71,
+   "wavg": 3.36
+  },
+  "2~3万": {
+   "n": 27,
+   "votes": 2040,
+   "wavg": 3.96
+  },
+  "3~4万": {
+   "n": 7,
+   "votes": 847,
+   "wavg": 4.01
+  },
+  "4~5万": {
+   "n": 11,
+   "votes": 7661,
+   "wavg": 3.87
+  },
+  "5~8万": {
+   "n": 6,
+   "votes": 797,
+   "wavg": 4.18
+  },
+  "8万~": {
+   "n": 2,
+   "votes": 289,
+   "wavg": 4.41
+  }
+ },
+ "brands": [
+  {
+   "name": "Neakasa",
+   "n": 3,
+   "votes": 4422,
+   "wavg": 3.84
+  },
+  {
+   "name": "PETKIT",
+   "n": 7,
+   "votes": 3672,
+   "wavg": 3.9
+  },
+  {
+   "name": "FEELNEEDY",
+   "n": 2,
+   "votes": 1057,
+   "wavg": 3.87
+  },
+  {
+   "name": "その他",
+   "n": 33,
+   "votes": 745,
+   "wavg": 3.92
+  },
+  {
+   "name": "PetSnowy",
+   "n": 1,
+   "votes": 744,
+   "wavg": 4.2
+  },
+  {
+   "name": "HHOLOVE",
+   "n": 5,
+   "votes": 558,
+   "wavg": 4.28
+  },
+  {
+   "name": "Litter-Robot",
+   "n": 1,
+   "votes": 283,
+   "wavg": 4.4
+  },
+  {
+   "name": "UBPET",
+   "n": 3,
+   "votes": 106,
+   "wavg": 3.61
+  },
+  {
+   "name": "CATLINK/OFT",
+   "n": 2,
+   "votes": 89,
+   "wavg": 4.28
+  },
+  {
+   "name": "Garvee",
+   "n": 4,
+   "votes": 29,
+   "wavg": 4.05
+  }
+ ],
+ "top_share_of_votes": [
+  {
+   "name": "Neakasa",
+   "share": 0.38
+  },
+  {
+   "name": "PETKIT",
+   "share": 0.31
+  }
+ ],
+ "top": [
+  {
+   "asin": "B0GK8S1G6N",
+   "title": "Neakasa M1 Plus 全自動猫トイレ 【360°安 全センシング・オープントップ設計】2年保証",
+   "price": 41797,
+   "rating": 3.8,
+   "votes": 3968,
+   "bought": null,
+   "best": false,
+   "choice": false
+  },
+  {
+   "asin": "B0DHVQRLTD",
+   "title": "PETKIT 猫 トイレ 自動トイレ オシッコが漏れない アップグレードしたシリンダ スマホ管理 センサー付き 飛散防止 自動清掃 定期清掃 掃除簡単 お留守番 専用APP IOS/Android対応 日本語説明書付き 76L の大容量 自動トイレ PURE MAX2 P9902",
+   "price": 45340,
+   "rating": 3.9,
+   "votes": 3187,
+   "bought": 100,
+   "best": false,
+   "choice": false
+  },
+  {
+   "asin": "B0F4KN485Y",
+   "title": "猫自動トイレ 大型 自動清掃 臭いが漏れにくい スマホ管理 猫トイレ FEELNEEDY 定期清掃 センサー搭載 お留守番対策 多頭飼い対応 組み立て簡単APP遠隔操作 IOS/Android対応 大容量 自動トイレ日本語説明書付き S20-A",
+   "price": 26625,
+   "rating": 3.9,
+   "votes": 748,
+   "bought": 50,
+   "best": false,
+   "choice": false
+  },
+  {
+   "asin": "B0CQYJG8SB",
+   "title": "PetSnowy 猫 自動トイレ【毎日のゴミ捨てから解放】自動梱包 多頭飼い 大型猫対応 光触媒三重消臭 尿漏れ防止 臭わない 挟み込み防止 安全センサー 70L大容量 アプリ遠隔操作 マンション/お留守番対策 猫トイレ 本体 日本語サポート PS001",
+   "price": 54380,
+   "rating": 4.2,
+   "votes": 744,
+   "bought": 50,
+   "best": false,
+   "choice": false
+  },
+  {
+   "asin": "B0HC6PMGL3",
+   "title": "全自動猫トイレ 猫自動トイレ 猫トイレ 自動 with APP連携・スマホ管理・静音モーター・安全センサー搭載 90L大容量・8Lゴミ収納・多頭飼い対応・自動掃除で毎日の猫砂掃除を軽減 留守番猫にも （ホワイト）",
+   "price": 32399,
+   "rating": 4,
+   "votes": 375,
+   "bought": null,
+   "best": false,
+   "choice": false
+  },
+  {
+   "asin": "B0FKGF6583",
+   "title": "Neakasa M1 Plus Lite 全自動猫トイレ｜オープン設計 自動清掃｜大容量・アプリ管理｜密閉消臭・静音設計｜多頭飼い対応",
+   "price": 34067,
+   "rating": 4.1,
+   "votes": 348,
+   "bought": null,
+   "best": false,
+   "choice": false
+  },
+  {
+   "asin": "B0FXMH4CQL",
+   "title": "PETKIT 猫 トイレ 自動トイレ ゆるい便が検知 スマホ管理 センサー付き 飛散防止 自動清掃 定期清掃 掃除簡単 お留守番 専用APP IOS/Android対応 日本語説明書付き PUROBOT CRYSTAL DUO",
+   "price": 21838,
+   "rating": 3.9,
+   "votes": 322,
+   "bought": null,
+   "best": false,
+   "choice": false
+  },
+  {
+   "asin": "B0GF89TPFY",
+   "title": "FEELNEEDY 猫 自動トイレ オープンタイプ 広々出入り自由 大型 臭いが漏れにくい スマホ管理 全自動 お留守番対策 センサー搭載 大容量10Lゴミボックス 省エネ 静音デザイン 多猫家庭対応 組み立て簡単 IOS/Android対応 日本語説明書 4075B",
+   "price": 26311,
+   "rating": 3.8,
+   "votes": 309,
+   "bought": 50,
+   "best": false,
+   "choice": false
+  },
+  {
+   "asin": "B0H2FT6X2M",
+   "title": "Litter-Robot 4（リッターロボット4）自動猫トイレ セルフクリーニング アプリ連携 健康管理 消臭 多頭飼い対応 ホワイト",
+   "price": 133000,
+   "rating": 4.4,
+   "votes": 283,
+   "bought": null,
+   "best": false,
+   "choice": false
+  },
+  {
+   "asin": "B0HGPXX6VJ",
+   "title": "HHOLOVE L1 猫 自動トイレ【毎日の猫砂掃除をもっとラクに】オープントップ 全自動猫トイレ 自動清掃 9L大容量ダストボックス 挟み込み防止 安全センサー アプリ遠隔操作 静音設計 ニオイ対策 1.5～8kgの猫対応 日本語サポート アプリ専門スタッフ対応",
+   "price": 26982,
+   "rating": 4.3,
+   "votes": 198,
+   "bought": null,
+   "best": false,
+   "choice": false
+  }
+ ],
+ "consumables": [
+  {
+   "asin": "B0H2Q6HN4P",
+   "title": "ニャッタ! 猫砂 ねこがよろこぶ猫砂 鉱物系 5L x 4袋入り 固まる ベントナイト 鉱物 自動トイレ",
+   "price": 3582,
+   "rating": 4.3,
+   "votes": 86,
+   "bought": 1000
+  },
+  {
+   "asin": "B0DT4441T9",
+   "title": "ごみ袋 猫 自動トイレ 交換用 60枚 72×40cm 多くの引き出し式トイレ対応 厚手 破れにくい TOTOSHASH",
+   "price": 1499,
+   "rating": 4.3,
+   "votes": 186,
+   "bought": 300
+  },
+  {
+   "asin": "B0DFWG5ZP7",
+   "title": "PetSnowy 猫砂 天然ベントナイト使用 鉱物 少量でしっかり固まる 消臭アップ 抗菌 砂ぼこりが舞いにくい システ",
+   "price": 5980,
+   "rating": 3.9,
+   "votes": 58,
+   "bought": 300
+  },
+  {
+   "asin": "B0CXT3XH6Z",
+   "title": "Neakasa M1 全自動猫トイレ専用ゴミ袋 2ロール 30枚入 69*33cm防臭・厚手タイプ 多機種対応 毎日のお",
+   "price": 2076,
+   "rating": 4.1,
+   "votes": 633,
+   "bought": 200
+  },
+  {
+   "asin": "B0F2H8H4TV",
+   "title": "ニャンとも清潔トイレ 猫 トイレ ドームタイプ ホワイト&ライトグレー 本体セット 約3ヵ月分 消臭特化 猫砂・シート付",
+   "price": 2788,
+   "rating": 4.4,
+   "votes": 121,
+   "bought": 200
+  },
+  {
+   "asin": "B0GSV4M6R5",
+   "title": "[PETKIT(ペットキット)] 全自動猫トイレ(PKT-P99042)専用ゴミ袋３本セット(計60枚) 【 日本正規品",
+   "price": 2224,
+   "rating": 4,
+   "votes": 2,
+   "bought": 200
+  },
+  {
+   "asin": "B0DLP26QXW",
+   "title": "PETKIT自動トイレMAX専用消臭剤2.0",
+   "price": 2980,
+   "rating": 3.9,
+   "votes": 50,
+   "bought": 200
+  },
+  {
+   "asin": "B08XVZ1F4H",
+   "title": "PETKIT 自動トイレ 交換用 (ゴミ袋20枚1パック)",
+   "price": 1000,
+   "rating": 4.4,
+   "votes": 400,
+   "bought": 200
+  },
+  {
+   "asin": "B0GDXLCLFQ",
+   "title": "猫 自動トイレ 袋100 枚入全自動引き出し式猫トイレ対応 厚手耐久 交換用ごみ袋 64×40cm",
+   "price": 1999,
+   "rating": 4.4,
+   "votes": 22,
+   "bought": 100
+  },
+  {
+   "asin": "B0FJD78B8X",
+   "title": "自動猫トイレ用ゴミ袋 69×33cm 猫砂袋 自動猫トイレ ゴミ袋 引きひも付き 厚手 防臭 破れにくい 多機種対応 3",
+   "price": 1540,
+   "rating": 4.5,
+   "votes": 25,
+   "bought": 100
+  },
+  {
+   "asin": "B0D7BL17CB",
+   "title": "by Amazon 上から猫トイレ システムトイレタイプ お試しセット (消臭シート5枚、消臭サンド2L付き)",
+   "price": 4708,
+   "rating": 4.2,
+   "votes": 169,
+   "bought": 100
+  },
+  {
+   "asin": "B0FG2SHNQM",
+   "title": "PetSnowy 猫 自動トイレ専用猫砂ソフトクッション1枚入り (ホワイト)",
+   "price": 3750,
+   "rating": 3.4,
+   "votes": 51,
+   "bought": 50
+  },
+  {
+   "asin": "B0GVZHQH48",
+   "title": "ごみ袋 猫 自動トイレ 交換用 多くの自動猫トイレに対応 巾着タイプ 75枚 45×50cm 15枚×5ロール 厚手 ホ",
+   "price": 1999,
+   "rating": 3.9,
+   "votes": 7,
+   "bought": 50
+  },
+  {
+   "asin": "B0GSTLYXRS",
+   "title": "[PETKIT(ペットキット)] 猫用自動トイレ専用 交換用消臭剤 12個セット (対応機種：P9902/P9902-B",
+   "price": 9218,
+   "rating": null,
+   "votes": 0,
+   "bought": 50
+  },
+  {
+   "asin": "B0H1LZHMDF",
+   "title": "シービージャパン 猫砂入れ 収納 補充 透明 ハンドル付き 猫トイレ用品 猫砂ストッカー bubun",
+   "price": 1402,
+   "rating": 4.2,
+   "votes": 35,
+   "bought": 50
+  }
+ ],
+ "search": [
+  {
+   "kw": "猫 自動トイレ",
+   "latest": [
+    2026,
+    10,
+    9900
+   ],
+   "first": [
+    2025,
+    11,
+    8100
+   ],
+   "min": 5400,
+   "max": 9900,
+   "cpc": 0.77
+  },
+  {
+   "kw": "自動 猫トイレ",
+   "latest": [
+    2026,
+    10,
+    1900
+   ],
+   "first": [
+    2025,
+    11,
+    1600
+   ],
+   "min": 1300,
+   "max": 1900,
+   "cpc": 0.66
+  },
+  {
+   "kw": "全自動 猫トイレ",
+   "latest": [
+    2026,
+    10,
+    1000
+   ],
+   "first": [
+    2025,
+    11,
+    1300
+   ],
+   "min": 880,
+   "max": 1300,
+   "cpc": 0.55
+  },
+  {
+   "kw": "猫トイレ 自動",
+   "latest": [
+    2026,
+    10,
+    12100
+   ],
+   "first": [
+    2025,
+    11,
+    9900
+   ],
+   "min": 8100,
+   "max": 12100,
+   "cpc": 0.59
+  },
+  {
+   "kw": "猫 トイレ 自動 おすすめ",
+   "latest": [
+    2026,
+    10,
+    1300
+   ],
+   "first": [
+    2025,
+    11,
+    1300
+   ],
+   "min": 1000,
+   "max": 1600,
+   "cpc": 0.66
+  },
+  {
+   "kw": "自動猫トイレ 比較",
+   "latest": [
+    2026,
+    10,
+    10
+   ],
+   "first": [
+    2025,
+    11,
+    20
+   ],
+   "min": 10,
+   "max": 20,
+   "cpc": 0.42
+  },
+  {
+   "kw": "猫 自動トイレ 臭い",
+   "latest": [
+    2026,
+    10,
+    110
+   ],
+   "first": [
+    2025,
+    11,
+    90
+   ],
+   "min": 50,
+   "max": 110,
+   "cpc": 2.55
+  },
+  {
+   "kw": "自動猫トイレ 砂 飛び散り",
+   "latest": null,
+   "first": null,
+   "min": null,
+   "max": null,
+   "cpc": null
+  },
+  {
+   "kw": "猫 自動トイレ 故障",
+   "latest": null,
+   "first": null,
+   "min": null,
+   "max": null,
+   "cpc": null
+  },
+  {
+   "kw": "自動猫トイレ 後悔",
+   "latest": null,
+   "first": null,
+   "min": null,
+   "max": null,
+   "cpc": null
+  },
+  {
+   "kw": "猫 トイレ 臭い 対策",
+   "latest": [
+    2026,
+    10,
+    390
+   ],
+   "first": [
+    2025,
+    11,
+    210
+   ],
+   "min": 210,
+   "max": 880,
+   "cpc": 0.39
+  },
+  {
+   "kw": "猫砂 おすすめ",
+   "latest": [
+    2026,
+    10,
+    8100
+   ],
+   "first": [
+    2025,
+    11,
+    6600
+   ],
+   "min": 5400,
+   "max": 8100,
+   "cpc": 0.25
+  },
+  {
+   "kw": "猫 自動トイレ ゴミ袋",
+   "latest": null,
+   "first": null,
+   "min": null,
+   "max": null,
+   "cpc": null
+  },
+  {
+   "kw": "リッターロボット",
+   "latest": [
+    2026,
+    10,
+    90
+   ],
+   "first": [
+    2025,
+    11,
+    50
+   ],
+   "min": 50,
+   "max": 140,
+   "cpc": 1.77
+  },
+  {
+   "kw": "ペットキット 自動トイレ",
+   "latest": [
+    2026,
+    10,
+    880
+   ],
+   "first": [
+    2025,
+    11,
+    390
+   ],
+   "min": 390,
+   "max": 1000,
+   "cpc": 0.44
+  },
+  {
+   "kw": "ネアカサ",
+   "latest": [
+    2026,
+    10,
+    140
+   ],
+   "first": [
+    2025,
+    11,
+    210
+   ],
+   "min": 140,
+   "max": 210,
+   "cpc": 1.13
+  }
+ ]
+}

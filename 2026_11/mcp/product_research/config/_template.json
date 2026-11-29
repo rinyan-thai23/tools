@@ -1,0 +1,22 @@
+{
+  "slug": "genre_slug",
+  "label_ja": "ジャンル名",
+  "who": {
+    "client": "これからこの商品を作る（作り直す）会社",
+    "decisions": ["参入するか", "何を作るか", "何を外してはいけないか"],
+    "end_user": "この商品を使う人（なぜ喜ぶかを書く）"
+  },
+  "search": {"keyword": "検索語", "location_code": 2392, "language_code": "ja_JP", "depth": 100},
+  "body": {
+    "must_all": ["タイトルに必須の語"],
+    "must_any": [],
+    "exclude": ["本体でないものの語（袋・替え・ケース・シート など）"],
+    "min_price": 5000
+  },
+  "price_bands": [5000, 10000, 20000, 40000],
+  "brands": [{"name": "ブランド名", "patterns": ["タイトルに出る表記（小文字でも可）"]}],
+  "consumable_words": ["替え", "交換用", "フィルター"],
+  "top_n": 10,
+  "volume_keywords": ["検索語1", "検索語2"],
+  "reviews": {"summary_top_n": 10, "critical_products": 5, "critical_max": 10}
+}

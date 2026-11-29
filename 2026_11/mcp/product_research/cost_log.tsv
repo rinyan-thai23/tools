@@ -1,0 +1,6 @@
+date	genre	step	service	est_usd	actual_usd	diff_usd	note
+2026-11-28	cat_litter	probe(023)	dataforseo		0.0153				過去の記録（023 README より。見積りは当時なし）
+2026-11-28	cat_litter	probe(023)	apify		0.0050				過去の記録（023 README より）
+2026-11-28	cat_litter	article(023)	apify		0.3100				過去の記録：要約10商品＋低評価1商品。見込みより高かった
+2026-11-29	cat_litter	report(023)	dataforseo		0.0900				過去の記録：検索回数16語
+2026-11-29	cat_litter	report(023)	apify		0.1800				過去の記録：低評価5商品×10件
