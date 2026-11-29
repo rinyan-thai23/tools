@@ -64,7 +64,7 @@ product_research/
 - 実名の商品は「口コミでこう言われている」と**出典を明記**し、品質を断定しない。口コミ本文は保存せず、場面の言い換えだけ載せる。
 
 ## 8. 公開と記録
-1. `exp/NNN_<ジャンル>/` に README・data（数字のみ）・report を置く（番号は024〜）。
+1. `exp/NNN_<ジャンル>/` に README・data（数字のみ）・report を置く（番号は100番台。作る前に `ls exp` で重複確認。共有ファイルは小さく編集し、push前に `git pull --rebase origin main`）。
 2. `deploy/build-lab.mjs` の NAMES に追加 → `node build-lab.mjs` → `CLOUDFLARE_ACCOUNT_ID=04b402248ae5c56d6d24177a0f812040 CLOUDFLARE_API_TOKEN=proxy-injected npx --yes wrangler@4 deploy -c wrangler.lab.jsonc`。公開後は約25秒古い。確認は `?t=$RANDOM`。
 3. `INDEX.tsv`・`URLS.md`・`README.md` を更新。mainに直接commit/push（PRなし）。
 
