@@ -78,7 +78,7 @@ th{background:var(--accent-soft);white-space:nowrap}tr:last-child td{border-bott
 const FONT = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap">';
 function shell({title, body, crumbs = ''}) {
   return `<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">${NOINDEX}<title>${esc(title)}</title>${FONT}<style>${CSS}</style></head><body>
-<nav class="top"><a href="/"><b>MCP実験室</b></a>${crumbs}<span class="sp"></span><a href="/show/">見せる用</a><a href="/ideas/">アイデア帳</a><a href="/plans/">契約の形</a><a href="/industries/">業種メモ</a><a href="/patterns/">型の判断</a><a href="/about/">進め方</a><span class="tag">社内用・検索に出しません</span></nav>
+<nav class="top"><a href="/"><b>調査ラボ</b></a>${crumbs}<span class="sp"></span><a href="/all/">台帳</a><a href="/notes/">資料</a><span class="tag">社内用・検索に出しません</span></nav>
 <main>${body}</main></body></html>`;
 }
 const md = s => marked.parse(s, {gfm: true}).replace(/<table>/g, '<div class="tw"><table>').replace(/<\/table>/g, '</table></div>');
@@ -169,7 +169,28 @@ const indexBody = `
  <li><a href="/c/000/"><b>000 ドメイン診断</b></a>：最初の実験。簡易コンサルとして通用した例</li>
  <li><a href="/about/"><b>進め方</b></a>：100本から10本を選ぶ決まりと、採用の基準</li>
 </ol>`;
-put('/index.html', shell({title: 'MCP実験室', body: indexBody}), '.html');
+put('/all/index.html', shell({title: '全案の台帳', body: indexBody, crumbs: '<span>／</span><span>台帳</span>'}), '.html');
+// ---------- 新しいトップ（HOME.tsv から。成果物だけを見せる） ----------
+const homeRows = fs.readFileSync(path.join(root, 'HOME.tsv'), 'utf8').trim().split('\n').slice(1).map(l => l.split('\t')).filter(r => r[2]).map(r => ({date: r[0], group: r[1], title: r[2], who: r[3], url: r[4]}));
+const groups = [...new Set(homeRows.map(r => r.group))];
+const homeCards = groups.map(g => `<h2>${esc(g)}</h2><div class="hc">${homeRows.filter(r => r.group === g).sort((a, b) => b.date.localeCompare(a.date)).map(r => `<a class="hcard" href="${esc(r.url)}"><b>${esc(r.title)}</b><span>${esc(r.who)}</span><small>${esc(r.date)}</small></a>`).join('')}</div>`).join('');
+const homeBody = `<style>.hc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}.hcard{display:block;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--fg)}.hcard b{display:block;font-size:1.05rem;line-height:1.5;margin-bottom:4px;color:var(--accent)}.hcard span{display:block;font-size:.9rem;color:var(--fg)}.hcard small{color:var(--muted)}.hcard:active{background:var(--accent-soft)}.dp{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:8px 0}.dp div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.88rem}.dp b{display:block;margin-bottom:2px}</style>
+<h1>調査ラボ</h1>
+<p>お店や商品の「調べもの」を、DataForSEOのデータで作る場所です。いま見せられるものだけを並べています。<span style="color:var(--muted)">（社内用・検索には出ません）</span></p>
+${homeCards}
+<h2>動いている部署</h2>
+<div class="dp"><div><b>商品調査部署</b>Amazonの口コミから、商品を作る会社向けの調査</div><div><b>事業調査部署</b>地図データから、出店・新規事業の調査</div><div><b>調査記事量産部署</b>1日1本の調査記事。LPへのリードマグネット</div></div>
+<p style="margin-top:28px;font-size:.9rem"><a href="/all/">全案の台帳</a> ／ <a href="/notes/">資料（アイデア帳・業種メモ・型の判断・進め方）</a></p>`;
+put('/index.html', shell({title: '調査ラボ', body: homeBody}), '.html');
+const notesBody = `<h1>資料</h1><p>これまでの考えごとと記録です。トップにはない、細かい資料がここにあります。</p><ul>
+<li><a href="/all/"><b>全案の台帳</b></a>：試した25案の一覧（誰のため・何を解決・費用・状態）</li>
+<li><a href="/ideas/"><b>アイデア帳</b></a>：需要から考えた案と、毎回の「強引チェック」</li>
+<li><a href="/plans/"><b>契約の形ごとの詳細</b></a>：スポット／月極／その他と、没アイデア</li>
+<li><a href="/industries/"><b>業種メモ</b></a>：業種ごとの取れる率の実測</li>
+<li><a href="/patterns/"><b>型の判断</b></a>：成り立つ型・成り立たない型</li>
+<li><a href="/about/"><b>進め方</b></a>：この実験室のやり方と基準</li>
+<li><a href="/show/"><b>見せる用</b></a>：外の反応を取るためのページ</li></ul>`;
+put('/notes/index.html', shell({title: '資料', body: notesBody, crumbs: '<span>／</span><span>資料</span>'}), '.html');
 put('/about/index.html', shell({title: '進め方', body: md(fs.readFileSync(path.join(root, 'README.md'), 'utf8')), crumbs: '<span>／</span><span>進め方</span>'}), '.html');
 put('/ideas/index.html', shell({title: 'アイデア帳', body: md(fs.readFileSync(path.join(root, 'IDEAS.md'), 'utf8')), crumbs: '<span>／</span><span>アイデア帳</span>'}), '.html');
 put('/plans/index.html', shell({title: '契約の形ごとの詳細', body: md(fs.readFileSync(path.join(root, 'PLANS.md'), 'utf8')), crumbs: '<span>／</span><span>契約の形ごとの詳細</span>'}), '.html');
