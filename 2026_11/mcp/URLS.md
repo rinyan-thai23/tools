@@ -47,7 +47,7 @@
 | 402 | アフィリエイター週報 第3号：来そうなジャンル発掘 | 見本完了 | https://lab.byokkit.com/c/402/ | レポート https://lab.byokkit.com/c/402/report/ |
 | 403 | アフィリエイター週報 第4号：やめとけ系・比較系の記事ネタ | 見本完了 | https://lab.byokkit.com/c/403/ | レポート https://lab.byokkit.com/c/403/report/ |
 | 404 | アフィリエイター週報 第5号：上位記事の見出し構成 | 見本完了 | https://lab.byokkit.com/c/404/ | レポート https://lab.byokkit.com/c/404/report/ |
-| 500 | 越境ニュースレター：タイ市場レポート 第1号（バンコクのラーメン）／第1・2段階の結果 | 見本完了 | https://lab.byokkit.com/c/500/ | レポート https://lab.byokkit.com/c/500/report/ |
+| 500 | 越境ニュースレター：タイ市場レポート 第1号（バンコクのラーメン）／英語版見本 Japan Demand Radar #1／第1・2段階の結果 | 見本完了 | https://lab.byokkit.com/c/500/ | タイ https://lab.byokkit.com/c/500/report/ ・英語 https://lab.byokkit.com/c/500/report/en/ |
 
 ## 特記
 - 000 の調査レポート：https://lab.byokkit.com/c/000/report/ （LPではなく簡易コンサルの見本）
