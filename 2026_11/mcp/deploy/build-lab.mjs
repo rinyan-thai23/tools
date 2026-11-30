@@ -117,6 +117,7 @@ for (let i = 0; i < cases.length; i++) {
   for (const f of c.files) {
     let rel = path.relative(c.base, f).split(path.sep).join('/');
     if (c.id === '000') { rel = rel.startsWith('data/site01/') ? 'data/' + rel.slice('data/site01/'.length) : rel; if (rel === 'khansei_report.html') rel = 'report/index.html'; }
+    if (/(^|\/)data\//.test(rel) || /(^|\/)data$/.test(path.dirname(rel))) continue; // 生データ（DataForSEO等）は公開しない（規約）
     const u = url0(c) + rel;
     putFile(u, f);
     list.push({u: u.endsWith('/index.html') ? u.slice(0, -10) : u, rel, size: fs.statSync(f).size});
@@ -130,7 +131,7 @@ for (let i = 0; i < cases.length; i++) {
   // ファイル一覧（フォルダごと）
   const groups = {};
   for (const x of list) { const g = x.rel.includes('/') ? x.rel.slice(0, x.rel.lastIndexOf('/')) : '（直下）'; (groups[g] ||= []).push(x); }
-  const filesHtml = '<h2>成果物・生データの一覧</h2><p class="note">店名つきの生データも含まれます。検索エンジンには出しませんが、URLを知っている人は開けます。</p>' +
+  const filesHtml = '<h2>成果物・生データの一覧</h2><p class="note">生データ（data/）は規約上の理由で公開していません。</p>' +
     Object.entries(groups).map(([g, xs]) => `<h3>${esc(g)}</h3><ul class="files">${xs.map(x => `<li><a href="${x.u}">${esc(x.rel.split('/').pop())}</a><span class="sz">${kb(x.size)}</span></li>`).join('')}</ul>`).join('');
   const prev = cases[i - 1], next = cases[i + 1];
   const pn = `<div class="pn"><span>${prev ? `← <a href="${url0(prev)}">${prev.id} ${esc(NAMES[prev.id])}</a>` : ''}</span><span>${next ? `<a href="${url0(next)}">${next.id} ${esc(NAMES[next.id])}</a> →` : ''}</span></div>`;
