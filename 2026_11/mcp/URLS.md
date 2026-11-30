@@ -46,6 +46,7 @@
 | 401 | アフィリエイター週報 第2号：入りやすさランキング | 見本完了 | https://lab.byokkit.com/c/401/ | レポート https://lab.byokkit.com/c/401/report/ |
 | 402 | アフィリエイター週報 第3号：来そうなジャンル発掘 | 見本完了 | https://lab.byokkit.com/c/402/ | レポート https://lab.byokkit.com/c/402/report/ |
 | 403 | アフィリエイター週報 第4号：やめとけ系・比較系の記事ネタ | 見本完了 | https://lab.byokkit.com/c/403/ | レポート https://lab.byokkit.com/c/403/report/ |
+| 404 | アフィリエイター週報 第5号：上位記事の見出し構成 | 見本完了 | https://lab.byokkit.com/c/404/ | レポート https://lab.byokkit.com/c/404/report/ |
 
 ## 特記
 - 000 の調査レポート：https://lab.byokkit.com/c/000/report/ （LPではなく簡易コンサルの見本）
