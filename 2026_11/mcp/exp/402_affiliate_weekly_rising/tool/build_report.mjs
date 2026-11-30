@@ -1,0 +1,22 @@
+import fs from 'node:fs'; import path from 'node:path';
+const D = path.resolve(path.dirname(process.argv[1]), '../data'), O = path.resolve(path.dirname(process.argv[1]), '../report');
+const J = f => JSON.parse(fs.readFileSync(path.join(D, f), 'utf8')); const yen = 150;
+const rows = J('rising_rows.json'), yoy = Object.fromEntries(J('yoy_rows.json').map(r => [r.k, r])), S = J('serp402.json').res;
+const R = Object.fromEntries(J('bulk402.json').tasks[0].result[0].items.map(i => [i.target, i.rank]));
+const plat = /^(note\.com|ameblo\.jp|.*hatenablog\.(com|jp)|blog\.hatena\.ne\.jp|detail\.chiebukuro\.yahoo\.co\.jp|chiebukuro\.yahoo\.co\.jp|instagram\.com|x\.com|twitter\.com|youtube\.com|tiktok\.com|.*fc2\.com|lineblog\.me|.*seesaa\.net|oshiete\.goo\.ne\.jp|okwave\.jp|reddit\.com|qiita\.com|zenn\.dev|ameba\.jp|.*livedoor\.(jp|biz)|facebook\.com|pinterest\.com)$/;
+const strictAff = /ランキング|比較|\d+選|厳選|TOP\s?\d+|徹底/;
+const base = {'害虫駆除': '害虫駆除', 'エアコンクリーニング': 'エアコン クリーニング', 'V2H': 'V2H', '遺品整理': '遺品整理', 'キャンピングカーレンタル': 'キャンピングカー レンタル', 'サウナハット': 'サウナ ハット', 'AI資格': 'AI 資格', '民泊': '民泊', '犬ホテル': '犬 ホテル', '墓じまい': '墓じまい', '家庭用蓄電池': '家庭用蓄電池', 'パデル': 'パデル'};
+const ymyl = {'害虫駆除': '低', 'エアコンクリーニング': '低', 'V2H': '低', '遺品整理': '低〜中', 'キャンピングカーレンタル': '低', 'サウナハット': '低', 'AI資格': '低', '民泊': '中（法規）', '犬ホテル': '低', '墓じまい': '低〜中', '家庭用蓄電池': '低', 'パデル': '低'};
+const T = S.map(r => { const n = r.items.length; let aff = 0, ugc = 0, small = 0, strong = 0; r.items.forEach(i => { if (strictAff.test(i.title || '')) aff++; if (plat.test(i.domain)) { ugc++; return; } const k = R[i.domain]; if (k <= 250) small++; else if (k >= 450) strong++; });
+  const b = rows.find(x => x.kw === base[r.genre]); const y = yoy[base[r.genre]]; return {genre: r.genre, n, aff: Math.round(100 * aff / n), easy: Math.round(100 * (small + ugc) / n), small, ugc, strong, last3: b?.last3, growth: b?.growth, cpc: b?.cpc, yoy: y?.yoy, ymyl: ymyl[r.genre]}; });
+const f = (x, d = 2) => x == null ? '—' : x.toFixed(d);
+const tblSerp = T.sort((a, b) => b.easy - a.easy).map(t => `<tr><td>${t.genre}</td><td class="n">${t.last3?.toLocaleString() ?? '—'}</td><td class="n">${f(t.growth)}倍</td><td class="n">${f(t.yoy)}倍</td><td class="n">${t.cpc != null ? '約' + Math.round(t.cpc * yen).toLocaleString() + '円' : '—'}</td><td class="n">${t.aff}%</td><td class="n"><b>${t.easy}%</b></td><td class="n">${t.small}／${t.ugc}／${t.strong}</td><td>${t.ymyl}</td></tr>`).join('');
+// 全体の伸び率表（直近3か月平均≥1000）
+const season = new Set(['害虫駆除', 'エアコン クリーニング', '雨漏り', 'グランピング', 'キャンプ 初心者', '登山 初心者', '防災グッズ', '屋根 修理', '窓 断熱', '断熱 リフォーム', 'タイヤ 交換', '医療費控除', '新NISA', 'ふるさと納税']);
+const all = rows.filter(r => r.last3 >= 1000 && r.growth).sort((a, b) => b.growth - a.growth).slice(0, 70);
+const tblAll = all.map(r => { const y = yoy[r.kw]; return `<tr><td>${r.kw}</td><td>${r.genre}</td><td class="n">${r.last3.toLocaleString()}</td><td class="n">${f(r.growth)}倍</td><td class="n">${y ? f(y.yoy) + '倍' : '未確認'}</td><td class="n">${r.cpc != null ? '約' + Math.round(r.cpc * yen).toLocaleString() + '円' : '—'}</td></tr>`; }).join('');
+const cmp = rows.filter(r => /乗り換え|比較|見直し|借り換え|退会|解約/.test(r.kw) && r.last3 >= 300).sort((a, b) => (b.cpc || 0) - (a.cpc || 0)).map(r => `<tr><td>${r.kw}</td><td class="n">${r.last3.toLocaleString()}</td><td class="n">${f(r.growth)}倍</td><td class="n">${r.cpc != null ? '約' + Math.round(r.cpc * yen).toLocaleString() + '円' : '—'}</td></tr>`).join('');
+const hi = rows.filter(r => r.cpc >= 5 && r.last3 >= 1000).sort((a, b) => b.cpc - a.cpc).slice(0, 14).map(r => `<tr><td>${r.kw}</td><td>${r.genre}</td><td class="n">${r.last3.toLocaleString()}</td><td class="n">${f(r.growth)}倍</td><td class="n">約${Math.round(r.cpc * yen).toLocaleString()}円</td></tr>`).join('');
+const html = fs.readFileSync(path.join(O, '_template.html'), 'utf8').replace('__SERP__', tblSerp).replace('__ALL__', tblAll).replace('__CMP__', cmp).replace('__HI__', hi).replace('__NCAND__', rows.length);
+fs.writeFileSync(path.join(O, 'index.html'), html); console.log('出力', html.length, '/ 候補', rows.length, '/ 全体表', all.length, '/ 比較系', cmp.split('<tr>').length - 1, '/ 高単価', hi.split('<tr>').length - 1);
+fs.writeFileSync(path.join(D, 'serp402_table.json'), JSON.stringify(T));

@@ -44,6 +44,7 @@
 | 024 | 出店前の調査（サウナ専業／パデル・ピックルボール）依頼主向けレポート | 見本完了 | https://lab.byokkit.com/c/024/ | サウナ https://lab.byokkit.com/c/024/report/ ／ パデル・ピックルボール https://lab.byokkit.com/c/024/report/racket/ |
 | 400 | アフィリエイター週報 第1号：メンズ脱毛 | 見本完了 | https://lab.byokkit.com/c/400/ | レポート https://lab.byokkit.com/c/400/report/ |
 | 401 | アフィリエイター週報 第2号：入りやすさランキング | 見本完了 | https://lab.byokkit.com/c/401/ | レポート https://lab.byokkit.com/c/401/report/ |
+| 402 | アフィリエイター週報 第3号：来そうなジャンル発掘 | 見本完了 | https://lab.byokkit.com/c/402/ | レポート https://lab.byokkit.com/c/402/report/ |
 
 ## 特記
 - 000 の調査レポート：https://lab.byokkit.com/c/000/report/ （LPではなく簡易コンサルの見本）
