@@ -1,0 +1,19 @@
+(node:155) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+失敗 フロア掃除 めんどくさい
+失敗 レンジフード めんどくさい
+失敗 洗面所 めんどくさい
+失敗 重い買い物 めんどくさい
+失敗 タッパー めんどくさい
+失敗 除菌 めんどくさい
+失敗 消臭 めんどくさい
+失敗 照明 めんどくさい
+失敗 犬のトイレ めんどくさい
+失敗 虫よけ めんどくさい
+失敗 駐輪 めんどくさい
+失敗 コンタクトのケア めんどくさい
+失敗 花粉 めんどくさい
+失敗 二度寝 めんどくさい
+失敗 洗濯物の部屋干し めんどくさい
+失敗 水道 めんどくさい
+完了 125 費用 0.5000 保存 125

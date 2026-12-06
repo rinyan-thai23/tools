@@ -1,7 +1,7 @@
 // 工程6：入りやすさ判定。UGC＝みんなが書くサイト（私の分類）。弱いドメイン＝被リンク由来のrank≤250。強い＝rank≥500のUGC以外
 import fs from 'node:fs';
 const d = new URL('../data/', import.meta.url);
-const S = JSON.parse(fs.readFileSync(new URL('s5_serp.json', d), 'utf8')), RK = Object.fromEntries(JSON.parse(fs.readFileSync(new URL('s5b_ranks.json', d), 'utf8')).tasks[0].result[0].items.map(i => [i.target, i.rank]));
+const rd = f => JSON.parse(fs.readFileSync(new URL(f, d), 'utf8')); const S = {...rd('s5_serp.json'), ...rd('s5_serp_nodata.json')}, RK = Object.fromEntries([...rd('s5b_ranks.json').tasks[0].result[0].items, ...rd('s5c_ranks.json').tasks[0].result[0].items].map(i => [i.target, i.rank]));
 const T = Object.fromEntries(JSON.parse(fs.readFileSync(new URL('s3_x_table.json', d), 'utf8')).map(o => [o.x, o]));
 const UGC = /^(detail\.chiebukuro\.yahoo\.co\.jp|chiebukuro\.yahoo\.co\.jp|note\.com|youtube\.com|komachi\.yomiuri\.co\.jp|ameblo\.jp|instagram\.com|milltalk\.jp|reddit\.com|cosme\.net|x\.com|twitter\.com|lemon8-app\.com|facebook\.com|jp\.quora\.com|bbs\.kakaku\.com|5ch\.net|.*\.5ch\.net|blog\.livedoor\.jp|.*\.hatenablog\.com|.*\.hatenablog\.jp|b\.hatena\.ne\.jp|anond\.hatelabo\.jp|fc2\.com|.*\.fc2\.com|oshiete\.goo\.ne\.jp|okwave\.jp|tiktok\.com|pinterest\.com|.*\.jugem\.jp|lipscosme\.com|blog\.goo\.ne\.jp|plaza\.rakuten\.co\.jp|mixi\.jp|ameblo\.jp)$/;
 const rows = [];
