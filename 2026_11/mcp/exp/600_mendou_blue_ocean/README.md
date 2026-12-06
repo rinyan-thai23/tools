@@ -4,3 +4,5 @@
 ## 工程
 1. 物差し合わせ（済）：「掃除機 面倒」のSERP 1回 $0.004 → data/s1_soujiki.json
    - 個人・UGC 6/10（知恵袋・Instagram・発言小町・note・個人ブログ・価格.com掲示板）、企業・メディア 4/10（記事ページ）。売り込みページは無し（タイトルで判断）
+2. Xの候補（物）：Labsの無料カテゴリ一覧 `dataforseo_labs/categories`（$0）→ data/s2_categories_raw.json
+   - 3,182種・**英語名のみ**（日本語なし）・深さ1〜7・末端2,481。トップ24分野（Home & Garden 等）。業務用・金融・求人なども混在
