@@ -1,0 +1,400 @@
+800|Essential Fatty Acid & Omega-3s
+801|Glucosamine & Chondroitin
+802|Iron Supplements
+803|Medicinal Herbs & Herbal Supplements
+804|Multi-Vitamins
+805|Prenatal Pills & Vitamins
+806|Protein Supplements
+807|Sports Nutrition Supplements
+808|Super Food Supplements
+809|Clinical Trials
+810|Stem Cell Research
+811|Allopathic Medicine Education
+812|Non-Western & Complementary Health Education
+813|Ancestry & Genealogy
+814|Antique & Art Refinishing & Restoration
+815|Antique & Collectible Auctions
+816|Antique & Collectible Stamps
+817|Antique Appraisals
+818|Antique Books & Manuscripts
+819|Antique Ceramics & Pottery
+820|Antique Clocks
+821|Antique Watches
+822|Antique Coins & Collectible Money
+823|Antique Glassware & Art Glass
+824|Antique Lamps & Lighting
+825|Antique Maps & Geographical Artifacts
+826|Antique Rugs & Carpets
+827|Asian Antiques
+828|Collectible Autographs
+829|Collectible Bric-A-Brac
+830|Collectible Hardware & Tools
+831|Antique Silver
+832|Collectible Pins
+833|Collectible Postcards
+834|Collectible Telephones, Typewriters & Electronics
+835|Collectible Textiles & Linen
+836|Collectible Toys & Games
+837|European Antiques
+838|Fantasy & Magical Collectibles
+839|Figurines
+840|Flea Markets & Swap Meets
+841|Folk Art & Ethnographic Antiques
+842|Game Room Collectibles
+843|Garden Antiques
+844|Holiday & Seasonal Collectibles
+845|Movie & TV Show Memorabilia
+846|Music Art & Memorabilia
+847|Sports Memorabilia
+848|Militaria
+849|Rocks, Minerals & Fossils
+850|Swords, Knives & Daggers
+851|Adventure Trading Cards
+852|Automotive Trading Cards
+853|Sports Trading Cards
+854|Vintage & Antique Buttons
+855|Classic Cars
+856|Vintage Advertising & Media
+857|Charms & Beads
+858|Ceramic & Glass Equipment & Supplies
+859|Fabric
+860|Yarns
+861|Sewing Machines
+862|Threads
+863|Paper Crafts
+864|Scrapbooking
+865|Name A Star
+866|Wild Bird Supplies
+867|Backpacking & Camping Food
+868|Binoculars
+869|Camp Cooking Equipment
+870|Carabiners
+871|Climbing Ropes & Cords
+872|Flashlights & Lanterns
+873|Hiking Boots
+874|Multi-tools & Pocket Knives
+875|Portable Beds
+876|Sleeping Bags
+877|Sleeping Mats & Pads
+878|Portable Ice Chests & Picnic Coolers
+879|Tents
+880|Hydration Packs & Personal Water Reservoirs
+881|Reusable Water Bottles
+882|Cooking Media & Publications
+883|Chinese Cuisine
+884|Japanese Cuisine
+885|French Cuisine
+886|Indian Cuisine
+887|Mexican Cuisine
+888|Italian Cuisine
+889|Spanish Cuisine
+890|Raw Foods & Raw Foodism
+891|Vegetarian & Vegan Foods
+892|Dessert Recipes
+893|Diabetic & Low Sugar Recipes
+894|Chicken & Poultry Recipes
+895|Vegetarian Recipes
+896|Weight Loss & Reduced Calorie Diet Recipes
+897|Garden Fountains & Water Features
+898|Garden Ornaments & Statuary
+899|Garden Sheds
+900|Greenhouses & Conservatories
+901|Gardening Books & Publications
+902|Trees, Plants & Shrubs
+903|Yard & Garden Accessories
+904|Animal Adoption & Rescue
+905|Dog Walking
+906|Pet & Animal Training
+907|Pet Breeding
+908|Flea & Tick Control Products
+909|Pet Carriers
+910|Pet Dishes & Feeders
+911|Pet Food & Treats
+912|Pet Habitats, Perches & Beds
+913|Pet Leashes & Collars
+914|Pet Litter & Supplies
+915|Pet Medications
+916|Pet Toys
+917|Pet Grooming
+918|Pet Sitting, Pet Boarding & Pet Day Care
+919|Birds
+920|Cats
+921|Large Dogs
+922|Small Dogs
+923|Exotic Pets
+924|Fish & Aquaria
+925|Horses
+926|Rabbits & Rodents
+927|Reptiles & Amphibians
+928|Veterinary
+929|Wildlife
+930|SLR Cameras
+931|Film Cameras
+932|Camera Bags
+933|Camera Batteries
+934|Video Camera & Camcorder Batteries
+935|Photo & Video Publications
+936|Photo Printing
+937|Photographic & Digital Arts
+938|Photography & Videography Classes
+939|Video Cameras & Camcorders
+940|Beauty Pageants
+941|Cooking & Recipe Contests
+942|Photo Contests
+943|Sweepstakes, Product Promotions & Giveaways
+944|Fiber Craft Classes
+945|Scale Models & Model Building
+946|Arcade & Coin-Op Games
+947|Board Games
+948|Collectible Card Games
+949|Children's Games & Activities
+950|Game Cheats & Hints
+951|Massive Multiplayer Online Games
+952|Party Games
+953|Puzzles & Brainteasers
+954|Roleplaying Games
+955|Strategy Games
+956|Pool & Billiards
+957|Action & Platform Games
+958|Adventure Games
+959|Casual Games
+960|Driving & Racing Games
+961|Family & Children's Games
+962|Fighting Games
+963|Free-To-Play Games
+964|Music & Dance Games
+965|Shooter Games
+966|Simulation Games
+967|Sports Games
+968|Power Leveling & Gold Farming
+969|Handheld Game Consoles
+970|Nintendo
+971|Sony PlayStation
+972|Xbox
+973|Video Game Downloads
+974|Video Game Mods & Console Repair
+975|Video Game Retailers
+976|Video Game Reviews & Ratings
+977|Video Game Subscriptions
+978|Action Figures
+979|Baby Activity Gyms
+980|Baby Blocks
+981|Baby Rattles
+982|Developmental Toys
+983|Teethers
+984|Tub Toys
+985|Building Toys
+986|Dolls & Accessories
+987|Online Doll Dress-Up & Girl Games
+988|Die-cast & Toy Vehicles
+989|Educational Toys
+990|Music Toys
+991|Kiddie Pools
+992|Outdoor Playsets & Swingsets
+993|Radio Controlled Toys & Accessories
+994|Ride-On Toy Vehicles
+995|Sports Toys
+996|Stuffed Toys
+997|Toy Recalls
+998|Home Brewing & Wine Making
+999|Wine Auctions
+1000|Wine Clubs
+1001|Bath Mats & Rugs
+1002|Bathroom Accessories
+1003|Bathroom Towels
+1004|Medicine Cabinets
+1005|Shower Curtains & Accessories
+1006|Toilet Accessories
+1007|Towel Bars & Hooks
+1008|Blankets & Bedspreads
+1009|Duvet Covers & Duvets
+1010|Pillows
+1011|Quilts
+1012|Sheets & Pillowcases
+1013|Doorbells & Door Knockers
+1014|Home & Garden Media & Publications
+1015|Hard-Floor Cleaners & Accessories
+1016|Vacuum Cleaners & Accessories
+1017|Home Appliance Service & Repair
+1018|Clothes Irons & Garment Steamers
+1019|Washers & Dryers
+1020|Dishwashers
+1021|Kitchen Hoods & Vents
+1022|Microwaves
+1023|Ranges, Cooktops & Ovens
+1024|Kegerators & Beer Coolers
+1025|Art Glass
+1026|Candles & Incense
+1027|Ceramics, Porcelain & Vases
+1028|Clocks
+1029|Decorative Fountains
+1030|Decorative Throws & Pillows
+1031|Flower Pots & Planters
+1032|Mirrors
+1033|Picture Frames
+1034|Residential Ceiling Fans
+1035|Wall Paper
+1036|Blinds, Shades & Shutters
+1037|Curtain Rods & Hardware
+1038|Curtains
+1039|Antique Furniture
+1040|Bathroom Furniture
+1041|Mattresses
+1042|Waterbeds & Accessories
+1043|Dressers
+1044|Shoe Racks & Storage
+1045|Wardrobes & Armoires
+1046|Furniture Refinishing, Repair & Reupholstery
+1047|Home Office Furniture
+1048|Folding Tables & Chairs
+1049|Kitchen & Dining Room Chairs
+1050|Kitchen & Dining Room Tables
+1051|Coffee Tables & End Tables
+1052|Entertainment & Media Centers
+1053|Rocking Chairs
+1054|Playroom & Children's Furniture
+1055|Desk Fans & Stand Fans
+1056|Fireplaces, Wood Stoves & Pellet Stoves
+1057|Thermostats
+1058|Home Improvement & Maintenance
+1059|Ironing Boards & Ironing Centers
+1060|Fire Extinguishers
+1061|Carbon Monoxide Detectors
+1062|Smoke Detectors
+1063|Lockboxes & Hide-A-Keys
+1064|Clothes Storage Boxes
+1065|Laundry Storage & Organization
+1066|Wine Coolers & Refrigerators
+1067|Kitchen & Bathroom Cabinets
+1068|Bakeware
+1069|Canning & Preserving
+1070|Cookie Jars & Bread Boxes
+1071|Ceramic Baking Dishes
+1072|Grills & Griddles
+1073|Cast Iron Pans
+1074|Non-Stick Pans
+1075|Soup & Stock Pots
+1076|Cutting Boards
+1077|Kitchen Knives
+1078|Cooking Aprons
+1079|Oven Mitts & Trivets
+1080|Dishtowels & Dish Cloths
+1081|Tablecloths & Napkins
+1082|Pot Racks
+1083|Kitchen Utensils & Gadgets
+1084|Plates & Serving Dishes
+1085|Silverware
+1086|Blenders
+1087|Bread Makers
+1088|Coffee & Espresso Makers
+1089|Food Processors
+1090|Mixers
+1091|Rice Cookers
+1092|Toasters & Toaster Ovens
+1093|Waffle Irons
+1094|Lamp Shades
+1095|Floor Lamps
+1096|Energy Efficient Light Bulbs
+1097|Night Lights
+1098|House Cleaning Services
+1099|Rug & Carpet Cleaning
+1100|Upholstery Cleaning
+1101|Window Covering Cleaning
+1102|Watch & Clock Repair
+1103|Water Filters
+1104|Fencing
+1105|Mailboxes
+1106|BBQs & Grills
+1107|Pest & Weed Control
+1108|Retaining Walls
+1109|Swimming Pools & Spas
+1110|Lawn Mowers & Grass Cutting Equipment
+1111|Leaf Blowers & Lawn Vacuums
+1112|Picnic Tables & Benches
+1113|Boat & Watercraft Safety Accessories
+1114|Boat Gauges, Clocks & Instruments
+1115|Boat Propellers
+1116|Boat Seats
+1117|Marine Engines & Parts
+1118|Fishing Bait, Lures & Ties
+1119|Fishing Rods & Poles
+1120|Scuba & Diving
+1121|Surfing & Windsurfing Gear
+1122|Water Skiing Equipment & Gear
+1123|Fitness Classes & Instruction
+1124|Exercise Mats
+1125|Eliptical Machines
+1126|Home Gyms & Weight Training Machines
+1127|Stair Machines
+1128|Stationary Bikes
+1129|Treadmills
+1130|Fitness Balls
+1131|Weight Training Accessories
+1132|Gyms & Gym Memberships
+1133|Personal Training
+1134|Yoga & Pilates
+1135|Airsoft Equipment
+1136|American Football Equipment
+1137|Bow Hunting
+1138|Backyard Games Equipment
+1139|Baseball Equipment
+1140|Basketball Equipment
+1141|BMX Bikes
+1142|Cruiser Bikes
+1143|Kids' Bikes & Trikes
+1144|Mountain Bikes
+1145|Road Bikes
+1146|Bike Accessories
+1147|Bike Frames
+1148|Bike Helmets & Protective Gear
+1149|Bike Parts & Repair
+1150|Bowling Equipment
+1151|Boxing Gloves & Gear
+1152|Martial Arts Equipment
+1153|Wrestling Equipment
+1154|Cricket Equipment
+1155|Equestrian Equipment & Tack
+1156|Extreme Sports Equipment
+1157|Golf Balls
+1158|Golf Clubs
+1159|Golf Tees
+1160|Gymnastics Equipment
+1161|Ice Hockey Skates
+1162|Roller Hockey Skates
+1163|Hunting & Shooting Equipment
+1164|Figure Skates
+1165|Lacrosse Equipment
+1166|Paintball Equipment
+1167|Inline Skates
+1168|Rugby Equipment
+1169|Running & Walking Equipment
+1170|Skateboards & Skateboard Components
+1171|Soccer Equipment
+1172|Sports Uniforms
+1173|Squash & Racquetball Equipment
+1174|Swimming & Aquatic Sports Equipment
+1175|Table Tennis Equipment
+1176|Tennis Equipment
+1177|Track & Field Equipment
+1178|Volleyball Equipment
+1179|Ski & Snowboard Helmets
+1180|Skis
+1181|Snow Sleds
+1182|Snowboarding Gear
+1183|American Football
+1184|Baseball
+1185|Basketball
+1186|Bowling
+1187|Cheerleading
+1188|College Sports
+1189|Boxing
+1190|Martial Arts Instruction
+1191|Traditional Wrestling
+1192|Cricket
+1193|Cycling
+1194|Equestrian Sports
+1195|Extreme Sports
+1196|Golf
+1197|Gymnastics
+1198|Handball
+1199|Hockey

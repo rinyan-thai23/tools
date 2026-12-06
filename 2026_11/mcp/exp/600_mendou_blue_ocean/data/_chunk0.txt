@@ -1,0 +1,400 @@
+0|Backpacks & Utility Bags
+1|Briefcases
+2|Handbags & Purses
+3|Laptop & Computer Bags
+4|Belts & Suspenders
+5|Billfolds & Wallets
+6|Reading Glasses
+7|Sunglasses
+8|Gloves & Mittens
+9|Hair Accessories
+10|Hats
+11|Headscarves & Bandanas
+12|Key Chains & Key Rings
+13|Parasols & Personal Sun Umbrellas
+14|Scarves & Shawls
+15|Ties
+16|Baby & Toddler Shoes
+17|Christening Gowns & Suits
+18|Newborn Clothing
+19|Costumes & Costume Rental
+20|Culturally-Specific Clothing
+21|Custom Clothing
+22|Dancewear
+23|Bridal Wear
+24|Formal Wear Rentals
+25|Prom Dresses
+26|Tuxedos & Tuxedo Accessories
+27|Men's Clothing
+28|Coats
+29|Slickers & Rainwear
+30|Pants, Jeans & Trousers
+31|Petite Clothing
+32|Plus Size Clothing
+33|Pullover Sweaters & Cardigans
+34|Dress Shirts
+35|T-Shirts
+36|Polo Shirts
+37|Shorts
+38|Sleepwear
+39|Socks & Hosiery
+40|Sport Coats & Jackets
+41|Suits & Business Attire
+42|Sweatshirts & Hoodies
+43|Swimwear
+44|Boxers & Briefs
+45|Body Shapers, Girdles & Bustiers
+46|Bras
+47|Slips
+48|School Uniforms
+49|Hospitality Service Uniforms
+50|Public Safety & Security Uniforms
+51|Utility Clothing
+52|Vests
+53|Dresses
+54|Maternity Wear
+55|Skirts
+56|Dry Cleaning & Alterations
+57|Cleats
+58|Cross-Training Shoes
+59|Running Shoes
+60|Skate Shoes
+61|Tennis Shoes
+62|Cowboy Boots
+63|Fashion & Dress Boots
+64|Work Boots
+65|Clogs
+66|Flats
+67|Dress Shoes
+68|Footwear Accessories
+69|Moccasins
+70|Roller Shoes
+71|Sandals
+72|Shoe Repair & Footwear Services
+73|Slippers
+74|Special Width & Orthopedic Shoes
+75|Anklets
+76|Antique Jewelry
+77|Bracelets
+78|Brooches & Pins
+79|Cufflinks
+80|Earrings
+81|Jewelry Cleaning & Repair
+82|Necklaces
+83|Pearls & Pearl Jewelry
+84|Birthstone Jewelry
+85|Diamond Jewelry
+86|Gold Watches
+87|Silver Jewelry
+88|Engagement Rings
+89|Wedding Rings
+90|Watches & Watch Accessories
+91|Rain Umbrellas
+92|Anti-Aging Creams & Moisturizers
+93|Body Jewelry & Piercings
+94|Tattoo Removal
+95|Fashion Designers & Collections
+96|Fashion Modeling
+97|Virtual Makeovers
+98|Damaged Hair
+99|Hair Dyes & Coloring
+100|Hair Loss Procedures
+101|Hair Loss Products
+102|Hair Straighteners & Relaxers
+103|Hair Brushes & Styling Equipment
+104|Hair Salons & Styling Services
+105|Shampoos & Conditioners
+106|Wigs & Wig Accessories
+107|Antiperspirants, Deodorants & Body Spray
+108|Cotton Swabs, Balls & Pads
+109|Sanitary Pads & Napkins
+110|Tampons
+111|Insect Repellent
+112|Lip Care
+113|Blush
+114|Concealer
+115|Eyeshadow
+116|Mascara & Eyelash Products
+117|Face Powder
+118|Foundation
+119|Lipsticks & Lip Glosses
+120|Make-Up Brushes & Tools
+121|Manicures & Pedicures
+122|Nail Care Tools
+123|Nail Fungus Products
+124|Nail Polish & Nail Polish Accessories
+125|Canker Sore Treatments
+126|Dental Care Gum
+127|Dental Floss & Gum Health
+128|Denture Care
+129|Mouthwash
+130|Teeth Whitening
+131|Toothache Relief
+132|Manual Toothbrushes
+133|Powered Toothbrushes
+134|Toothpaste
+135|Perfumes & Fragrances
+136|Personal Grooming Kits & Equipment
+137|Men's Electric Shavers
+138|Women's Electric Shavers & Epilators
+139|Men's Razors
+140|Women's Razors
+141|Electrolysis
+142|Hair Removal Creams
+143|Laser Hair Removal
+144|Professional Waxing
+145|Waxing Products & Accessories
+146|Bath Additions
+147|Bathing Equipment
+148|Body Wipes
+149|Liquid Soaps
+150|Body Lotions & Oils
+151|Exfoliants & Scrubs
+152|Face Lotions & Moisturizers
+153|Facial Cleansers & Make-Up Removers
+154|Aromatherapy & Essential Oils
+155|At-Home Spa Equipment
+156|Laser Skin Treatments
+157|Microdermabrasion
+158|Non-Surgical Fat Loss
+159|Permanent Make-up Services
+160|Wrinkle Treatments
+161|Day Spas & Salon Spas
+162|Destination & Resort Spas
+163|Saunas
+164|Self-Tanning Lotions & Products
+165|Tanning Beds
+166|Tanning Services
+167|Computer Adapters
+168|Computer Cables
+169|Computer Cases & Case Accessories
+170|Computer Keyboards
+171|Computer Monitor Accessories
+172|Computer Power Supplies
+173|Computer Speakers
+174|Fans & Cooling Equipment
+175|Graphics Tablets
+176|Laptop Batteries
+177|Mice & Pointing Devices
+178|Networking Accessories
+179|PDA Accessories
+180|Scanner Accessories
+181|Webcams
+182|Computer Consulting
+183|Microprocessors
+184|Ethernet Cards
+185|Graphic & Video Cards
+186|Motherboards
+187|Sound Cards
+188|CD & DVD Storage Media
+189|Desktop Memory Cards & Devices
+190|External Hard Drives
+191|Flash Memory Devices & Memory Sticks
+192|Internal Hard Drives
+193|Laptop Memory Cards & Devices
+194|Memory Card Readers
+195|Tape Back-Up Drives & Media
+196|CRT Monitors
+197|Electronic Projectors
+198|LCD Monitors
+199|Network Hubs & Adapters
+200|Firewall & Spam Filter Hardware
+201|Modems
+202|Network Routers
+203|Network Switches
+204|Computer Server Processors
+205|Blade Servers
+206|Desktop Servers
+207|Rack-Mount Servers
+208|Computer Workstations
+209|DVD & CD Drives, Burners & Recorders
+210|Desktop Computers
+211|Gaming Computers
+212|Netbooks & Ultra-Mobile PCs
+213|Tablet PCs
+214|Ultra-Thin Laptops
+215|Scanners
+216|Thin Clients
+217|Computer Manufacturing
+218|Computer Rentals
+219|Data Recovery
+220|Motherboard Repair
+221|Computer Tech Support
+222|Hosted Data Storage
+223|Time Management & Time Tracking Software
+224|Building & Construction Software
+225|Business Intelligence Software
+226|Content & Knowledge Management Software
+227|Customer Service & Support Software
+228|Data Management Software
+229|Facilities Management Software
+230|Human Resources Software
+231|Process Management Software
+232|Procurement & Purchasing Software
+233|Collaboration Software
+234|Enterprise Resource Planning Software
+235|Inventory & Asset Management Software
+236|Sales & Marketing Software
+237|Supply Chain Management Software
+238|Chemical Software
+239|E-Commerce & Retail Software
+240|Energy & Utility Software
+241|Legal Software
+242|Medical Software
+243|Real Estate Software & Tools
+244|Scientific Software
+245|Translation Software
+246|Virtual Tour Software
+247|Computer Monitoring & Spy Software
+248|CD-ROM Drivers
+249|DVD-ROM Drivers
+250|Printer Drivers
+251|Drafting & Design Software
+252|Educational Software
+253|Freeware & Shareware
+254|Audio & Music Software
+255|Desktop Publishing Software
+256|Digital Media Players
+257|Font Design Software
+258|Photo Software
+259|Video Software
+260|Web Design Software
+261|Clip Art & Animated GIFs
+262|Network Management Software
+263|Anti-Spam Software
+264|Anti-Virus Software
+265|Screensavers & Digital Wallpaper
+266|Site Management Software
+267|Social Network Apps & Add-ons
+268|Toolbars
+269|Web Applications
+270|Web Browsers
+271|Web Stats & Internet Analytics
+272|Web Templates
+273|Mac Software
+274|Application Server Software
+275|Database Software
+276|Service Oriented Architecture
+277|Operating Systems
+278|Virtualization Software
+279|Remote Desktop & VPN Software
+280|C & C++ Software
+281|Debugging Software
+282|Java Software
+283|Software & Application Frameworks
+284|Software Testing
+285|Version Control Software
+286|Software Utilities
+287|Unix Software
+288|Windows & .NET Software
+289|Technology News & Publications
+290|Technology Specs, Reviews & Comparisons
+291|CB Radios
+292|Car Audio Accessories
+293|Car Audio Amplifiers
+294|Car Audio Equalizers
+295|Car CD Players & Changers
+296|Car DVD Players
+297|Car Speakers
+298|Car Stereos
+299|Car Video Accessories
+300|Car Video Screens
+301|In-Dash Video Units
+302|Multi-Purpose Batteries & Chargers
+303|Consumer Electronic Donation
+304|Consumer Electronic Service & Repair
+305|Consumer Electronic Warranty Plans
+306|Electronic Waste Disposal
+307|GPS Accessories
+308|Handheld GPS Devices
+309|Automotive GPS Systems
+310|Marine GPS Systems
+311|Blu-Ray Players & Recorders
+312|DVD Players
+313|DVRs & Set Top Boxes
+314|HD Players & Recorders
+315|Headphones
+316|Television Receivers
+317|Home Theater Projectors
+318|Home Theater Systems
+319|CD-Players & Changers
+320|Home Audio Amplifiers
+321|Home Audio Equalizers
+322|Home Audio Receivers
+323|Record Players
+324|Tape Players
+325|AM-FM Radios
+326|DAB Radios
+327|Satellite Radio Receivers & Players
+328|Speakers
+329|HDTVs
+330|LCD TVs
+331|Plasma TVs
+332|VCRs
+333|Digital Book Readers
+334|MP3 Player Accessories
+335|MP3 Players
+336|Portable CD Players
+337|Portable DVD Players
+338|Portable Stereos & Boomboxes
+339|Radar Detectors
+340|Bluetooth Wireless Accessories & Devices
+341|PDAs
+342|Walkie-Talkies
+343|Baby Wipes
+344|Diaper Pails & Disposal Accessories
+345|Diaper Rash
+346|Diapers
+347|Potties
+348|Baby Shampoo & Lotion
+349|Baby Bottles
+350|Baby Feeding Pillows
+351|Baby Food
+352|Baby Formula
+353|Breastfeeding Equipment & Supplies
+354|Burp Cloths & Baby Bibs
+355|Highchairs & Booster Seats
+356|Pacifiers
+357|Baby Carriers
+358|Baby Swings, Baby Bouncers & Gliders
+359|Baby Walkers
+360|Diaper Bags
+361|Play Pens
+362|Play Tents
+363|Play Yards & Accessories
+364|Baby Names
+365|Car Seats & Safety Boosters
+366|Baby Monitors
+367|Safety Gates
+368|Shopping Cart Covers
+369|Toddler Safety Harnesses
+370|Baby Blankets
+371|Baby Co-Sleepers
+372|Baby Dressers
+373|Changing Tables
+374|Cradles & Bassinets
+375|Crib Mattresses
+376|Cribs
+377|Moses Baskets
+378|Nursery Lamps
+379|Nursery Mobiles
+380|Toddler Beds & Bedding
+381|Bike Trailer Strollers
+382|Jogging Strollers
+383|Prams & Baby Carriages
+384|Adoption
+385|Au Pair & Nannies
+386|Baby Sitting
+387|Day Care
+388|Special Needs Care
+389|Kids' Camps & Youth Programs
+390|Fetal Development
+391|AIDS & HIV Support
+392|Alcoholism & Treatment
+393|Blood Alcohol Monitors & Breathalyzers
+394|Underage Drinking & Underage Alcohol Abuse
+395|Drug & Alcohol Rehab Programs
+396|Home Drug Tests
+397|Child Welfare Services
+398|Crime Prevention
+399|Domestic Violence

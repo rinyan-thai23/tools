@@ -1,0 +1,31 @@
+1200|Hunting & Shooting
+1201|Motor Sports
+1202|Rodeo
+1203|Rugby
+1204|Running & Walking
+1205|Skate Sports
+1206|Soccer
+1207|Surfing & Windsurfing
+1208|Swimming & Aquatic Sports
+1209|Tennis
+1210|Track & Field
+1211|Volleyball
+1212|Ice Skating
+1213|Ski Lift Tickets
+1214|Snowboarding
+1215|Olympics
+1216|Cycling Footwear
+1217|Gymnastics Apparel
+1218|Ice Skating Apparel
+1219|Running Apparel
+1220|Winter Sports Apparel
+1221|Boat & Marine Vehicle Rental Services
+1222|Ski & Winter Sports Equipment Rental Services
+1223|Sports Team Hats & Caps
+1224|Sports Team Jerseys
+1225|Dance Classes & Lessons
+1226|Gymnastics Lessons & Classes
+1227|Horseback Riding Lessons
+1228|Swim Lessons & Aquatic Fitness Instruction
+1229|Fitness Media & Publications
+1230|Sports Programs & Camps

@@ -1,0 +1,400 @@
+400|Food Outreach & Food Banks
+401|Homeless Outreach Programs
+402|Literacy
+403|Consumer Advocacy & Protection
+404|Product Reviews & Price Comparisons
+405|Disability Resources
+406|Disaster Relief & Emergency Management
+407|Environmental Research
+408|Ethnic Identity Resources
+409|GLBT Resources
+410|Multilateral & Non-Governmental Organizations
+411|Donations & Charitable Giving
+412|Selective Service
+413|Self-Defense Training
+414|Senior Resources
+415|Publicly Funded Health Programs
+416|Welfare & Unemployment
+417|Animal Rights Activism
+418|Consumer Activism
+419|Environmental Watchdogs
+420|Human Rights Activism
+421|Peace Activism
+422|Reproductive Rights
+423|Work & Labor Issues
+424|Teen Advice & Support
+425|Volunteer Opportunities
+426|Youth Organizations & Resources
+427|Personal Chefs
+428|Personal Errand & Concierge Services
+429|Astrology & Horoscopes
+430|Buddhism
+431|Christianity
+432|Hinduism
+433|Islam
+434|Judaism
+435|Meditation
+436|Psychics & Fortune Telling
+437|Spells, Potions & Curses
+438|Tarot
+439|Places of Worship & Worship Services
+440|Prayers
+441|Religious Instruction
+442|Religious Media & Publications
+443|Scientology
+444|Self-Help & Motivational
+445|Wicca & Esoteric Religions
+446|Dating Directories & Sites
+447|Dating Forums & Chat
+448|GLBT Dating
+449|International Dating
+450|Personals
+451|Online Divorce
+452|Relationship Advice
+453|Family Counseling
+454|Marriage & Couples Counseling
+455|Beer
+456|Liquor
+457|Wine
+458|Alcohol Free Drink Mixers
+459|Bottled Water & Water Delivery
+460|Coffee
+461|Energy Drinks
+462|Juice
+463|Soft Drinks
+464|Sports Drinks
+465|Tea
+466|Brownies
+467|Birthday Cakes
+468|Wedding Cakes
+469|Cookies
+470|Savory Pies
+471|Sweet Pies
+472|Baking Chocolate & Cocoa
+473|Baking Mixes
+474|Sugar Substitutes
+475|Breakfast Cereals
+476|Pancake, Waffle & Muffin Mixes
+477|Chocolate
+478|Condiments & Dressings
+479|Olive Oil
+480|Vegetable Oils
+481|Cheese
+482|Milk
+483|Non-Dairy Alternatives
+484|Yogurt
+485|Frozen Desserts, Frozen Novelties & Accompaniments
+486|Crab & Lobster
+487|Salmon
+488|Shrimp & Prawns
+489|Gourmet & Specialty Foods
+490|Pasta
+491|Black Pepper
+492|Cinnamon
+493|Oregano
+494|Salt
+495|Jams, Jellies & Preserves
+496|Beef
+497|Cured Meats
+498|Pre-Packaged Deli Meats
+499|Sausages
+500|Game & Exotic Meat
+501|Pork
+502|Nut Butters
+503|Organic & Natural Foods
+504|Frozen Foods
+505|Gourmet Prepared Foods
+506|Fruit
+507|Vegetables
+508|BBQ & Grilling Sauces
+509|Crackers
+510|Dried Fruit
+511|Nuts
+512|Popcorn
+513|Snack Chips
+514|Trail Mix
+515|Soups, Stews & Beans
+516|Diabetic Foods
+517|Low Cholesterol Foods
+518|Low-Sodium Foods
+519|Kosher Foods & Resources
+520|Wheat-free & Gluten-free Foods
+521|Diet Bars
+522|Meal Replacements
+523|Nutrition Bars
+524|Charcoal & Barbecuing Supplies
+525|Food Savers & Food Storage Containers
+526|Food Storage Bags
+527|Lunch Boxes
+528|Plastic Wrap & Foil
+529|Air Fresheners & Deodorizers
+530|Cleaning Implements
+531|Dish Detergents
+532|Fabric Softeners & Dryer Sheets
+533|Fabric Stain Removers
+534|Laundry Detergents
+535|Lint Removers
+536|Household Bleach
+537|Household Cleansers
+538|Facial Tissue
+539|Toilet Tissue
+540|Trash Bags
+541|Online Grocery Shopping & Grocery Delivery
+542|DNA & Genetic Testing
+543|Gene Therapy
+544|Genome Sequencing
+545|Pharmaceutical Manufacturing
+546|Protein Identification & Proteomics
+547|Toxicology Services
+548|Abortion Services
+549|Acupuncture
+550|Chinese Herbal Medicine
+551|Chiropractors & Chiropractic
+552|Colon Cleansing
+553|Naturopathy
+554|Blood & Organ Donations & Transplants
+555|Cosmetic Dentistry
+556|Emergency Dental Services
+557|General Dentistry
+558|Orthodontists & Orthodontic Services
+559|General Health Care Services
+560|Assisted Living Services
+561|In-Home Aging Care Services
+562|Retirement Homes & Senior Living Communities
+563|Hospice & Home Nursing Care
+564|Hospitals
+565|Urgent Care Clinic Services
+566|Immunology Services
+567|AIDS & HIV Testing Services
+568|Blood Testing Services
+569|Breast Cancer Screening & Diagnosis
+570|Prostate Cancer Screening & Diagnosis
+571|Hepatitis Testing & Diagnosis
+572|STD Testing
+573|Acne Treatment
+574|Rosacea Treatment
+575|Counseling Services
+576|Mental Health In-Patient Services
+577|Suicide Prevention
+578|Orthopedics & Sports Medicine
+579|Occupational Therapy
+580|Physical Therapy
+581|Breast Enhancements
+582|Brow Lifts
+583|Eyelid Surgery
+584|Face Lifts & Appearance Enhancement
+585|Liposuction & Abdominoplasty
+586|Rhinoplasty
+587|Reconstructive Surgery
+588|Sex Reassignment Therapy
+589|Eye Exams & Optometry
+590|Laser Vision Correction
+591|Hydrotherapy Services
+592|Massage & Relaxation Services
+593|Women's Health Care Services
+594|AIDS & HIV Medications
+595|AIDS & HIV Testing
+596|Air Cleaners & Filters
+597|Corticosteroids
+598|Injectable Epinephrine
+599|Antihistamines
+600|Decongestants
+601|Food Allergies
+602|Nasal Strips
+603|Pet Allergies
+604|Seasonal Allergies
+605|Anemia
+606|Arthritis Medications & Treatments
+607|Osteoarthritis Medications
+608|Rheumatoid Arthritis Medications
+609|Bleeding Disorders
+610|Glucose Meters & Test Strips
+611|Breast Cancer Treatment
+612|Cancer Awareness
+613|Biological Therapies
+614|Chemotherapy Medications
+615|Cancer Research
+616|Cancer Survival
+617|Cancer Treatment
+618|Cervical Cancer
+619|Chemotherapy Anemia
+620|Colon & Colorectal Cancer
+621|Leukemia
+622|Lung Cancer
+623|Lymphoma
+624|Melanoma
+625|Ovarian Cancer
+626|Prostate Cancer Treatment
+627|Cold Sore Medications
+628|Cystic Fibrosis
+629|Orthodontia & Orthodontic Braces
+630|GERD & Heartburn
+631|Heartburn, Indigestion & GERD Medications
+632|Indigestion
+633|Colitis
+634|Crohn's Disease
+635|Amplified Telephones & Accessories
+636|Hearing Aids & Accessories
+637|Hearing Tests
+638|Motion Sickness & Balance Disorders
+639|Anorexia
+640|Bulimia
+641|Antiepileptic Medications
+642|Arch Supports & Orthoses
+643|Foot Anti-Fungal Remedies
+644|Genetic Disorders
+645|Alzheimer Medications
+646|Alzheimer's Care & Treatment
+647|Acetaminophen
+648|Headache Medications
+649|Migraine Medications
+650|Ibuprofen & Anti-Inflammatory Medications
+651|Muscle Relaxants
+652|Narcotic Analgesics
+653|Fibromyalgia
+654|Headache Medication
+655|Migraines
+656|Coronary Artery Disease & Heart Attacks
+657|Heart Devices & Accessories
+658|Blood Pressure Medications
+659|Cholesterol Medications
+660|Peripheral Artery Disease & Peripheral Vascular Disease (PAD & PVD)
+661|Hemorrhoids
+662|Hepatitis A
+663|Hepatitis B
+664|Hepatitis C
+665|Hepatitis Medications
+666|Cold & Congestion Nasal Sprays & Gels
+667|Cough & Cold Medicines
+668|Flu Medications
+669|Sore Throat Remedies
+670|Colds
+671|Flu Vaccines
+672|Vaccines & Immunizations
+673|Viral Infections
+674|Injury & Wound Care
+675|Excessive Daytime Sleepiness (EDS)
+676|Insomnia
+677|Narcolepsy
+678|Sleep Medications
+679|Snore Relief
+680|ADD & ADHD Medications
+681|Autism
+682|Lupus
+683|Benign Prostatic Hyperplasia (BPH)
+684|Erectile Dysfunction
+685|Vasectomy
+686|Obsessive-Compulsive Disorder
+687|Bipolar Disorder
+688|Depression
+689|Anxiety-Relief Medications
+690|Depression Medications
+691|Osteoporosis
+692|Parkinson
+693|Restless Leg Syndrome
+694|Multiple Sclerosis
+695|Stroke Medications
+696|Stroke Rehab & Treatment
+697|Obesity Surgery
+698|Teething
+699|Childhood Vaccines
+700|Children's Health Care
+701|Asthma Medicines & Care Products
+702|Chronic Obstructive Pulmonary Disease (COPD)
+703|Condoms
+704|Emergency Contraception
+705|Hormonal Contraceptives
+706|Fertility Monitors & Ovulation Calculators
+707|Pregnancy Tests & Testing Services
+708|Personal Lubricants
+709|Sex Education & Counseling
+710|Sexual Enhancements
+711|Genital Herpes
+712|Genital Warts
+713|Human Papillomavirus (HPV)
+714|STD Medications & Treatments
+715|Acne Medications
+716|Blemish Control
+717|Eczema Medications & Creams
+718|Psoriasis Medications & Treatments
+719|Anti-Itch & Rash Medications
+720|Rosacea
+721|Skin Condition Medications
+722|Skin Fungus Medications
+723|Sunscreen
+724|Wart Removers
+725|Smoking & Smoking Cessation
+726|Thyroid Conditions
+727|Trauma & Stress Disorder
+728|Bladder Cancer
+729|Incontinence
+730|Interstitial Cystitis
+731|Overactive Bladder
+732|Urinary Tract Infections
+733|Cataracts
+734|Contact Lenses & Accessories
+735|Eyeglass Frames
+736|Prescription Lenses
+737|Vision Care Products
+738|Weight Loss Drugs & Medications
+739|Weight Loss Supplements
+740|Hormone Replacement Therapy
+741|PMS Relief Medications
+742|Uterine Fibroids & Heavy Periods
+743|Yeast Infection Remedies
+744|Bathroom Safety Equipment
+745|Defibrillators
+746|Exam Tables & Surgery Tables
+747|Antibiotic & Antiseptic Medications
+748|Bandages
+749|First Aid Kits
+750|Hot & Cold Pads & Packs
+751|Hospital Beds, Stretchers & Accessories
+752|Infusion Pumps
+753|Medical Compression Garments & Stockings
+754|Blood Pressure Monitors & Accessories
+755|Body Temperature Thermometers
+756|Body Weight Scales
+757|Bone Densitometers
+758|CT Scanners
+759|EKG Machines
+760|Fetal Monitors
+761|MRI Machines
+762|Medical Alarms
+763|Body Fat Monitors
+764|Cholesterol Monitors & Accessories
+765|Heart Rate Monitors
+766|Pedometers
+767|Stethoscopes
+768|Stress Test Devices
+769|Ultrasound Devices
+770|Vital Sign Monitors
+771|X-Ray Machines
+772|Medical Equipment Parts & Accessories
+773|Insulin Syringes
+774|Medical Scrubs
+775|Medication Accessories
+776|Canes
+777|Crutches & Crutch Accessories
+778|Personal Travel Scooters & Accessories
+779|Walkers & Rollators
+780|Motorized Wheelchairs
+781|Wheelchair Lifts & Ramps
+782|Ophthalmological Instruments
+783|Orthopedic Braces & Supports
+784|Patient Gowns & Garments
+785|Professional Dental Equipment & Supplies
+786|Prosthetics & Artificial Limbs
+787|Reachers & Grabbers
+788|Forceps
+789|Medical Clamps
+790|Scalpels & Operating Knives
+791|Speculae
+792|Utility Medical Equipment
+793|Low Cholesterol Diets
+794|Low Sodium Diets
+795|Weight Loss Diets & Diet Programs
+796|Nutrition Counseling
+797|Drugs & Medications
+798|Amino Acid Supplements
+799|Calcium
