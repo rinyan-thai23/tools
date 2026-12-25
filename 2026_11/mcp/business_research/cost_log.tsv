@@ -153,3 +153,11 @@ date	genre	step	service	est_usd	actual_usd	diff_usd	note
 2026-12-25T08:57	endpoint_catalog	y_probe_exp	on_page/instant_pages	0.0029999999999999996	0.00300	0.00000	サイト診断 20URL
 2026-12-25T08:57	endpoint_catalog	y_probe_exp	on_page/instant_pages	0.0029999999999999996	0.00300	0.00000	サイト診断 20URL
 2026-12-25T08:58	endpoint_catalog	y_probe_exp	on_page/instant_pages	0.0024	0.00240	0.00000	サイト診断 16URL
+2026-12-25T14:50	endpoint_catalog	z01	dataforseo_labs/google/keyword_overview	0.0146	0.00000	-0.01460	失敗 40501 Invalid Field: 'language_code'. all
+2026-12-25T14:50	endpoint_catalog	z02	serp/google/organic	0.004	0.00000	-0.00400	失敗 40501 Invalid Field: 'language_code'. stay
+2026-12-25T14:50	endpoint_catalog	z03	serp/google/organic	0.004	0.00000	-0.00400	失敗 40501 Invalid Field: 'language_code'. buy
+2026-12-25T14:50	endpoint_catalog	z04	dataforseo_labs/google/keyword_suggestions	0.0144	0.00000	-0.01440	失敗 40501 Invalid Field: 'language_code'. stay
+2026-12-25T14:50	endpoint_catalog	z01	dataforseo_labs/google/keyword_overview	0.0146	0.01464	0.00004	ok all
+2026-12-25T14:50	endpoint_catalog	z02	serp/google/organic	0.004	0.00400	0.00000	ok stay
+2026-12-25T14:50	endpoint_catalog	z03	serp/google/organic	0.004	0.00400	0.00000	ok buy
+2026-12-25T14:50	endpoint_catalog	z04	dataforseo_labs/google/keyword_suggestions	0.0144	0.01440	0.00000	ok stay
