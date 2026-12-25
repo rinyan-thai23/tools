@@ -1,1 +1,3 @@
 date	genre	step	service	est_usd	actual_usd	diff_usd	note
+2026-12-25T03:55	chiangrai_cafe	list_cafe	business_listings/search		0.0984		http200 status20000 total240 got240
+2026-12-25T03:55	chiangrai_cafe	list_coffee_shop	business_listings/search		0.1729		http200 status20000 total447 got447
