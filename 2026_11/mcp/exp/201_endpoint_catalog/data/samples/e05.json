@@ -1,0 +1,64 @@
+{
+ "id": "e05",
+ "path": "business_data/trustpilot/search/task_post",
+ "request": {
+  "keyword": "japanican"
+ },
+ "status": "Ok.",
+ "cost": 0.00075,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "japanican",
+  "se_domain": "www.trustpilot.com",
+  "check_url": "https://www.trustpilot.com/search?query=japanican",
+  "datetime": "2026-12-25 07:36:08 +00:00",
+  "items_count": 4,
+  "items": [
+   {
+    "type": "trustpilot_search_organic",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "title": "JAPANiCAN",
+    "domain": "www.japanican.com",
+    "url": "https://www.japanican.com/",
+    "reviews_count": 12,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 2.5,
+     "votes_count": null,
+     "rating_max": 5
+    }
+   },
+   {
+    "type": "trustpilot_search_organic",
+    "rank_group": 2,
+    "rank_absolute": 2,
+    "title": "Japanplan",
+    "domain": "japanplan.dk",
+    "url": "https://japanplan.dk/",
+    "reviews_count": 1,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 3.5,
+     "votes_count": null,
+     "rating_max": 5
+    }
+   },
+   {
+    "type": "trustpilot_search_organic",
+    "rank_group": 3,
+    "rank_absolute": 3,
+    "title": "Japan Cat",
+    "domain": "app.japancat.co",
+    "url": "https://app.japancat.co/",
+    "reviews_count": 2,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4,
+     "votes_count": null,
+     "rating_max": 5
+    }
+   }
+  ]
+ }
+}

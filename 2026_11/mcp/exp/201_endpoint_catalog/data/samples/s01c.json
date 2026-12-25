@@ -1,0 +1,100 @@
+{
+ "id": "s01c",
+ "path": "serp/google/organic/live/advanced",
+ "request": {
+  "keyword": "kimono rental japan",
+  "location_code": 2840,
+  "language_code": "en",
+  "depth": 10
+ },
+ "status": "Ok.",
+ "cost": 0.004,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "kimono rental japan",
+  "type": "organic",
+  "se_domain": "google.com",
+  "location_code": 2840,
+  "language_code": "en",
+  "check_url": "https://www.google.com/search?q=kimono%20rental%20japan&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+  "datetime": "2026-12-25 07:32:18 +00:00",
+  "spell": null,
+  "refinement_chips": null,
+  "item_types": [
+   "local_pack",
+   "ai_overview",
+   "organic"
+  ],
+  "se_results_count": 51,
+  "pages_count": 1,
+  "items_count": 16,
+  "items": [
+   {
+    "type": "local_pack",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "page": 1,
+    "position": "left",
+    "title": "Yae Kimono Rental Asakusa",
+    "description": "Taito City, Tokyo, Japan · +81 3-6886-4256 \nCloses soon · 5:30 PM \n\"Very professional kimono rental with friendly english speaking staffs.\" \n",
+    "domain": "google.com",
+    "phone": "+81 3-6886-4256",
+    "booking_url": null,
+    "url": "https://google.com/goto?url=CAESUgHEIkXXw3f13aCDje-UXeYxg36cyyEeOch_QbzRfXv6JOfdOguBn9PeWqOVMUsR9ozQnyKTecOmYs63Cn-KKxfp5yf7qzF4wHFNg9KAIETJVbo",
+    "is_paid": false,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.9,
+     "votes_count": 895,
+     "rating_max": 5
+    },
+    "cid": "3196039900979254052",
+    "rectangle": null
+   },
+   {
+    "type": "local_pack",
+    "rank_group": 2,
+    "rank_absolute": 2,
+    "page": 1,
+    "position": "left",
+    "title": "VASARA Kimono Rental Sensoji Store",
+    "description": "Taito City, Tokyo, Japan · +81 3-6744-6725 \nOpen · Closes 6 PM \n\"Excelent kimono rental services, good prices, beautiful kimonos .\" \n",
+    "domain": "google.com",
+    "phone": "+81 3-6744-6725",
+    "booking_url": null,
+    "url": "https://google.com/goto?url=CAESaAHEIkXX0lp8Jhl9tpV4ZBpdR_1vJow0WtuOhXDmIhVfDeh623eu_ND0JZEnLBlIDCPUAqaQmtEpscEJK7dCiJE6wG1PlMp2n1KBMvzPWIdE3th9aQOjBHO3gay-oXFgIIXbmPaZeNqL",
+    "is_paid": false,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.9,
+     "votes_count": 8500,
+     "rating_max": 5
+    },
+    "cid": "13305012930007003290",
+    "rectangle": null
+   },
+   {
+    "type": "local_pack",
+    "rank_group": 3,
+    "rank_absolute": 3,
+    "page": 1,
+    "position": "left",
+    "title": "Okamoto Kimono Rental Fushimi Inari Shop",
+    "description": "Kyoto, Japan · +81 75-634-8900 \nOpen · Closes 6 PM \n\"The kimono rental was easy and the staff were very helpful and kind.\" \n",
+    "domain": "google.com",
+    "phone": "+81 75-634-8900",
+    "booking_url": null,
+    "url": "https://google.com/goto?url=CAESWwHEIkXXz4mV7f6KTg5j48uQwfAJKVIUVcRiT59_UTu4eUHvQkPiM6Nrs5a5ZHB1c72mMJFZDlKsXpnAEVvp1nl_1PPDmMOVYknT7CG_HD22Vz625V1HjlrE0kM",
+    "is_paid": false,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 5,
+     "votes_count": 1900,
+     "rating_max": 5
+    },
+    "cid": "8363615339161131659",
+    "rectangle": null
+   }
+  ]
+ }
+}

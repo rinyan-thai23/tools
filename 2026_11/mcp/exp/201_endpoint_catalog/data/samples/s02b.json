@@ -1,0 +1,432 @@
+{
+ "id": "s02b",
+ "path": "serp/google/maps/live/advanced",
+ "request": {
+  "keyword": "kimono rental",
+  "location_code": 2392,
+  "language_code": "en",
+  "depth": 20
+ },
+ "status": "Ok.",
+ "cost": 0.002,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "kimono rental",
+  "type": "maps",
+  "se_domain": "google.com",
+  "location_code": 2392,
+  "language_code": "en",
+  "check_url": "https://google.co.jp/maps/search/kimono+rental/@36.204824,138.252924,4z?hl=en&gl=JP&uule=w+CAIQIFISCS8Zf9cPTmc0EURSZnzUdUL1",
+  "datetime": "2026-12-25 07:32:30 +00:00",
+  "spell": null,
+  "refinement_chips": null,
+  "item_types": [
+   "maps_search"
+  ],
+  "se_results_count": 0,
+  "items_count": 20,
+  "items": [
+   {
+    "type": "maps_search",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "domain": "kimono.vip",
+    "title": "Best flower kimono rental service",
+    "original_title": "和服出租花都 Best Flower Kimono",
+    "url": "http://kimono.vip/",
+    "contact_url": null,
+    "contributor_url": "https://maps.google.com/maps/contrib/114517067089347134080",
+    "book_online_url": null,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.9,
+     "votes_count": 280,
+     "rating_max": null
+    },
+    "hotel_rating": null,
+    "price_level": null,
+    "snippet": "岩橋ビル 227 Nijuikkencho 東山, Higashiyama Ward, Kyoto, 605-0077",
+    "address": "岩橋ビル 227 Nijuikkencho 東山, Higashiyama Ward, Kyoto, 605-0077",
+    "address_info": {
+     "borough": "Nijuikkencho, Higashiyama Ward",
+     "address": "岩橋ビル 227 Nijuikkencho 東山",
+     "city": "Kyoto",
+     "zip": "605-0077",
+     "region": "Kyoto",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJKfRILsAIAWAR2stbyb72oJ4",
+    "phone": "+8175-585-5500",
+    "total_photos": 945,
+    "category": "Costume rental service",
+    "additional_categories": [
+     "Photography service"
+    ],
+    "category_ids": null,
+    "work_hours": {
+     "timetable": {
+      "sunday": [
+       {
+        "open": {
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "hour": 18,
+         "minute": 0
+        }
+       }
+      ],
+      "monday": [
+       {
+        "open": {
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "hour": 18,
+         "minute": 0
+        }
+       }
+      ],
+      "tuesday": [
+       {
+        "open": {
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "hour": 18,
+         "minute": 0
+        }
+       }
+      ],
+      "wednesday": [
+       {
+        "open": {
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "hour": 18,
+         "minute": 0
+        }
+       }
+      ],
+      "thursday": [
+       {
+        "open": {
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "hour": 18,
+         "minute": 0
+        }
+       }
+      ],
+      "friday": [
+       {
+        "open": {
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "hour": 18,
+         "minute": 0
+        }
+       }
+      ],
+      "saturday": [
+       {
+        "open": {
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "hour": 18,
+         "minute": 0
+        }
+       }
+      ]
+     },
+     "current_status": "open"
+    },
+    "feature_id": "0x600108c02e48f429:0x9ea0f6bec95bcbda",
+    "cid": "11430407153548774362",
+    "latitude": 35.0040039,
+    "longitude": 135.7730126,
+    "is_claimed": true,
+    "local_justifications": null,
+    "is_directory_item": false
+   },
+   {
+    "type": "maps_search",
+    "rank_group": 2,
+    "rank_absolute": 2,
+    "domain": "az-hitachinaka.com",
+    "title": "Kimono Rental Hana",
+    "original_title": null,
+    "url": "https://az-hitachinaka.com/",
+    "contact_url": null,
+    "contributor_url": "https://maps.google.com/maps/contrib/106311763683846227537",
+    "book_online_url": null,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 5,
+     "votes_count": 52,
+     "rating_max": null
+    },
+    "hotel_rating": null,
+    "price_level": null,
+    "snippet": "〒111-0032 Tokyo, Taito City, Asakusa, 1 Chome−18−11 Grand Gate Asakusa 5F",
+    "address": "〒111-0032 Tokyo, Taito City, Asakusa, 1 Chome−18−11 Grand Gate Asakusa 5F",
+    "address_info": {
+     "borough": "1 Chome Asakusa",
+     "address": "Asakusa, 1 Chome−18−11 Grand Gate Asakusa 5F",
+     "city": "Taito City",
+     "zip": "111-0032",
+     "region": "Tokyo",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJvcjxxQWPGGARLcan-8-_9H0",
+    "phone": "+8190-9973-5836",
+    "total_photos": 25,
+    "category": "Costume rental service",
+    "additional_categories": [
+     "Make-up artist",
+     "Photography service"
+    ],
+    "category_ids": null,
+    "work_hours": {
+     "timetable": {
+      "sunday": [
+       {
+        "open": {
+         "hour": 8,
+         "minute": 0
+        },
+        "close": {
+         "hour": 19,
+         "minute": 0
+        }
+       }
+      ],
+      "monday": [
+       {
+        "open": {
+         "hour": 8,
+         "minute": 0
+        },
+        "close": {
+         "hour": 19,
+         "minute": 0
+        }
+       }
+      ],
+      "tuesday": [
+       {
+        "open": {
+         "hour": 8,
+         "minute": 0
+        },
+        "close": {
+         "hour": 19,
+         "minute": 0
+        }
+       }
+      ],
+      "wednesday": [
+       {
+        "open": {
+         "hour": 8,
+         "minute": 0
+        },
+        "close": {
+         "hour": 19,
+         "minute": 0
+        }
+       }
+      ],
+      "thursday": [
+       {
+        "open": {
+         "hour": 8,
+         "minute": 0
+        },
+        "close": {
+         "hour": 19,
+         "minute": 0
+        }
+       }
+      ],
+      "friday": [
+       {
+        "open": {
+         "hour": 8,
+         "minute": 0
+        },
+        "close": {
+         "hour": 19,
+         "minute": 0
+        }
+       }
+      ],
+      "saturday": [
+       {
+        "open": {
+         "hour": 8,
+         "minute": 0
+        },
+        "close": {
+         "hour": 20,
+         "minute": 0
+        }
+       }
+      ]
+     },
+     "current_status": "open"
+    },
+    "feature_id": "0x60188f05c5f1c8bd:0x7df4bfcffba7c62d",
+    "cid": "9076090049059604013",
+    "latitude": 35.7114784,
+    "longitude": 139.796045,
+    "is_claimed": true,
+    "local_justifications": null,
+    "is_directory_item": false
+   },
+   {
+    "type": "maps_search",
+    "rank_group": 3,
+    "rank_absolute": 3,
+    "domain": null,
+    "title": "Nameless Kimono Rental(無名和服)",
+    "original_title": null,
+    "url": null,
+    "contact_url": null,
+    "contributor_url": "https://maps.google.com/maps/contrib/110194951836547868756",
+    "book_online_url": null,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 5,
+     "votes_count": 102,
+     "rating_max": null
+    },
+    "hotel_rating": null,
+    "price_level": null,
+    "snippet": "559-9 Yugyomaecho, Higashiyama Ward, Kyoto, 605-0846",
+    "address": "559-9 Yugyomaecho, Higashiyama Ward, Kyoto, 605-0846",
+    "address_info": {
+     "borough": "Yugyomaecho, Higashiyama Ward",
+     "address": "559-9 Yugyomaecho",
+     "city": "Kyoto",
+     "zip": "605-0846",
+     "region": "Kyoto",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJs1CrdIMJAWARiDVbeFhYJ2k",
+    "phone": "+8175-744-6977",
+    "total_photos": 122,
+    "category": "Costume rental service",
+    "additional_categories": null,
+    "category_ids": null,
+    "work_hours": {
+     "timetable": {
+      "sunday": [
+       {
+        "open": {
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "hour": 18,
+         "minute": 0
+        }
+       }
+      ],
+      "monday": [
+       {
+        "open": {
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "hour": 18,
+         "minute": 0
+        }
+       }
+      ],
+      "tuesday": [
+       {
+        "open": {
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "hour": 18,
+         "minute": 0
+        }
+       }
+      ],
+      "wednesday": [
+       {
+        "open": {
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "hour": 18,
+         "minute": 0
+        }
+       }
+      ],
+      "thursday": [
+       {
+        "open": {
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "hour": 18,
+         "minute": 0
+        }
+       }
+      ],
+      "friday": [
+       {
+        "open": {
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "hour": 18,
+         "minute": 0
+        }
+       }
+      ],
+      "saturday": [
+       {
+        "open": {
+         "hour": 9,
+         "minute": 0
+        },
+        "close": {
+         "hour": 18,
+         "minute": 0
+        }
+       }
+      ]
+     },
+     "current_status": "open"
+    },
+    "feature_id": "0x6001098374ab50b3:0x69275858785b3588",
+    "cid": "7577122035073758600",
+    "latitude": 34.9947308,
+    "longitude": 135.7764521,
+    "is_claimed": true,
+    "local_justifications": null,
+    "is_directory_item": false
+   }
+  ]
+ }
+}

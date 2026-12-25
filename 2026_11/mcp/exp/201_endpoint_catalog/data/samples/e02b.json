@@ -1,0 +1,172 @@
+{
+ "id": "e02b",
+ "path": "business_data/business_listings/categories_aggregation/live",
+ "request": {
+  "categories": [
+   "candy_store"
+  ],
+  "filters": [
+   "address_info.country_code",
+   "=",
+   "JP"
+  ]
+ },
+ "status": "Ok.",
+ "cost": 0.048,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "total_count": 139,
+  "count": 100,
+  "offset": null,
+  "offset_token": null,
+  "items": [
+   {
+    "type": "business_category",
+    "categories": [
+     "candy_store"
+    ],
+    "aggregation": {
+     "top_categories": {
+      "candy_store": 383,
+      "meal_takeaway": 83,
+      "coffee_shop": 77,
+      "soft_drinks_shop": 71,
+      "dating_service": 70,
+      "hot_dog_restaurant": 70,
+      "movie_theater": 70,
+      "popcorn_store": 70,
+      "shopping_center": 67,
+      "beer_distributor": 63
+     },
+     "top_countries": {
+      "JP": 383
+     },
+     "websites_count": 153,
+     "count": 383,
+     "top_attributes": {
+      "quick_visit": 198,
+      "pay_credit_card": 137,
+      "pay_epayment_paypay": 126,
+      "has_wheelchair_accessible_entrance": 124,
+      "has_wheelchair_accessible_parking": 95,
+      "pay_epayment_rakuten_pay": 89,
+      "pay_mobile_nfc": 88,
+      "pay_debit_card": 82,
+      "has_restroom": 77,
+      "has_wheelchair_accessible_restroom": 77
+     },
+     "top_place_topics": {
+      "Late show": 20,
+      "staff's response": 20,
+      "COVID-19 measures": 16,
+      "late show": 14,
+      "child": 13,
+      "covid-19 measures": 13,
+      "Staff service": 12,
+      "not crowded": 12,
+      "number of screens": 12,
+      "candy apples": 11
+     }
+    }
+   },
+   {
+    "type": "business_category",
+    "categories": [
+     "meal_takeaway"
+    ],
+    "aggregation": {
+     "top_categories": {
+      "candy_store": 83,
+      "meal_takeaway": 83,
+      "soft_drinks_shop": 71,
+      "coffee_shop": 70,
+      "dating_service": 70,
+      "hot_dog_restaurant": 70,
+      "movie_theater": 70,
+      "popcorn_store": 70,
+      "shopping_center": 70,
+      "beer_distributor": 62
+     },
+     "top_countries": {
+      "JP": 83
+     },
+     "websites_count": 6,
+     "count": 83,
+     "top_attributes": {
+      "has_wheelchair_accessible_entrance": 75,
+      "has_wheelchair_accessible_restroom": 75,
+      "has_wheelchair_accessible_parking": 64,
+      "pay_credit_card": 56,
+      "welcomes_children": 56,
+      "has_restroom": 53,
+      "pay_epayment_paypay": 53,
+      "serves_food": 45,
+      "pay_epayment_transit_ic": 44,
+      "pay_epayment_rakuten_pay": 43
+     },
+     "top_place_topics": {
+      "number of screens": 23,
+      "staff's response": 22,
+      "Late show": 21,
+      "late show": 21,
+      "not crowded": 18,
+      "covid-19 measures": 17,
+      "COVID-19 measures": 16,
+      "caramel popcorn": 13,
+      "IMAX": 10,
+      "Number of screens": 9
+     }
+    }
+   },
+   {
+    "type": "business_category",
+    "categories": [
+     "coffee_shop"
+    ],
+    "aggregation": {
+     "top_categories": {
+      "candy_store": 77,
+      "coffee_shop": 77,
+      "dating_service": 70,
+      "hot_dog_restaurant": 70,
+      "meal_takeaway": 70,
+      "movie_theater": 70,
+      "popcorn_store": 70,
+      "shopping_center": 70,
+      "soft_drinks_shop": 70,
+      "beer_distributor": 62
+     },
+     "top_countries": {
+      "JP": 77
+     },
+     "websites_count": 5,
+     "count": 77,
+     "top_attributes": {
+      "has_wheelchair_accessible_entrance": 71,
+      "has_wheelchair_accessible_restroom": 70,
+      "has_wheelchair_accessible_parking": 59,
+      "has_restroom": 50,
+      "pay_credit_card": 48,
+      "pay_epayment_paypay": 48,
+      "welcomes_children": 48,
+      "serves_food": 46,
+      "pay_epayment_rakuten_pay": 45,
+      "pay_epayment_aupay": 41
+     },
+     "top_place_topics": {
+      "number of screens": 23,
+      "staff's response": 23,
+      "late show": 22,
+      "Late show": 21,
+      "not crowded": 18,
+      "covid-19 measures": 17,
+      "COVID-19 measures": 16,
+      "caramel popcorn": 13,
+      "IMAX": 10,
+      "Number of screens": 9
+     }
+    }
+   }
+  ]
+ }
+}

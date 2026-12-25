@@ -1,0 +1,163 @@
+{
+ "id": "k04",
+ "path": "keywords_data/dataforseo_trends/subregion_interests/live",
+ "request": {
+  "keywords": [
+   "ryokan",
+   "japan ramen",
+   "kimono rental japan",
+   "dagashi"
+  ],
+  "location_code": 2840,
+  "type": "web",
+  "time_range": "past_12_months"
+ },
+ "status": "Ok.",
+ "cost": 0.0024,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keywords": [
+   "ryokan",
+   "japan ramen",
+   "kimono rental japan"
+  ],
+  "type": "trends",
+  "location_code": 2840,
+  "language_code": null,
+  "datetime": "2026-12-25 07:33:44 +00:00",
+  "items_count": 1,
+  "items": [
+   {
+    "position": 1,
+    "type": "subregion_interests",
+    "keywords": [
+     "ryokan",
+     "japan ramen",
+     "kimono rental japan"
+    ],
+    "interests": [
+     {
+      "keyword": "ryokan",
+      "values": [
+       {
+        "geo_id": null,
+        "geo_name": "Alabama",
+        "value": 19
+       },
+       {
+        "geo_id": null,
+        "geo_name": "Alaska",
+        "value": 0
+       },
+       {
+        "geo_id": null,
+        "geo_name": "Arizona",
+        "value": 19
+       }
+      ]
+     },
+     {
+      "keyword": "japan ramen",
+      "values": [
+       {
+        "geo_id": null,
+        "geo_name": "Alabama",
+        "value": 20
+       },
+       {
+        "geo_id": null,
+        "geo_name": "Alaska",
+        "value": 0
+       },
+       {
+        "geo_id": null,
+        "geo_name": "Arizona",
+        "value": 9
+       }
+      ]
+     },
+     {
+      "keyword": "kimono rental japan",
+      "values": [
+       {
+        "geo_id": null,
+        "geo_name": "Alabama",
+        "value": 0
+       },
+       {
+        "geo_id": null,
+        "geo_name": "Alaska",
+        "value": 100
+       },
+       {
+        "geo_id": null,
+        "geo_name": "Arizona",
+        "value": 0
+       }
+      ]
+     }
+    ],
+    "interests_comparison": {
+     "items": [
+      {
+       "geo_id": null,
+       "geo_name": "Alabama",
+       "values": [
+        75,
+        17,
+        0
+       ]
+      },
+      {
+       "geo_id": null,
+       "geo_name": "Alaska",
+       "values": [
+        0,
+        0,
+        50
+       ]
+      },
+      {
+       "geo_id": null,
+       "geo_name": "Arizona",
+       "values": [
+        84,
+        8,
+        0
+       ]
+      }
+     ],
+     "absolute_items": [
+      {
+       "geo_id": null,
+       "geo_name": "Alabama",
+       "values": [
+        19,
+        4,
+        0
+       ]
+      },
+      {
+       "geo_id": null,
+       "geo_name": "Alaska",
+       "values": [
+        0,
+        0,
+        13
+       ]
+      },
+      {
+       "geo_id": null,
+       "geo_name": "Arizona",
+       "values": [
+        19,
+        2,
+        0
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

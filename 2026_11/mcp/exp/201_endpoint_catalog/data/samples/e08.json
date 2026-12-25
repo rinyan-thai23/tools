@@ -1,0 +1,107 @@
+{
+ "id": "e08",
+ "path": "business_data/google/hotel_searches/live",
+ "request": {
+  "keyword": "ryokan kyoto",
+  "location_code": 2392,
+  "language_code": "en",
+  "depth": 5
+ },
+ "status": "Ok.",
+ "cost": 0.004,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "ryokan kyoto, Japan",
+  "location_code": 2392,
+  "language_code": "en",
+  "check_url": "https://www.google.co.jp/travel/search?q=ryokan+kyoto%2c+Japan&hl=en&gl=JP&ap=KigKEgkA2IdDZ8v4PxHPPJlik3xbQBISCWyYMA8Kt1FAEYF52Dbm0WRAMAA&ts=CAESCAoCCAMKAggDGl8KQRIVOhNyeW9rYW4ga3lvdG8sIEphcGFuGigKEgkA2IdDZ8v4PxHPPJlik3xbQBISCWyYMA8Kt1FAEYF…",
+  "datetime": "2026-12-25 07:36:45 +00:00",
+  "items_count": 18,
+  "items": [
+   {
+    "type": "hotel_search_item",
+    "hotel_identifier": "ChgIns6PyrS8s5PhARoLL2cvMXRzMXMzeDcQAQ",
+    "title": "Gion Ryokan Karaku",
+    "stars": 4,
+    "is_paid": false,
+    "location": {
+     "latitude": 35.0019564,
+     "longitude": 135.7791938
+    },
+    "reviews": {
+     "value": 4.1,
+     "votes_count": 242,
+     "mentions": null,
+     "other_sites_reviews": null
+    },
+    "prices": {
+     "price": 148,
+     "price_without_discount": null,
+     "currency": "USD",
+     "discount_text": "43% less than usual",
+     "check_in": "2026-12-26 00:00:00 +00:00",
+     "check_out": "2026-12-27 00:00:00 +00:00",
+     "visitors": 2,
+     "items": null,
+     "prices_by_dates": null
+    }
+   },
+   {
+    "type": "hotel_search_item",
+    "hotel_identifier": "ChkIkfSA-tzR8fUyGg0vZy8xMWtxcnIycDVoEAE",
+    "title": "HATSUNE GUESTHOUSE",
+    "stars": 2,
+    "is_paid": false,
+    "location": {
+     "latitude": 34.9934595,
+     "longitude": 135.7657049
+    },
+    "reviews": {
+     "value": 5,
+     "votes_count": 411,
+     "mentions": null,
+     "other_sites_reviews": null
+    },
+    "prices": {
+     "price": 64,
+     "price_without_discount": null,
+     "currency": "USD",
+     "discount_text": null,
+     "check_in": "2026-12-26 00:00:00 +00:00",
+     "check_out": "2026-12-27 00:00:00 +00:00",
+     "visitors": 2,
+     "items": null,
+     "prices_by_dates": null
+    }
+   },
+   {
+    "type": "hotel_search_item",
+    "hotel_identifier": "ChcIw4zSpNzAl9djGgsvZy8xdGhzcjhrYxAB",
+    "title": "Fujiya Ryokan",
+    "stars": 3,
+    "is_paid": false,
+    "location": {
+     "latitude": 34.9885464,
+     "longitude": 135.7603365
+    },
+    "reviews": {
+     "value": 4.8,
+     "votes_count": 131,
+     "mentions": null,
+     "other_sites_reviews": null
+    },
+    "prices": {
+     "price": 77,
+     "price_without_discount": null,
+     "currency": "USD",
+     "discount_text": null,
+     "check_in": "2026-12-26 00:00:00 +00:00",
+     "check_out": "2026-12-27 00:00:00 +00:00",
+     "visitors": 2,
+     "items": null,
+     "prices_by_dates": null
+    }
+   }
+  ]
+ }
+}

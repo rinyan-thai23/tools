@@ -1,0 +1,100 @@
+{
+ "id": "s07",
+ "path": "serp/google/ai_mode/live/advanced",
+ "request": {
+  "keyword": "first trip to Japan, avoiding crowds: which regional towns, where to stay and eat",
+  "location_code": 2840,
+  "language_code": "en"
+ },
+ "status": "Ok.",
+ "cost": 0.004,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "first trip to Japan, avoiding crowds: which regional towns, where to stay and eat",
+  "type": "ai_mode",
+  "se_domain": "google.com",
+  "location_code": 2840,
+  "language_code": "en",
+  "check_url": "https://www.google.com/search?q=first%20trip%20to%20Japan%2C%20avoiding%20crowds%3A%20which%20regional%20towns%2C%20where%20to%20stay%20and%20eat&hl=en&gl=US&udm=50&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+  "datetime": "2026-12-25 07:33:37 +00:00",
+  "spell": null,
+  "refinement_chips": null,
+  "item_types": [
+   "ai_overview"
+  ],
+  "se_results_count": 0,
+  "items_count": 1,
+  "items": [
+   {
+    "type": "ai_overview",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "page": 1,
+    "position": "left",
+    "markdown": "To dodge the Golden Route crush on a first trip to Japan without sacrificing easy trains or iconic culture, focus on  [Highlight start] **Onomichi**, **Kurashiki**, **Takayama** , and **Sendai** [Highlight end] —towns that keep traditional …",
+    "items": [
+     {
+      "type": "ai_overview_element",
+      "position": "left",
+      "title": null,
+      "markdown": "To dodge the Golden Route crush on a first trip to Japan without sacrificing easy trains or iconic culture, focus on  [Highlight start] **Onomichi**, **Kurashiki**, **Takayama** , and **Sendai** [Highlight end] —towns that keep traditional …",
+      "links": null,
+      "references": [
+       {
+        "type": "ai_overview_reference",
+        "position": "left",
+        "source": "Reddit",
+        "domain": "www.reddit.com",
+        "url": "https://www.reddit.com/r/JapanTravelTips/comments/1eamxra/first_time_traveling_to_japan_which_less/",
+        "title": "First time traveling to japan which less tourist/crowded place is worth ..."
+       },
+       {
+        "type": "ai_overview_reference",
+        "position": "left",
+        "source": "Ponytail Journal",
+        "domain": "ponytailjournal.com",
+        "url": "https://ponytailjournal.com/funnest-things/annes-guide-to-takayama-and-kanazawa",
+        "title": "anne's guide to takayama and kanazawa. - Ponytail Journal"
+       }
+      ]
+     },
+     {
+      "type": "ai_overview_element",
+      "position": "left",
+      "title": "Regional Towns Worth Base-Camping",
+      "markdown": "---\n\n![Onomichi](https://api.dataforseo.com/cdn/i/12250733-1289-0139-0000-5e55c3681ac4:40)\n![Onomichi](https://api.dataforseo.com/cdn/i/12250733-1289-0139-0000-5e55c3681ac4:41)\n![Onomichi](https://api.dataforseo.com/cdn/i/12250733-1289-0139…",
+      "links": null,
+      "references": null
+     },
+     {
+      "type": "ai_overview_element",
+      "position": "left",
+      "title": null,
+      "markdown": "---\n\n![Kurashiki](https://api.dataforseo.com/cdn/i/12250733-1289-0139-0000-5e55c3681ac4:50)\n![Kurashiki](https://api.dataforseo.com/cdn/i/12250733-1289-0139-0000-5e55c3681ac4:51)\n![Kurashiki](https://api.dataforseo.com/cdn/i/12250733-1289-0…",
+      "links": null,
+      "references": null
+     }
+    ],
+    "references": [
+     {
+      "type": "ai_overview_reference",
+      "position": "right",
+      "source": "Reddit",
+      "domain": "www.reddit.com",
+      "url": "https://www.reddit.com/r/JapanTravelTips/comments/1eamxra/first_time_traveling_to_japan_which_less/",
+      "title": "First time traveling to japan which less tourist/crowded place is worth ..."
+     },
+     {
+      "type": "ai_overview_reference",
+      "position": "right",
+      "source": "Ponytail Journal",
+      "domain": "ponytailjournal.com",
+      "url": "https://ponytailjournal.com/funnest-things/annes-guide-to-takayama-and-kanazawa",
+      "title": "anne's guide to takayama and kanazawa. - Ponytail Journal"
+     }
+    ],
+    "rectangle": null
+   }
+  ]
+ }
+}

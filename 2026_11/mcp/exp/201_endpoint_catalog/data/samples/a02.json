@@ -1,0 +1,100 @@
+{
+ "id": "a02",
+ "path": "app_data/apple/app_searches/task_post",
+ "request": {
+  "keyword": "japan travel",
+  "location_code": 2840,
+  "language_code": "en",
+  "depth": 10
+ },
+ "status": "Ok.",
+ "cost": 0.0012,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "japan travel",
+  "se_domain": "itunes.apple.com",
+  "location_code": 2840,
+  "language_code": "en",
+  "check_url": null,
+  "datetime": "2026-12-25 07:38:34 +00:00",
+  "se_results_count": 250,
+  "items_count": 100,
+  "items": [
+   {
+    "type": "app_store_search_organic",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "position": "left",
+    "app_id": "686373726",
+    "title": "Japan Travel - Smart Transit",
+    "url": "https://apps.apple.com/us/app/japan-travel-smart-transit/id686373726",
+    "reviews_count": 2649,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.68743,
+     "votes_count": 2649,
+     "rating_max": 5
+    },
+    "is_free": true,
+    "price": {
+     "current": 0,
+     "regular": null,
+     "max_value": null,
+     "currency": "USD",
+     "is_price_range": false,
+     "displayed_price": null
+    }
+   },
+   {
+    "type": "app_store_search_organic",
+    "rank_group": 2,
+    "rank_absolute": 2,
+    "position": "left",
+    "app_id": "1254341709",
+    "title": "GO / Taxi app for Japan visit",
+    "url": "https://apps.apple.com/us/app/go-taxi-app-for-japan-visit/id1254341709",
+    "reviews_count": 14524,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.87868,
+     "votes_count": 14524,
+     "rating_max": 5
+    },
+    "is_free": true,
+    "price": {
+     "current": 0,
+     "regular": null,
+     "max_value": null,
+     "currency": "USD",
+     "is_price_range": false,
+     "displayed_price": null
+    }
+   },
+   {
+    "type": "app_store_search_organic",
+    "rank_group": 3,
+    "rank_absolute": 3,
+    "position": "left",
+    "app_id": "1156875272",
+    "title": "Suica",
+    "url": "https://apps.apple.com/us/app/suica/id1156875272",
+    "reviews_count": 436,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 2.69266,
+     "votes_count": 436,
+     "rating_max": 5
+    },
+    "is_free": true,
+    "price": {
+     "current": 0,
+     "regular": null,
+     "max_value": null,
+     "currency": "USD",
+     "is_price_range": false,
+     "displayed_price": null
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,578 @@
+{
+ "id": "l11",
+ "path": "dataforseo_labs/google/domain_intersection/live",
+ "request": {
+  "target1": "japan-guide.com",
+  "target2": "japan.travel",
+  "location_code": 2840,
+  "language_code": "en",
+  "limit": 10
+ },
+ "status": "Ok.",
+ "cost": 0.0132,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "se_type": "google",
+  "target1": "japan-guide.com",
+  "target2": "japan.travel",
+  "location_code": 2840,
+  "language_code": "en",
+  "total_count": 40757,
+  "items_count": 10,
+  "items": [
+   {
+    "se_type": "google",
+    "keyword_data": {
+     "se_type": "google",
+     "keyword": "sushi",
+     "location_code": 2840,
+     "language_code": "en",
+     "keyword_info": {
+      "se_type": "google",
+      "last_updated_time": "2026-12-10 12:06:07 +00:00",
+      "competition": 0.20999999344348907,
+      "competition_level": "LOW",
+      "cpc": 0.49000000953674316,
+      "search_volume": 2240000,
+      "low_top_of_page_bid": 0.6299999952316284,
+      "high_top_of_page_bid": 2.990000009536743,
+      "categories": [
+       10015,
+       10015,
+       10128
+      ],
+      "monthly_searches": [
+       {
+        "year": 2026,
+        "month": 11,
+        "search_volume": 1830000
+       },
+       {
+        "year": 2026,
+        "month": 10,
+        "search_volume": 1830000
+       },
+       {
+        "year": 2026,
+        "month": 9,
+        "search_volume": 1830000
+       }
+      ],
+      "search_volume_trend": {
+       "monthly": 0,
+       "quarterly": 0,
+       "yearly": 0
+      }
+     },
+     "keyword_info_normalized_with_bing": null,
+     "keyword_info_normalized_with_clickstream": null,
+     "clickstream_keyword_info": null,
+     "keyword_properties": {
+      "se_type": "google",
+      "core_keyword": null,
+      "synonym_clustering_algorithm": null,
+      "keyword_difficulty": 36,
+      "detected_language": "en",
+      "is_another_language": false
+     },
+     "serp_info": null,
+     "avg_backlinks_info": {
+      "se_type": "google",
+      "backlinks": 663.5,
+      "dofollow": 494.3999938964844,
+      "referring_pages": 581.2000122070312,
+      "referring_domains": 276.8999938964844,
+      "referring_main_domains": 243.60000610351562,
+      "rank": 234.1999969482422,
+      "main_domain_rank": 343.79998779296875,
+      "last_updated_time": "2026-12-15 14:39:32 +00:00"
+     },
+     "search_intent_info": {
+      "se_type": "google",
+      "main_intent": "informational",
+      "foreign_intent": null,
+      "last_updated_time": "2026-04-28 21:49:59 +00:00"
+     }
+    },
+    "first_domain_serp_element": {
+     "se_type": "google",
+     "type": "organic",
+     "rank_group": 14,
+     "rank_absolute": 19,
+     "position": "left",
+     "domain": "www.japan-guide.com",
+     "title": "Sushi",
+     "url": "https://www.japan-guide.com/e/e2038.html",
+     "breadcrumb": "https://www.japan-guide.com › ...",
+     "website_name": "Japan Guide",
+     "is_image": true,
+     "is_video": false,
+     "is_featured_snippet": false,
+     "is_malicious": false,
+     "checks": [
+      "is_image",
+      "from_web"
+     ],
+     "description": "Jun 1, 2025 — Sushi (寿司 or 鮨) is the most famous Japanese dish outside of Japan, and one of the most popular dishes among the Japanese. In Japan, sushi ... Read more",
+     "pre_snippet": "06/01/2025 00:00:00",
+     "extended_snippet": null,
+     "amp_version": false,
+     "rating": null,
+     "highlighted": [
+      "Sushi"
+     ],
+     "links": [
+      {
+       "type": "link_element",
+       "title": "Read more",
+       "description": null,
+       "url": "https://www.japan-guide.com/e/e2038.html#:~:text=Sushi%20(%E5%AF%BF%E5%8F%B8%20or%20%E9%AE%A8)%20is,occasions%2C%20such%20as%20a%20celebration."
+      }
+     ],
+     "about_this_result": null,
+     "main_domain": "japan-guide.com",
+     "relative_url": "/e/e2038.html",
+     "etv": 5833.57421875,
+     "estimated_paid_traffic_cost": 2858.451416015625,
+     "clickstream_etv": null,
+     "rank_changes": {
+      "previous_rank_absolute": 32,
+      "is_new": false,
+      "is_up": true,
+      "is_down": false
+     },
+     "backlinks_info": {
+      "referring_domains": 126,
+      "referring_main_domains": 123,
+      "referring_pages": 198,
+      "dofollow": 140,
+      "backlinks": 233,
+      "time_update": "2026-12-11 22:28:05 +00:00"
+     },
+     "rank_info": {
+      "page_rank": 273,
+      "main_domain_rank": 498
+     }
+    },
+    "second_domain_serp_element": {
+     "se_type": "google",
+     "type": "organic",
+     "rank_group": 6,
+     "rank_absolute": 10,
+     "position": "left",
+     "domain": "www.japan.travel",
+     "title": "Sushi in Japan Guide",
+     "url": "https://www.japan.travel/en/guide/sushi-in-japan/",
+     "breadcrumb": "https://www.japan.travel › guide › sushi-in-japan",
+     "website_name": "Japan National Tourism Organization (JNTO)",
+     "is_image": true,
+     "is_video": false,
+     "is_featured_snippet": false,
+     "is_malicious": false,
+     "checks": [
+      "is_image",
+      "from_web"
+     ],
+     "description": "Sushi is Japan&#39;s most famous dish. Sushi refers to the slightly sweet, vinegared rice, sometimes called shari, paired with a garnish—or neta—of seafood, ...",
+     "pre_snippet": null,
+     "extended_snippet": null,
+     "amp_version": false,
+     "rating": null,
+     "highlighted": [
+      "Sushi is Japan&#39;s most famous dish"
+     ],
+     "links": null,
+     "about_this_result": null,
+     "main_domain": "japan.travel",
+     "relative_url": "/en/guide/sushi-in-japan/",
+     "etv": 9356.2919921875,
+     "estimated_paid_traffic_cost": 4584.5830078125,
+     "clickstream_etv": null,
+     "rank_changes": {
+      "previous_rank_absolute": 14,
+      "is_new": false,
+      "is_up": true,
+      "is_down": false
+     },
+     "backlinks_info": {
+      "referring_domains": 105,
+      "referring_main_domains": 101,
+      "referring_pages": 481,
+      "dofollow": 469,
+      "backlinks": 663,
+      "time_update": "2026-12-12 00:20:59 +00:00"
+     },
+     "rank_info": {
+      "page_rank": 319,
+      "main_domain_rank": 525
+     }
+    }
+   },
+   {
+    "se_type": "google",
+    "keyword_data": {
+     "se_type": "google",
+     "keyword": "ramen",
+     "location_code": 2840,
+     "language_code": "en",
+     "keyword_info": {
+      "se_type": "google",
+      "last_updated_time": "2026-12-13 14:59:06 +00:00",
+      "competition": 0.3499999940395355,
+      "competition_level": "MEDIUM",
+      "cpc": 0.36000001430511475,
+      "search_volume": 1000000,
+      "low_top_of_page_bid": 0.1899999976158142,
+      "high_top_of_page_bid": 1.899999976158142,
+      "categories": [
+       10015,
+       10015,
+       10128
+      ],
+      "monthly_searches": [
+       {
+        "year": 2026,
+        "month": 11,
+        "search_volume": 1000000
+       },
+       {
+        "year": 2026,
+        "month": 10,
+        "search_volume": 1000000
+       },
+       {
+        "year": 2026,
+        "month": 9,
+        "search_volume": 1000000
+       }
+      ],
+      "search_volume_trend": {
+       "monthly": 0,
+       "quarterly": 0,
+       "yearly": -18
+      }
+     },
+     "keyword_info_normalized_with_bing": null,
+     "keyword_info_normalized_with_clickstream": null,
+     "clickstream_keyword_info": null,
+     "keyword_properties": {
+      "se_type": "google",
+      "core_keyword": null,
+      "synonym_clustering_algorithm": "keyword_metrics",
+      "keyword_difficulty": 27,
+      "detected_language": "ca",
+      "is_another_language": true
+     },
+     "serp_info": null,
+     "avg_backlinks_info": {
+      "se_type": "google",
+      "backlinks": 377.6000061035156,
+      "dofollow": 261.6000061035156,
+      "referring_pages": 302,
+      "referring_domains": 144.39999389648438,
+      "referring_main_domains": 136.6999969482422,
+      "rank": 184.6999969482422,
+      "main_domain_rank": 452.29998779296875,
+      "last_updated_time": "2026-12-15 14:53:27 +00:00"
+     },
+     "search_intent_info": {
+      "se_type": "google",
+      "main_intent": "informational",
+      "foreign_intent": null,
+      "last_updated_time": "2026-04-29 18:56:23 +00:00"
+     }
+    },
+    "first_domain_serp_element": {
+     "se_type": "google",
+     "type": "organic",
+     "rank_group": 48,
+     "rank_absolute": 55,
+     "position": "left",
+     "domain": "www.japan-guide.com",
+     "title": "Ramen",
+     "url": "https://www.japan-guide.com/e/e2042.html",
+     "breadcrumb": "https://www.japan-guide.com › ...",
+     "website_name": "Japan Guide",
+     "is_image": true,
+     "is_video": false,
+     "is_featured_snippet": false,
+     "is_malicious": false,
+     "checks": [
+      "is_image",
+      "from_web"
+     ],
+     "description": "Jun 1, 2025 — Ramen (ラーメン) is a noodle soup dish that was originally imported from China and has become one of the most popular dishes in Japan in ... Read more",
+     "pre_snippet": "06/01/2025 00:00:00",
+     "extended_snippet": null,
+     "amp_version": false,
+     "rating": null,
+     "highlighted": [
+      "Ramen"
+     ],
+     "links": [
+      {
+       "type": "link_element",
+       "title": "Read more",
+       "description": null,
+       "url": "https://www.japan-guide.com/e/e2042.html#:~:text=Ramen%20(%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3)%20is%20a%20noodle,in%20Japan%20in%20recent%20decades."
+      }
+     ],
+     "about_this_result": null,
+     "main_domain": "japan-guide.com",
+     "relative_url": "/e/e2042.html",
+     "etv": 438.39971923828125,
+     "estimated_paid_traffic_cost": 157.8238983154297,
+     "clickstream_etv": null,
+     "rank_changes": {
+      "previous_rank_absolute": 33,
+      "is_new": false,
+      "is_up": false,
+      "is_down": true
+     },
+     "backlinks_info": {
+      "referring_domains": 132,
+      "referring_main_domains": 117,
+      "referring_pages": 225,
+      "dofollow": 201,
+      "backlinks": 274,
+      "time_update": "2026-12-11 22:43:51 +00:00"
+     },
+     "rank_info": {
+      "page_rank": 279,
+      "main_domain_rank": 498
+     }
+    },
+    "second_domain_serp_element": {
+     "se_type": "google",
+     "type": "organic",
+     "rank_group": 17,
+     "rank_absolute": 24,
+     "position": "left",
+     "domain": "www.japan.travel",
+     "title": "A Guide to Ramen in Japan",
+     "url": "https://www.japan.travel/en/guide/a-guide-to-ramen-in-japan/",
+     "breadcrumb": "https://www.japan.travel › guide › a-guide-to-ramen-in-...",
+     "website_name": "Japan National Tourism Organization (JNTO)",
+     "is_image": true,
+     "is_video": false,
+     "is_featured_snippet": false,
+     "is_malicious": false,
+     "checks": [
+      "is_image",
+      "from_web"
+     ],
+     "description": "With Chinese origins, ramen developed into Japan's soul food. The soup is based on either miso, shio, shoyu or tonkotsu stock, with customizable toppings.",
+     "pre_snippet": null,
+     "extended_snippet": null,
+     "amp_version": false,
+     "rating": null,
+     "highlighted": [
+      "ramen developed into Japan's soul food"
+     ],
+     "links": null,
+     "about_this_result": null,
+     "main_domain": "japan.travel",
+     "relative_url": "/en/guide/a-guide-to-ramen-in-japan/",
+     "etv": 2687.15087890625,
+     "estimated_paid_traffic_cost": 967.3743286132812,
+     "clickstream_etv": null,
+     "rank_changes": {
+      "previous_rank_absolute": 23,
+      "is_new": false,
+      "is_up": false,
+      "is_down": true
+     },
+     "backlinks_info": {
+      "referring_domains": 83,
+      "referring_main_domains": 80,
+      "referring_pages": 256,
+      "dofollow": 220,
+      "backlinks": 420,
+      "time_update": "2026-12-11 22:45:24 +00:00"
+     },
+     "rank_info": {
+      "page_rank": 272,
+      "main_domain_rank": 525
+     }
+    }
+   },
+   {
+    "se_type": "google",
+    "keyword_data": {
+     "se_type": "google",
+     "keyword": "japan",
+     "location_code": 2840,
+     "language_code": "en",
+     "keyword_info": {
+      "se_type": "google",
+      "last_updated_time": "2026-12-11 05:01:13 +00:00",
+      "competition": 0.009999999776482582,
+      "competition_level": "LOW",
+      "cpc": 2.5299999713897705,
+      "search_volume": 823000,
+      "low_top_of_page_bid": 0.49000000953674316,
+      "high_top_of_page_bid": 3,
+      "categories": [
+       10015,
+       10135,
+       10719
+      ],
+      "monthly_searches": [
+       {
+        "year": 2026,
+        "month": 11,
+        "search_volume": 673000
+       },
+       {
+        "year": 2026,
+        "month": 10,
+        "search_volume": 823000
+       },
+       {
+        "year": 2026,
+        "month": 9,
+        "search_volume": 823000
+       }
+      ],
+      "search_volume_trend": {
+       "monthly": -18,
+       "quarterly": -18,
+       "yearly": -18
+      }
+     },
+     "keyword_info_normalized_with_bing": null,
+     "keyword_info_normalized_with_clickstream": null,
+     "clickstream_keyword_info": null,
+     "keyword_properties": {
+      "se_type": "google",
+      "core_keyword": null,
+      "synonym_clustering_algorithm": "keyword_metrics",
+      "keyword_difficulty": 75,
+      "detected_language": "en",
+      "is_another_language": false
+     },
+     "serp_info": null,
+     "avg_backlinks_info": {
+      "se_type": "google",
+      "backlinks": 27450.099609375,
+      "dofollow": 18161.599609375,
+      "referring_pages": 23276.30078125,
+      "referring_domains": 1786.5999755859375,
+      "referring_main_domains": 1611,
+      "rank": 376.5,
+      "main_domain_rank": 552,
+      "last_updated_time": "2026-12-15 14:39:53 +00:00"
+     },
+     "search_intent_info": {
+      "se_type": "google",
+      "main_intent": "informational",
+      "foreign_intent": null,
+      "last_updated_time": "2026-04-28 01:44:18 +00:00"
+     }
+    },
+    "first_domain_serp_element": {
+     "se_type": "google",
+     "type": "organic",
+     "rank_group": 6,
+     "rank_absolute": 11,
+     "position": "left",
+     "domain": "www.japan-guide.com",
+     "title": "Japan Travel Guide - Destinations",
+     "url": "https://www.japan-guide.com/e/e623a.html",
+     "breadcrumb": "https://www.japan-guide.com › ...",
+     "website_name": "Japan Guide",
+     "is_image": true,
+     "is_video": false,
+     "is_featured_snippet": false,
+     "is_malicious": false,
+     "checks": [
+      "is_image"
+     ],
+     "description": "Tokyo••• Japan's capital and largest city. 2 Kyoto••• For over 1000 years the capital of Japan. 3 Osaka•• Largest city of the Kinki Region. 4 Nara••• Japan's ...",
+     "pre_snippet": null,
+     "extended_snippet": null,
+     "amp_version": false,
+     "rating": null,
+     "highlighted": [
+      "Tokyo••• Japan's capital and largest city"
+     ],
+     "links": null,
+     "about_this_result": null,
+     "main_domain": "japan-guide.com",
+     "relative_url": "/e/e623a.html",
+     "etv": 5965.43798828125,
+     "estimated_paid_traffic_cost": 15092.5576171875,
+     "clickstream_etv": null,
+     "rank_changes": {
+      "previous_rank_absolute": null,
+      "is_new": true,
+      "is_up": false,
+      "is_down": false
+     },
+     "backlinks_info": {
+      "referring_domains": 83,
+      "referring_main_domains": 78,
+      "referring_pages": 169,
+      "dofollow": 134,
+      "backlinks": 179,
+      "time_update": "2026-12-11 23:35:06 +00:00"
+     },
+     "rank_info": {
+      "page_rank": 267,
+      "main_domain_rank": 498
+     }
+    },
+    "second_domain_serp_element": {
+     "se_type": "google",
+     "type": "organic",
+     "rank_group": 2,
+     "rank_absolute": 5,
+     "position": "left",
+     "domain": "www.japan.travel",
+     "title": "Travel Japan - Japan National Tourism Organization (Official ...",
+     "url": "https://www.japan.travel/en/",
+     "breadcrumb": "https://www.japan.travel › ...",
+     "website_name": "Japan National Tourism Organization (JNTO)",
+     "is_image": false,
+     "is_video": false,
+     "is_featured_snippet": false,
+     "is_malicious": false,
+     "checks": null,
+     "description": "The official site of Japan National Tourism Organization is your ultimate Japan guide with tourist information for Tokyo, Kyoto, Osaka, Hiroshima, ...",
+     "pre_snippet": null,
+     "extended_snippet": null,
+     "amp_version": false,
+     "rating": null,
+     "highlighted": [
+      "Japan"
+     ],
+     "links": null,
+     "about_this_result": null,
+     "main_domain": "japan.travel",
+     "relative_url": "/en/",
+     "etv": 49683.171875,
+     "estimated_paid_traffic_cost": 125698.4296875,
+     "clickstream_etv": null,
+     "rank_changes": {
+      "previous_rank_absolute": null,
+      "is_new": true,
+      "is_up": false,
+      "is_down": false
+     },
+     "backlinks_info": {
+      "referring_domains": 3547,
+      "referring_main_domains": 3224,
+      "referring_pages": 86478,
+      "dofollow": 77750,
+      "backlinks": 89661,
+      "time_update": "2026-12-11 23:27:55 +00:00"
+     },
+     "rank_info": {
+      "page_rank": 649,
+      "main_domain_rank": 525
+     }
+    }
+   }
+  ]
+ }
+}

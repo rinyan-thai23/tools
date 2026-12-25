@@ -3,3 +3,70 @@ date	genre	step	service	est_usd	actual_usd	diff_usd	note
 2026-12-25T03:55	chiangrai_cafe	list_coffee_shop	business_listings/search		0.1729		http200 status20000 total447 got447
 2026-12-25T04:03	chiangrai_cafe	reviews_pilot	google/reviews		0.0008		1店 10件 空0
 2026-12-25T04:05	chiangrai_cafe	reviews_full	google/reviews	0.3218	0.3210		81店 3707件 空3
+2026-12-25T07:31	endpoint_catalog	s01a	serp/google/organic	0.002	0.00400	0.00200	ok stay
+2026-12-25T07:31	endpoint_catalog	s02a	serp/google/maps	0.002	0.00200	0.00000	ok stay
+2026-12-25T07:31	endpoint_catalog	k02	keywords_data/dataforseo_trends/explore	0.0012	0.00120	0.00000	ok all
+2026-12-25T07:31	endpoint_catalog	l01	dataforseo_labs/google/keyword_overview	0.0134	0.01320	-0.00020	ok all
+2026-12-25T07:31	endpoint_catalog	e01a	business_data/business_listings/search	0.0138	0.01380	0.00000	ok stay
+2026-12-25T07:32	endpoint_catalog	s01b	serp/google/organic	0.002	0.00400	0.00200	ok eat
+2026-12-25T07:32	endpoint_catalog	s01c	serp/google/organic	0.002	0.00400	0.00200	ok exp
+2026-12-25T07:32	endpoint_catalog	s01d	serp/google/organic	0.002	0.00400	0.00200	ok buy
+2026-12-25T07:32	endpoint_catalog	s02b	serp/google/maps	0.002	0.00200	0.00000	ok exp
+2026-12-25T07:32	endpoint_catalog	s03	serp/google/local_finder	0.002	0.00200	0.00000	ok eat
+2026-12-25T07:32	endpoint_catalog	s04	serp/google/news	0.002	0.00200	0.00000	ok all
+2026-12-25T07:33	endpoint_catalog	s05	serp/google/images	0.002	0.00200	0.00000	ok buy
+2026-12-25T07:33	endpoint_catalog	s06	serp/google/autocomplete	0.002	0.00200	0.00000	ok all
+2026-12-25T07:33	endpoint_catalog	s07	serp/google/ai_mode	0.004	0.00400	0.00000	ok all
+2026-12-25T07:33	endpoint_catalog	k01	keywords_data/google_ads/search_volume	0.09	0.09000	0.00000	ok all
+2026-12-25T07:33	endpoint_catalog	k03	keywords_data/dataforseo_trends/demography	0.0024	0.00240	0.00000	ok all
+2026-12-25T07:33	endpoint_catalog	k04	keywords_data/dataforseo_trends/subregion_interests	0.0024	0.00240	0.00000	ok all
+2026-12-25T07:34	endpoint_catalog	k05	keywords_data/google_trends/explore	0.011	0.01100	0.00000	ok all
+2026-12-25T07:34	endpoint_catalog	k06	keywords_data/clickstream_data/bulk_search_volume	0.0132	0.01344	0.00024	ok all
+2026-12-25T07:34	endpoint_catalog	l02	dataforseo_labs/google/keyword_suggestions	0.0132	0.01320	0.00000	ok stay
+2026-12-25T07:34	endpoint_catalog	l03	dataforseo_labs/google/keyword_ideas	0.0144	0.01440	0.00000	ok all
+2026-12-25T07:34	endpoint_catalog	l04	dataforseo_labs/google/related_keywords	0.0132	0.01272	-0.00048	ok exp
+2026-12-25T07:34	endpoint_catalog	l05	dataforseo_labs/google/ranked_keywords	0.0132	0.01320	0.00000	ok all
+2026-12-25T07:34	endpoint_catalog	l06	dataforseo_labs/google/competitors_domain	0.0132	0.01320	0.00000	ok all
+2026-12-25T07:34	endpoint_catalog	l07	dataforseo_labs/google/domain_rank_overview	0.0122	0.01212	-0.00008	ok all
+2026-12-25T07:34	endpoint_catalog	l08	dataforseo_labs/google/serp_competitors	0.0132	0.01320	0.00000	ok all
+2026-12-25T07:34	endpoint_catalog	l09	dataforseo_labs/google/search_intent	0.0134	0.01344	0.00004	ok all
+2026-12-25T07:34	endpoint_catalog	l10	dataforseo_labs/google/historical_keyword_data	0.0126	0.01248	-0.00012	ok all
+2026-12-25T07:34	endpoint_catalog	l11	dataforseo_labs/google/domain_intersection	0.0132	0.01320	0.00000	ok all
+2026-12-25T07:34	endpoint_catalog	l12	dataforseo_labs/google/bulk_traffic_estimation	0.0124	0.01224	-0.00016	ok all
+2026-12-25T07:34	endpoint_catalog	b01	backlinks/summary	0.024	0.02404	0.00004	ok all
+2026-12-25T07:34	endpoint_catalog	b02	backlinks/referring_domains	0.0242	0.02418	-0.00002	ok all
+2026-12-25T07:34	endpoint_catalog	o01	on_page/instant_pages	0.00015	0.00015	0.00000	ok all
+2026-12-25T07:34	endpoint_catalog	o02	on_page/content_parsing	0.00015	0.00015	0.00000	ok all
+2026-12-25T07:35	endpoint_catalog	o03	on_page/lighthouse	0.005	0.00500	0.00000	ok all
+2026-12-25T07:35	endpoint_catalog	d01	domain_analytics/technologies/domain_technologies	0.012	0.01200	0.00000	ok all
+2026-12-25T07:35	endpoint_catalog	d02	domain_analytics/technologies/domains_by_technology	0.018	0.00000	-0.01800	失敗 40501 Invalid Field: 'technologies'. stay
+2026-12-25T07:35	endpoint_catalog	c01	content_analysis/search	0.0242	0.02418	-0.00002	ok stay
+2026-12-25T07:35	endpoint_catalog	c02	content_analysis/sentiment_analysis	0.024	0.02400	0.00000	ok eat
+2026-12-25T07:35	endpoint_catalog	c03	content_analysis/phrase_trends	0.0242	0.02447	0.00027	ok exp
+2026-12-25T07:35	endpoint_catalog	e01b	business_data/business_listings/search	0.0138	0.01380	0.00000	ok eat
+2026-12-25T07:35	endpoint_catalog	e01c	business_data/business_listings/search	0.0138	0.01380	0.00000	ok exp
+2026-12-25T07:35	endpoint_catalog	e01d	business_data/business_listings/search	0.0138	0.01380	0.00000	ok buy
+2026-12-25T07:35	endpoint_catalog	e02a	business_data/business_listings/categories_aggregation	0.012	0.04800	0.03600	ok stay
+2026-12-25T07:35	endpoint_catalog	e02b	business_data/business_listings/categories_aggregation	0.012	0.04800	0.03600	ok buy
+2026-12-25T07:35	endpoint_catalog	e03	business_data/google/my_business_info	0.0054	0.00540	0.00000	失敗 40102 No Search Results. stay
+2026-12-25T07:35	endpoint_catalog	e04	business_data/google/questions_and_answers	0.0054	0.00540	0.00000	失敗 40102 No Search Results. stay
+2026-12-25T07:36	endpoint_catalog	e05	business_data/trustpilot/search	0.0015	0.00075	-0.00075	ok all
+2026-12-25T07:36	endpoint_catalog	e06	business_data/tripadvisor/search	0.0015	0.00075	-0.00075	ok stay
+2026-12-25T07:36	endpoint_catalog	e07	business_data/tripadvisor/reviews	0.0015	0.00075	-0.00075	ok stay
+2026-12-25T07:36	endpoint_catalog	e08	business_data/google/hotel_searches	0.004	0.00400	0.00000	ok stay
+2026-12-25T07:36	endpoint_catalog	e09	business_data/google/hotel_info	0.004	0.00400	0.00000	ok stay
+2026-12-25T07:37	endpoint_catalog	m01	merchant/amazon/products	0.0033	0.00330	0.00000	ok buy
+2026-12-25T07:37	endpoint_catalog	m03	merchant/google/products	0.002	0.00100	-0.00100	ok buy
+2026-12-25T07:38	endpoint_catalog	a01	app_data/google/app_searches	0.0024	0.00120	-0.00120	ok all
+2026-12-25T07:38	endpoint_catalog	a02	app_data/apple/app_searches	0.0024	0.00120	-0.00120	ok all
+2026-12-25T07:38	endpoint_catalog	a03	app_data/google/app_reviews	0.0015	0.00075	-0.00075	ok all
+2026-12-25T07:38	endpoint_catalog	i01	ai_optimization/ai_keyword_data/keywords_search_volume	0.0112	0.01120	0.00000	ok all
+2026-12-25T07:38	endpoint_catalog	i02	ai_optimization/chat_gpt/llm_responses	0.01	0.00000	-0.01000	失敗 40501 Invalid Field: 'max_output_tokens'. all
+2026-12-25T07:38	endpoint_catalog	i03	ai_optimization/perplexity/llm_responses	0.01	0.00592	-0.00408	ok all
+2026-12-25T07:39	endpoint_catalog	i04	ai_optimization/chat_gpt/llm_scraper	0.004	0.00400	0.00000	ok all
+2026-12-25T06:00	endpoint_catalog	d02_probe	domain_analytics/technologies/domains_by_technology		0.0312		d02の引数確認で2回叩いた（出力は保存せず）。プラン外。技術名Beds24が無効だったのが原因
+2026-12-25T07:40	endpoint_catalog	d02	domain_analytics/technologies/domains_by_technology	0.0156	0.01800	0.00240	ok stay
+2026-12-25T07:40	endpoint_catalog	e03	business_data/google/my_business_info	0.0054	0.00540	0.00000	ok stay
+2026-12-25T07:40	endpoint_catalog	e04	business_data/google/questions_and_answers	0.0054	0.00540	0.00000	失敗 40102 No Search Results. stay
+2026-12-25T07:40	endpoint_catalog	m02	merchant/amazon/asin	0.005	0.00500	0.00000	ok buy
+2026-12-25T07:40	endpoint_catalog	i02	ai_optimization/chat_gpt/llm_responses	0.01	0.01739	0.00739	ok all

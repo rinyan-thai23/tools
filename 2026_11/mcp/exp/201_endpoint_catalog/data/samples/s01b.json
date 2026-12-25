@@ -1,0 +1,199 @@
+{
+ "id": "s01b",
+ "path": "serp/google/organic/live/advanced",
+ "request": {
+  "keyword": "best ramen in japan",
+  "location_code": 2840,
+  "language_code": "en",
+  "depth": 10
+ },
+ "status": "Ok.",
+ "cost": 0.004,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "best ramen in japan",
+  "type": "organic",
+  "se_domain": "google.com",
+  "location_code": 2840,
+  "language_code": "en",
+  "check_url": "https://www.google.com/search?q=best%20ramen%20in%20japan&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+  "datetime": "2026-12-25 07:32:04 +00:00",
+  "spell": null,
+  "refinement_chips": null,
+  "item_types": [
+   "ai_overview",
+   "local_pack",
+   "discussions_and_forums"
+  ],
+  "se_results_count": 72,
+  "pages_count": 1,
+  "items_count": 17,
+  "items": [
+   {
+    "type": "ai_overview",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "page": 1,
+    "position": "left",
+    "asynchronous_ai_overview": false,
+    "markdown": "Standout ramen in Japan spans Michelin-recognized Tokyo counters like ` [Highlight start] Ginza Hachigou [Highlight end] ` and Japanese Soba Noodles Tsuta , regional heavyweights like Sapporo miso spots, and famous tsukemen shops—though the…",
+    "items": [
+     {
+      "type": "ai_overview_element",
+      "position": "left",
+      "title": null,
+      "markdown": "Standout ramen in Japan spans Michelin-recognized Tokyo counters like ` [Highlight start] Ginza Hachigou [Highlight end] ` and Japanese Soba Noodles Tsuta , regional heavyweights like Sapporo miso spots, and famous tsukemen shops—though the…",
+      "links": null,
+      "references": [
+       {
+        "type": "ai_overview_reference",
+        "position": "left",
+        "source": "Reddit",
+        "domain": "google.com",
+        "url": "https://google.com/goto?url=CAESfwHEIkXXnOir2ekwgPjFpvXx5s5-dczF_JoL5k2hB5EsInEEWpouB9VH70RODNT1cKH7yOqgY_UyaMgHuItjVAOcyBsYSoavuy-LRBCnPqLfm9Ip-U7IGWOWjJyy1_kRaSD3PVCuMB8ZPjLu_lnMaxFs3bJ6_1EEjahazOqr7mc",
+        "title": "Best Ramen in Japan? - Reddit"
+       },
+       {
+        "type": "ai_overview_reference",
+        "position": "left",
+        "source": "www.namajapan.tv",
+        "domain": "google.com",
+        "url": "https://google.com/goto?url=CAESlAEBxCJF1w7NScDNuQAxj490J7SQ2IldsAkxRe602OOCfA1wY8hp159Q2XrmRA_FIsG7t5OMtRLC5KdYxUSoK6eIULR7s5n6tfigv-U7yTwbcJT32axJoeqd6WIC-gVuzpSkZyfr965ceyUVYE0SnGNm_qROQopAYNNW3YwcvZxS8FtAKNcOCAvzXiIwl-DrS-j0AZr7",
+        "title": "Namajapan’s Top 10 Ramen in Japan To Eat Before You Die — Nama Japan"
+       },
+       {
+        "type": "ai_overview_reference",
+        "position": "left",
+        "source": "Google",
+        "domain": "www.google.com",
+        "url": "https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWY5eDN6ajh0GAo",
+        "title": "Ginza Hachigou"
+       }
+      ]
+     },
+     {
+      "type": "ai_overview_element",
+      "position": "left",
+      "title": "Tokyo Standouts",
+      "markdown": "---\n\n![](https://api.dataforseo.com/cdn/i/12250731-1289-0139-0000-6e75dba45416:7)\nGinza Hachigou 4.3 (2.2K)¥2,000–3,000 Ramen  \nChuo City, Tokyo, Japan  \n[Directions](https://www.google.com/maps/dir//Japan,+%E3%80%92104-0061+Tokyo,+Chuo+Cit…",
+      "links": null,
+      "references": [
+       {
+        "type": "ai_overview_reference",
+        "position": "left",
+        "source": "Google",
+        "domain": "www.google.com",
+        "url": "https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWY5eDN6ajh0GAo",
+        "title": "Ginza Hachigou"
+       }
+      ]
+     },
+     {
+      "type": "ai_overview_element",
+      "position": "left",
+      "title": null,
+      "markdown": "---\n\n![](https://api.dataforseo.com/cdn/i/12250731-1289-0139-0000-6e75dba45416:9)\nJapanese Soba Noodles Tsuta 4.2 (2.5K)¥2,000–3,000 Ramen  \nShibuya, Tokyo, Japan  \nCall[Directions](https://www.google.com/maps/dir//Japan,+%E3%80%92151-0066+…",
+      "links": null,
+      "references": [
+       {
+        "type": "ai_overview_reference",
+        "position": "left",
+        "source": "www.namajapan.tv",
+        "domain": "google.com",
+        "url": "https://google.com/goto?url=CAESlAEBxCJF1w7NScDNuQAxj490J7SQ2IldsAkxRe602OOCfA1wY8hp159Q2XrmRA_FIsG7t5OMtRLC5KdYxUSoK6eIULR7s5n6tfigv-U7yTwbcJT32axJoeqd6WIC-gVuzpSkZyfr965ceyUVYE0SnGNm_qROQopAYNNW3YwcvZxS8FtAKNcOCAvzXiIwl-DrS-j0AZr7",
+        "title": "Namajapan’s Top 10 Ramen in Japan To Eat Before You Die — Nama Japan"
+       },
+       {
+        "type": "ai_overview_reference",
+        "position": "left",
+        "source": "sundailove.com",
+        "domain": "google.com",
+        "url": "https://google.com/goto?url=CAEScQHEIkXXwYR4ZVGKPoCllFnHUcZuljYFFXLqf7PjfAze5q7eIYDqikzg7xRvvww0tsvyFP7DsYqcYizLtcEabJBiJMzL6pYzfmqAnyx7Sxmnic971_oYmWz83rzp8b-0829QtQ4K3CZSdFPhPbn8Dv5K",
+        "title": "Three of the most Famous Ramen Shops around Tokyo"
+       },
+       {
+        "type": "ai_overview_reference",
+        "position": "left",
+        "source": "Google",
+        "domain": "www.google.com",
+        "url": "https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWY5eDN6ajh0GAo",
+        "title": "Ginza Hachigou"
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "type": "ai_overview_reference",
+      "position": "right",
+      "source": "www.namajapan.tv",
+      "domain": "google.com",
+      "url": "https://google.com/goto?url=CAESlAEBxCJF1w7NScDNuQAxj490J7SQ2IldsAkxRe602OOCfA1wY8hp159Q2XrmRA_FIsG7t5OMtRLC5KdYxUSoK6eIULR7s5n6tfigv-U7yTwbcJT32axJoeqd6WIC-gVuzpSkZyfr965ceyUVYE0SnGNm_qROQopAYNNW3YwcvZxS8FtAKNcOCAvzXiIwl-DrS-j0AZr7",
+      "title": "Namajapan’s Top 10 Ramen in Japan To Eat Before You Die — Nama Japan"
+     },
+     {
+      "type": "ai_overview_reference",
+      "position": "right",
+      "source": "Reddit",
+      "domain": "google.com",
+      "url": "https://google.com/goto?url=CAESfwHEIkXXnOir2ekwgPjFpvXx5s5-dczF_JoL5k2hB5EsInEEWpouB9VH70RODNT1cKH7yOqgY_UyaMgHuItjVAOcyBsYSoavuy-LRBCnPqLfm9Ip-U7IGWOWjJyy1_kRaSD3PVCuMB8ZPjLu_lnMaxFs3bJ6_1EEjahazOqr7mc",
+      "title": "Best Ramen in Japan? - Reddit"
+     },
+     {
+      "type": "ai_overview_reference",
+      "position": "right",
+      "source": "I Am A Food Blog",
+      "domain": "google.com",
+      "url": "https://google.com/goto?url=CAESYAHEIkXXTc6naMZtbRWhAWzhSFLstpgNVQFw37ZUD0P_ZW_zTj7q_mS_QpVmlUCZOcX4yaoe3_6xYFHwHBFceSdfFpaLtcN75uD7iT-LAyv0QzJpSV16VA1ca14wLMWu5w",
+      "title": "Top 10 Ramen in Tokyo to Try Before You Die Spring 2026 · i am a food blog"
+     }
+    ],
+    "rectangle": null
+   },
+   {
+    "type": "local_pack",
+    "rank_group": 1,
+    "rank_absolute": 2,
+    "page": 1,
+    "position": "left",
+    "title": "Ramen Oyster And Shell",
+    "description": "Chuo City, Tokyo, Japan \n\"This is, by far, the best ramen I’ve had in Japan — no exaggeration!\" \n",
+    "domain": "www.kakitokai.com",
+    "phone": "+81 3-3546-6899",
+    "booking_url": null,
+    "url": "https://www.kakitokai.com/",
+    "is_paid": false,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.7,
+     "votes_count": 4800,
+     "rating_max": 5
+    },
+    "cid": "2777376767280039320",
+    "rectangle": null
+   },
+   {
+    "type": "local_pack",
+    "rank_group": 2,
+    "rank_absolute": 3,
+    "page": 1,
+    "position": "left",
+    "title": "Ginza Hachigou",
+    "description": "Chuo City, Tokyo, Japan \nClosed · Opens 11 AM Sat \n\"Cleanest broth of ramen I’ve had in Japan.\" \n",
+    "domain": "katsumoto-japan.com",
+    "phone": null,
+    "booking_url": null,
+    "url": "https://katsumoto-japan.com/ja/ginza_hachigou.html",
+    "is_paid": false,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.3,
+     "votes_count": 2200,
+     "rating_max": 5
+    },
+    "cid": "13357916488765453786",
+    "rectangle": null
+   }
+  ]
+ }
+}

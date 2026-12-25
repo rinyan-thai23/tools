@@ -1,0 +1,172 @@
+{
+ "id": "e02a",
+ "path": "business_data/business_listings/categories_aggregation/live",
+ "request": {
+  "categories": [
+   "japanese_inns"
+  ],
+  "filters": [
+   "address_info.country_code",
+   "=",
+   "JP"
+  ]
+ },
+ "status": "Ok.",
+ "cost": 0.048,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "total_count": 375,
+  "count": 100,
+  "offset": null,
+  "offset_token": null,
+  "items": [
+   {
+    "type": "business_category",
+    "categories": [
+     "japanese_inns"
+    ],
+    "aggregation": {
+     "top_categories": {
+      "japanese_inns": 9740,
+      "hotel": 3781,
+      "onsen": 444,
+      "budget_japanese_inn": 402,
+      "serviced_accommodation": 305,
+      "restaurant": 237,
+      "inn": 236,
+      "guest_house": 226,
+      "japanese_restaurant": 194,
+      "outdoor_bath": 193
+     },
+     "top_countries": {
+      "JP": 9740
+     },
+     "websites_count": 5839,
+     "count": 9740,
+     "top_attributes": {
+      "welcomes_lgbtq": 717,
+      "has_sauna": 221,
+      "has_parking_lot_free": 97,
+      "has_wheelchair_accessible_entrance": 62,
+      "accepts_reservations": 57,
+      "has_table_service": 57,
+      "serves_dine_in": 53,
+      "has_wheelchair_accessible_parking": 52,
+      "serves_alcohol": 51,
+      "has_onsite_parking": 50
+     },
+     "top_place_topics": {
+      "open-air bath": 757,
+      "one-day onsen facility": 701,
+      "onsen": 616,
+      "furo": 492,
+      "cleanliness": 346,
+      "sauna": 329,
+      "private bath": 252,
+      "landlady": 211,
+      "free-flowing hot spring water": 210,
+      "private onsen": 207
+     }
+    }
+   },
+   {
+    "type": "business_category",
+    "categories": [
+     "hotel"
+    ],
+    "aggregation": {
+     "top_categories": {
+      "hotel": 3781,
+      "japanese_inns": 3781,
+      "onsen": 339,
+      "budget_japanese_inn": 259,
+      "serviced_accommodation": 228,
+      "outdoor_bath": 164,
+      "restaurant": 164,
+      "inn": 161,
+      "guest_house": 158,
+      "resort_hotel": 149
+     },
+     "top_countries": {
+      "JP": 3781
+     },
+     "websites_count": 2897,
+     "count": 3781,
+     "top_attributes": {
+      "welcomes_lgbtq": 437,
+      "has_sauna": 176,
+      "has_wheelchair_accessible_entrance": 30,
+      "has_wheelchair_accessible_parking": 29,
+      "has_parking_lot_free": 25,
+      "has_onsite_parking": 20,
+      "has_onsite_services": 17,
+      "pay_credit_card": 15,
+      "has_wheelchair_accessible_restroom": 13,
+      "is_transgender_safespace": 11
+     },
+     "top_place_topics": {
+      "open-air bath": 563,
+      "one-day onsen facility": 503,
+      "onsen": 376,
+      "sauna": 243,
+      "furo": 161,
+      "private bath": 161,
+      "free-flowing hot spring water": 157,
+      "Public bath": 143,
+      "cold water bath": 143,
+      "private onsen": 140
+     }
+    }
+   },
+   {
+    "type": "business_category",
+    "categories": [
+     "onsen"
+    ],
+    "aggregation": {
+     "top_categories": {
+      "japanese_inns": 444,
+      "onsen": 444,
+      "hotel": 339,
+      "outdoor_bath": 93,
+      "day_use_onsen": 88,
+      "resort_hotel": 61,
+      "restaurant": 49,
+      "sauna": 48,
+      "serviced_accommodation": 27,
+      "budget_japanese_inn": 24
+     },
+     "top_countries": {
+      "JP": 444
+     },
+     "websites_count": 409,
+     "count": 444,
+     "top_attributes": {
+      "has_sauna": 146,
+      "welcomes_lgbtq": 91,
+      "has_wheelchair_accessible_parking": 21,
+      "has_wheelchair_accessible_entrance": 19,
+      "has_parking_lot_free": 17,
+      "has_onsite_parking": 12,
+      "has_natural_onsen": 11,
+      "has_rest_area": 10,
+      "has_gensen_kakenagashi": 8,
+      "has_onsite_services": 7
+     },
+     "top_place_topics": {
+      "open-air bath": 118,
+      "one-day onsen facility": 50,
+      "Open-air bath": 37,
+      "onsen": 36,
+      "Public bath": 34,
+      "sauna": 32,
+      "Large public bath": 24,
+      "Day-use hot spring": 22,
+      "cold water bath": 22,
+      "Cold bath": 20
+     }
+    }
+   }
+  ]
+ }
+}

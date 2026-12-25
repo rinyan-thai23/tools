@@ -1,0 +1,181 @@
+{
+ "id": "s01a",
+ "path": "serp/google/organic/live/advanced",
+ "request": {
+  "keyword": "best ryokan in japan",
+  "location_code": 2840,
+  "language_code": "en",
+  "depth": 10
+ },
+ "status": "Ok.",
+ "cost": 0.004,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "best ryokan in japan",
+  "type": "organic",
+  "se_domain": "google.com",
+  "location_code": 2840,
+  "language_code": "en",
+  "check_url": "https://www.google.com/search?q=best%20ryokan%20in%20japan&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+  "datetime": "2026-12-25 07:31:38 +00:00",
+  "spell": null,
+  "refinement_chips": {
+   "type": "refinement_chips",
+   "items": [
+    {
+     "type": "refinement_chips_element",
+     "title": "Top rated",
+     "url": "https://www.google.com/search?sca_esv=4f428a4d487818c3&hl=en&gl=US&sxsrf=AKL5yDj5MswXckE3BERfahqhyJDPcuvTNQ:1798183896888&q=best+ryokan+in+japan&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflX-9xghnhTiEgbwh-uKFOctTaaE_jxwCzyO8Wgtvm5u4c8F9oS3tf1s1vObQRjkhk…",
+     "domain": "www.google.com",
+     "options": null
+    },
+    {
+     "type": "refinement_chips_element",
+     "title": "Budget",
+     "url": "https://www.google.com/search?sca_esv=4f428a4d487818c3&hl=en&gl=US&sxsrf=AKL5yDj5MswXckE3BERfahqhyJDPcuvTNQ:1798183896888&q=budget+best+ryokan+in+japan&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXmrl4AXzjqSTIj1AjjJFJio3a798lo6bIjlCn0ftdUWhRii999Cmn_eFM…",
+     "domain": "www.google.com",
+     "options": null
+    },
+    {
+     "type": "refinement_chips_element",
+     "title": "Luxury",
+     "url": "https://www.google.com/search?sca_esv=4f428a4d487818c3&hl=en&gl=US&sxsrf=AKL5yDj5MswXckE3BERfahqhyJDPcuvTNQ:1798183896888&q=best+ryokan+in+japan+luxury&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXmrl4AXzjqSTIj1AjjJFJio3a798lo6bIjlCn0ftdUWhRii999Cmn_eFM…",
+     "domain": "www.google.com",
+     "options": null
+    }
+   ]
+  },
+  "item_types": [
+   "organic",
+   "people_also_ask",
+   "hotels_pack"
+  ],
+  "se_results_count": 83,
+  "pages_count": 1,
+  "items_count": 13,
+  "items": [
+   {
+    "type": "organic",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "page": 1,
+    "position": "left",
+    "domain": "google.com",
+    "title": "My Favorite Traditional Onsen Ryokans in Japan ...",
+    "url": "https://google.com/goto?url=CAESmQEBxCJF15L92iYQNIhA7Mcw9YuLntdmPsQb8pFQr9KCDurgZO0cNybflU25WcipJWFvBTVXuljcv2ivJTP7FqZVhgx0R0RO0VKpL3LBSKjNOTKdvrfxINXtpQKhUNNyAk-n5mxVffRhmK2b66qwYjXEU1R4zamv4bJCoOLTclMzva6OpDklPrIoj_nDRzPrBr_hQfZJ0SdpZzY&…",
+    "cache_url": null,
+    "related_search_url": null,
+    "breadcrumb": "https://www.ryokanwanderings.com › japan-travel-tips",
+    "website_name": "ryokan wanderings",
+    "is_image": true,
+    "is_video": false,
+    "is_featured_snippet": false,
+    "is_malicious": false,
+    "is_web_story": false,
+    "checks": [
+     "is_image",
+     "from_web"
+    ],
+    "description": "Aug 12, 2026 — Favourite Traditional Onsen Ryokan · For Those Who Wish to Experience a Japan of Yesteryear · CHUBU · CHUGOKU · HOKKAIDO · KANSAI/KINKI · KANTO. Read more",
+    "pre_snippet": "08/12/2026 00:00:00",
+    "extended_snippet": null,
+    "amp_version": false,
+    "rating": null,
+    "price": null,
+    "highlighted": [
+     "CHUBU"
+    ],
+    "links": [
+     {
+      "type": "link_element",
+      "title": "Read more",
+      "description": null,
+      "url": "https://google.com/goto?url=CAES2gIBxCJF1523Gp7ymSkImtxYCQJkH1QI2TQ9DKxcZiH29aKkCKi9SGz1qkHSjvNGLhAJ-2971KqVUBgLd6gq0-5YK73QWbmFf_yC8cZH1pDkXwJvWZZfHQiBrGVRRYY2Iu56-iowZVhnl3sv06Zrj2-hbINiayTWji4ZGI7Et68u-tNSLYXxjSo7sPV98CqETAkZzL_fpo8BKZza…",
+      "domain": "google.com"
+     }
+    ],
+    "faq": null,
+    "extended_people_also_search": null,
+    "about_this_result": null,
+    "related_result": null,
+    "timestamp": "2026-08-12 00:00:00 +00:00",
+    "rectangle": null
+   },
+   {
+    "type": "organic",
+    "rank_group": 2,
+    "rank_absolute": 2,
+    "page": 1,
+    "position": "left",
+    "domain": "google.com",
+    "title": "Your favorite ryokans in Japan? : r/JapanTravelTips",
+    "url": "https://google.com/goto?url=CAESlwEBxCJF19zGWAQEFuklVD1R7q7bAT4qsLLK3Ur92vUqKrxPeo2bf-smICh5yxKTWhQN03HXNsxIaxlSV2HhzLZ9BHVSfNqc2jxMvyAz3NS_bX_6bS2MAUcY2ttuakSGB3OFh1P3_B0X4Fxtio6ya9lYjWUG2QwzVTAOdd01mAJu_LgjHvYH2GPZdansDwp7Tz7vNZ9TfoWY&gse…",
+    "cache_url": null,
+    "related_search_url": null,
+    "breadcrumb": "20+ comments  ·  2 years ago",
+    "website_name": "Reddit · r/JapanTravelTips",
+    "is_image": false,
+    "is_video": false,
+    "is_featured_snippet": false,
+    "is_malicious": false,
+    "is_web_story": false,
+    "checks": [
+     "from_web"
+    ],
+    "description": "We are doing our very first two week trip to Japan where we'll visit Tokyo, Osaka, Kyoto, and Hiroshima.\n\nOne of my absolute peak dreams is to try out ...",
+    "pre_snippet": null,
+    "extended_snippet": null,
+    "amp_version": false,
+    "rating": null,
+    "price": null,
+    "highlighted": null,
+    "links": null,
+    "faq": null,
+    "extended_people_also_search": null,
+    "about_this_result": null,
+    "related_result": null,
+    "timestamp": null,
+    "rectangle": null
+   },
+   {
+    "type": "organic",
+    "rank_group": 3,
+    "rank_absolute": 3,
+    "page": 1,
+    "position": "left",
+    "domain": "google.com",
+    "title": "The Ryokan Collection",
+    "url": "https://google.com/goto?url=CAESXwHEIkXXxEi-W8nBkh5qjBXBumLSIp9khvmkHQCSICu-Y3Eobk_EX-tL3QotO_FyJ_QGmxOtxoZUL4X5bpx1n1Jvk-py67SfCZRx7UjwK3bOCDZyyGgd3UBhHGzEGCJJ&gsessionid=y1bNhw-gWOIp0qBAVNcEVZwJi-smmkRjCtlRGjyicEJ7r56qr83KJw",
+    "cache_url": null,
+    "related_search_url": null,
+    "breadcrumb": "https://www.ryokancollection.com",
+    "website_name": "The Ryokan Collection",
+    "is_image": true,
+    "is_video": false,
+    "is_featured_snippet": false,
+    "is_malicious": false,
+    "is_web_story": false,
+    "checks": [
+     "is_image",
+     "from_web"
+    ],
+    "description": "The Ryokan Collection is the world's first consortium of luxury ryokan traditional Japanese inns and Japanese small luxury hotels.",
+    "pre_snippet": null,
+    "extended_snippet": null,
+    "amp_version": false,
+    "rating": null,
+    "price": null,
+    "highlighted": [
+     "The Ryokan Collection"
+    ],
+    "links": null,
+    "faq": null,
+    "extended_people_also_search": null,
+    "about_this_result": null,
+    "related_result": null,
+    "timestamp": null,
+    "rectangle": null
+   }
+  ]
+ }
+}

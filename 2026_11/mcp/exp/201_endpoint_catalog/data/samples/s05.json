@@ -1,0 +1,81 @@
+{
+ "id": "s05",
+ "path": "serp/google/images/live/advanced",
+ "request": {
+  "keyword": "dagashi",
+  "location_code": 2840,
+  "language_code": "en",
+  "depth": 10
+ },
+ "status": "Ok.",
+ "cost": 0.002,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "dagashi",
+  "type": "images",
+  "se_domain": "google.com",
+  "location_code": 2840,
+  "language_code": "en",
+  "check_url": "https://www.google.com/search?q=dagashi&udm=2&hl=en&gl=US&gws_rd=cr&ie=UTF-8&oe=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+  "datetime": "2026-12-25 07:33:16 +00:00",
+  "spell": null,
+  "refinement_chips": null,
+  "item_types": [
+   "images_search",
+   "related_searches",
+   "carousel"
+  ],
+  "se_results_count": 0,
+  "items_count": 105,
+  "items": [
+   {
+    "type": "carousel",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "page": 1,
+    "position": "left",
+    "title": null,
+    "items": [
+     {
+      "type": "carousel_element",
+      "title": "Snack",
+      "subtitle": null
+     },
+     {
+      "type": "carousel_element",
+      "title": "Anime",
+      "subtitle": null
+     },
+     {
+      "type": "carousel_element",
+      "title": "Candy",
+      "subtitle": null
+     }
+    ],
+    "rectangle": null
+   },
+   {
+    "type": "images_search",
+    "rank_group": 1,
+    "rank_absolute": 2,
+    "title": "Dagashi - Wikipedia",
+    "subtitle": "Wikipedia",
+    "alt": "Dagashi - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dagashi",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/%E9%A7%84%E8%8F%93%E5%AD%90%E3%81%AE%E5%A3%B2%E3%81%A3%E3%81%A6%E3%82%8B%E5%B1%85%E9%85%92%E5%B1%8B_%2816475225878%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=origina…",
+    "encoded_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdjXRG4Fn5TKYLCys1RAMlQ1an6UCGZy0z3WuiKWwo7g&s=10"
+   },
+   {
+    "type": "images_search",
+    "rank_group": 2,
+    "rank_absolute": 3,
+    "title": "My dagashi assortment just arrived! Anybody tried any of these snacks  before? : r/JapaneseFood",
+    "subtitle": "Reddit",
+    "alt": "My dagashi assortment just arrived! Anybody tried any of these snacks  before? : r/JapaneseFood",
+    "url": "https://www.reddit.com/r/JapaneseFood/comments/evs5ya/my_dagashi_assortment_just_arrived_anybody_tried/",
+    "source_url": "https://i.redd.it/gnlfkchewrd41.jpg",
+    "encoded_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSWGkQ1UGXKWd7bAg7UJZutUtMYA4T8z9E2-RPPqz5Wg&s=10"
+   }
+  ]
+ }
+}

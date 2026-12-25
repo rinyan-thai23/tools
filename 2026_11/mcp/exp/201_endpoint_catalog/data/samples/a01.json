@@ -1,0 +1,106 @@
+{
+ "id": "a01",
+ "path": "app_data/google/app_searches/task_post",
+ "request": {
+  "keyword": "japan travel",
+  "location_code": 2840,
+  "language_code": "en",
+  "depth": 10
+ },
+ "status": "Ok.",
+ "cost": 0.0012,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "japan travel",
+  "se_domain": "play.google.com",
+  "location_code": 2840,
+  "language_code": "en",
+  "check_url": "https://play.google.com/store/search?c=apps&q=japan%20travel&hl=en&gl=us&price=0",
+  "datetime": "2026-12-25 07:38:04 +00:00",
+  "se_results_count": 0,
+  "items_count": 13,
+  "items": [
+   {
+    "type": "google_play_search_organic",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "position": "left",
+    "app_id": "com.navitime.inbound.walk",
+    "title": "Japan Travel–Trip & Shinkansen",
+    "url": "https://play.google.com/store/apps/details?id=com.navitime.inbound.walk",
+    "reviews_count": 14557,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.2,
+     "votes_count": 14557,
+     "rating_max": 5
+    },
+    "is_free": true,
+    "price": {
+     "current": 0,
+     "regular": null,
+     "max_value": null,
+     "currency": "USD",
+     "is_price_range": false,
+     "displayed_price": null
+    },
+    "developer": "NAVITIME JAPAN CO., LTD.",
+    "developer_url": null
+   },
+   {
+    "type": "google_play_search_organic",
+    "rank_group": 2,
+    "rank_absolute": 2,
+    "position": "left",
+    "app_id": "jp.co.jorudan.nrkj",
+    "title": "Japan Transit Planner - Travel",
+    "url": "https://play.google.com/store/apps/details?id=jp.co.jorudan.nrkj",
+    "reviews_count": null,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.2,
+     "votes_count": null,
+     "rating_max": 5
+    },
+    "is_free": true,
+    "price": {
+     "current": 0,
+     "regular": null,
+     "max_value": null,
+     "currency": "USD",
+     "is_price_range": false,
+     "displayed_price": null
+    },
+    "developer": "Jorudan Co.,Ltd.",
+    "developer_url": null
+   },
+   {
+    "type": "google_play_search_organic",
+    "rank_group": 3,
+    "rank_absolute": 3,
+    "position": "left",
+    "app_id": "com.dena.automotive.taxibell",
+    "title": "GO / Taxi app for Japan visit",
+    "url": "https://play.google.com/store/apps/details?id=com.dena.automotive.taxibell",
+    "reviews_count": null,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.2,
+     "votes_count": null,
+     "rating_max": 5
+    },
+    "is_free": true,
+    "price": {
+     "current": 0,
+     "regular": null,
+     "max_value": null,
+     "currency": "USD",
+     "is_price_range": false,
+     "displayed_price": null
+    },
+    "developer": "GO Inc.",
+    "developer_url": null
+   }
+  ]
+ }
+}

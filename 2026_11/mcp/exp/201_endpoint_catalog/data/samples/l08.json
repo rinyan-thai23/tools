@@ -1,0 +1,148 @@
+{
+ "id": "l08",
+ "path": "dataforseo_labs/google/serp_competitors/live",
+ "request": {
+  "keywords": [
+   "ryokan",
+   "japan ryokan",
+   "minshuku guesthouse japan",
+   "japan ramen",
+   "izakaya japan",
+   "best sushi japan",
+   "kimono rental japan",
+   "tea ceremony japan",
+   "japan cooking class",
+   "japan souvenirs",
+   "dagashi japanese snacks",
+   "tax free shopping japan"
+  ],
+  "location_code": 2840,
+  "language_code": "en",
+  "limit": 10
+ },
+ "status": "Ok.",
+ "cost": 0.0132,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "se_type": "google",
+  "seed_keywords": [
+   "ryokan",
+   "japan ryokan",
+   "minshuku guesthouse japan"
+  ],
+  "location_code": 2840,
+  "language_code": "en",
+  "total_count": 475,
+  "items_count": 10,
+  "items": [
+   {
+    "se_type": "google",
+    "domain": "www.youtube.com",
+    "avg_position": 7.2,
+    "median_position": 7,
+    "rating": 928,
+    "etv": 355.24957744203726,
+    "keywords_count": 10,
+    "visibility": 3.849999999999999,
+    "relevant_serp_items": 10,
+    "keywords_positions": {
+     "tea ceremony japan": [
+      7
+     ],
+     "ryokan": [
+      7
+     ],
+     "kimono rental japan": [
+      5
+     ],
+     "japan souvenirs": [
+      4
+     ],
+     "japan ryokan": [
+      10
+     ],
+     "japan ramen": [
+      4
+     ],
+     "japan cooking class": [
+      11
+     ],
+     "izakaya japan": [
+      6
+     ],
+     "best sushi japan": [
+      8
+     ],
+     "tax free shopping japan": [
+      10
+     ]
+    }
+   },
+   {
+    "se_type": "google",
+    "domain": "www.reddit.com",
+    "avg_position": 3.7142857142857144,
+    "median_position": 3,
+    "rating": 674,
+    "etv": 337.74843695421345,
+    "keywords_count": 7,
+    "visibility": 5.35,
+    "relevant_serp_items": 7,
+    "keywords_positions": {
+     "kimono rental japan": [
+      1
+     ],
+     "japan souvenirs": [
+      2
+     ],
+     "japan ryokan": [
+      3
+     ],
+     "japan cooking class": [
+      1
+     ],
+     "izakaya japan": [
+      3
+     ],
+     "best sushi japan": [
+      3
+     ],
+     "tax free shopping japan": [
+      13
+     ]
+    }
+   },
+   {
+    "se_type": "google",
+    "domain": "www.japan.travel",
+    "avg_position": 4.166666666666667,
+    "median_position": 4,
+    "rating": 575,
+    "etv": 4981.066807255558,
+    "keywords_count": 6,
+    "visibility": 4.1,
+    "relevant_serp_items": 6,
+    "keywords_positions": {
+     "tea ceremony japan": [
+      6
+     ],
+     "ryokan": [
+      2
+     ],
+     "japan ryokan": [
+      5
+     ],
+     "japan ramen": [
+      3
+     ],
+     "izakaya japan": [
+      5
+     ],
+     "tax free shopping japan": [
+      4
+     ]
+    }
+   }
+  ]
+ }
+}

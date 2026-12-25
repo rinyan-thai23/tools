@@ -1,0 +1,16 @@
+{
+ "id": "o03",
+ "path": "on_page/lighthouse/live/json",
+ "request": {
+  "url": "https://www.japan.travel/en/"
+ },
+ "status": "Ok.",
+ "cost": 0.005,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "lighthouseVersion": "13.4.0",
+  "finalUrl": "https://www.japan.travel/de/de/",
+  "fetchTime": "2026-12-25T07:34:27.958Z",
+  "categories": "(略)"
+ }
+}

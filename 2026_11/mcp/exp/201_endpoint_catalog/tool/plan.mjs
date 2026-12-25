@@ -55,7 +55,7 @@ export const PLAN=[
 {id:'o03',seg:'all',area:'On-Page',path:'on_page/lighthouse/live/json',body:{url:'https://www.japan.travel/en/'},est:0.005},
 // ---- Domain Analytics ----
 {id:'d01',seg:'all',area:'Domain Analytics',path:'domain_analytics/technologies/domain_technologies/live',body:{target:D},est:0.012,note:'相手サイトが何で作られているか'},
-{id:'d02',seg:'stay',area:'Domain Analytics',path:'domain_analytics/technologies/domains_by_technology/live',body:{technologies:['Beds24'],limit:5},est:0.018,verify:true,note:'宿の予約システムを使うサイト'},
+{id:'d02',seg:'stay',area:'Domain Analytics',path:'domain_analytics/technologies/domains_by_technology/live',body:{keywords:['ryokan'],limit:5},est:0.0156,note:'タイトル・説明に ryokan を含むサイト一覧'},
 // ---- Content Analysis ----
 {id:'c01',seg:'stay',area:'Content Analysis',path:'content_analysis/search/live',body:{keyword:'ryokan',limit:5},est:0.0242},
 {id:'c02',seg:'eat',area:'Content Analysis',path:'content_analysis/sentiment_analysis/live',body:{keyword:'ramen japan'},est:0.024},
@@ -67,8 +67,8 @@ export const PLAN=[
 {id:'e01d',seg:'buy',area:'Business Data',path:'business_data/business_listings/search/live',body:{categories:['@cat:candy_store'],filters:['address_info.country_code','=','JP'],limit:5},est:0.0138,verify:true},
 {id:'e02a',seg:'stay',area:'Business Data',path:'business_data/business_listings/categories_aggregation/live',body:{categories:['@cat:ryokan'],filters:['address_info.country_code','=','JP']},est:0.012,verify:true,note:'全国の集計'},
 {id:'e02b',seg:'buy',area:'Business Data',path:'business_data/business_listings/categories_aggregation/live',body:{categories:['@cat:candy_store'],filters:['address_info.country_code','=','JP']},est:0.012,verify:true},
-{id:'e03',seg:'stay',area:'Business Data',path:'business_data/google/my_business_info/live',body:{keyword:'ryokan kyoto',location_code:2392,language_code:'en'},est:0.0054},
-{id:'e04',seg:'stay',area:'Business Data',path:'business_data/google/questions_and_answers/live',body:{keyword:'ryokan kyoto',location_code:2392,language_code:'en',depth:5},est:0.0054},
+{id:'e03',seg:'stay',area:'Business Data',path:'business_data/google/my_business_info/live',body:{keyword:'cid:@e01a.cid',location_code:2392,language_code:'en'},est:0.0054,after:'e01a',note:'e01aの1件目の旅館'},
+{id:'e04',seg:'stay',area:'Business Data',path:'business_data/google/questions_and_answers/live',body:{keyword:'cid:@e01a.cid',location_code:2392,language_code:'en',depth:5},est:0.0054,after:'e01a'},
 {id:'e05',seg:'all',area:'Business Data',path:'business_data/trustpilot/search/task_post',mode:'task',body:{keyword:'japanican'},est:0.0015,verify:true,note:'他社系口コミ（形の確認）'},
 {id:'e06',seg:'stay',area:'Business Data',path:'business_data/tripadvisor/search/task_post',mode:'task',body:{keyword:'ryokan',location_code:2392,language_code:'en',depth:10},est:0.0015,verify:true,note:'他社系口コミ（形の確認）'},
 {id:'e07',seg:'stay',area:'Business Data',path:'business_data/tripadvisor/reviews/task_post',mode:'task',body:{url_path:'@e06.url_path',depth:10},est:0.0015,after:'e06',verify:true,note:'他社系口コミ（形の確認・本文は保存しない）'},
@@ -76,7 +76,7 @@ export const PLAN=[
 {id:'e09',seg:'stay',area:'Business Data',path:'business_data/google/hotel_info/live/advanced',body:{hotel_identifier:'@e08.hotel_identifier',location_code:2392,language_code:'en'},est:0.004,after:'e08',verify:true},
 // ---- Merchant ----
 {id:'m01',seg:'buy',area:'Merchant',path:'merchant/amazon/products/live/advanced',body:{keyword:'japanese dagashi candy',location_code:2840,language_code:'en_US',depth:10},est:0.0033,verify:true,note:'海外でも売れるか'},
-{id:'m02',seg:'buy',area:'Merchant',path:'merchant/amazon/asin/live/advanced',body:{asin:'@m01.asin',location_code:2840,language_code:'en_US'},est:0.005,after:'m01'},
+{id:'m02',seg:'buy',area:'Merchant',path:'merchant/amazon/asin/live/advanced',body:{asin:'@m01.data_asin',location_code:2840,language_code:'en_US'},est:0.005,after:'m01'},
 {id:'m03',seg:'buy',area:'Merchant',path:'merchant/google/products/task_post',mode:'task',body:{keyword:'japanese candy gift',location_code:2840,language_code:'en',depth:10},est:0.002,verify:true},
 // ---- App Data ----
 {id:'a01',seg:'all',area:'App Data',path:'app_data/google/app_searches/task_post',mode:'task',body:{keyword:'japan travel',location_code:2840,language_code:'en',depth:10},est:0.0024},
@@ -84,7 +84,7 @@ export const PLAN=[
 {id:'a03',seg:'all',area:'App Data',path:'app_data/google/app_reviews/task_post',mode:'task',body:{app_id:'@a01.app_id',location_code:2840,language_code:'en',depth:10},est:0.0015,after:'a01',note:'アプリ口コミ（形の確認）'},
 // ---- AI Optimization ----
 {id:'i01',seg:'all',area:'AI Optimization',path:'ai_optimization/ai_keyword_data/keywords_search_volume/live',body:{keywords:ALL,...US},est:0.0112,verify:true},
-{id:'i02',seg:'all',area:'AI Optimization',path:'ai_optimization/chat_gpt/llm_responses/live',body:{user_prompt:"I'm planning my first trip to Japan and want to avoid crowds. Which regional towns, where should I stay and eat, and what experiences or souvenirs? Keep it short.",model_name:'@model',max_output_tokens:300},est:0.01,verify:true},
+{id:'i02',seg:'all',area:'AI Optimization',path:'ai_optimization/chat_gpt/llm_responses/live',body:{user_prompt:"I'm planning my first trip to Japan and want to avoid crowds. Which regional towns, where should I stay and eat, and what experiences or souvenirs? Keep it short.",model_name:'@model'},est:0.01,verify:true},
 {id:'i03',seg:'all',area:'AI Optimization',path:'ai_optimization/perplexity/llm_responses/live',body:{user_prompt:"I'm planning my first trip to Japan and want to avoid crowds. Which regional towns, where should I stay and eat, and what experiences or souvenirs? Keep it short.",model_name:'@model',max_output_tokens:300},est:0.01,verify:true},
 {id:'i04',seg:'all',area:'AI Optimization',path:'ai_optimization/chat_gpt/llm_scraper/live/advanced',body:{keyword:'best regional towns in Japan to avoid crowds',location_code:2840,language_code:'en'},est:0.004,verify:true},
 ];

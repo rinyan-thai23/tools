@@ -1,0 +1,253 @@
+{
+ "id": "l03",
+ "path": "dataforseo_labs/google/keyword_ideas/live",
+ "request": {
+  "keywords": [
+   "ryokan",
+   "japan ramen",
+   "kimono rental japan",
+   "dagashi"
+  ],
+  "location_code": 2840,
+  "language_code": "en",
+  "limit": 20
+ },
+ "status": "Ok.",
+ "cost": 0.0144,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "se_type": "google",
+  "seed_keywords": [
+   "ryokan",
+   "japan ramen",
+   "kimono rental japan"
+  ],
+  "location_code": 2840,
+  "language_code": "en",
+  "total_count": 1739444,
+  "items_count": 20,
+  "offset": 0,
+  "offset_token": "eyJDdXJyZW50T2Zmc2V0IjoyMCwiUmVxdWVzdERhdGEiOnsia2V5d29yZHMiOlsicnlva2FuIiwiamFwYW4gcmFtZW4iLCJraW1vbm8gcmVudGFsIGphcGFuIiwiZGFnYXNoaSJdLCJsb2NhdGlvbiI6Mjg0MCwibGFuZ3VhZ2UiOiJlbiIsImNsb3NlbHlfdmFyaWFudHMiOmZhbHNlLCJuZXdlc3QiOmZhbHNlLCJleHRl…",
+  "items": [
+   {
+    "se_type": "google",
+    "keyword": "japan",
+    "location_code": 2840,
+    "language_code": "en",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-12-11 05:01:13 +00:00",
+     "competition": 0.01,
+     "competition_level": "LOW",
+     "cpc": 2.53,
+     "search_volume": 823000,
+     "low_top_of_page_bid": 0.49,
+     "high_top_of_page_bid": 3,
+     "categories": [
+      10015,
+      10135,
+      10719
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 11,
+       "search_volume": 673000
+      },
+      {
+       "year": 2026,
+       "month": 10,
+       "search_volume": 823000
+      },
+      {
+       "year": 2026,
+       "month": 9,
+       "search_volume": 823000
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": -18,
+      "quarterly": -18,
+      "yearly": -18
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": "keyword_metrics",
+     "keyword_difficulty": 75,
+     "detected_language": "en",
+     "is_another_language": false,
+     "words_count": 1
+    },
+    "serp_info": null,
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 27450.1,
+     "dofollow": 18161.6,
+     "referring_pages": 23276.3,
+     "referring_domains": 1786.6,
+     "referring_main_domains": 1611,
+     "rank": 376.5,
+     "main_domain_rank": 552,
+     "last_updated_time": "2026-12-15 14:39:53 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "informational",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-28 01:44:18 +00:00"
+    }
+   },
+   {
+    "se_type": "google",
+    "keyword": "chinese food",
+    "location_code": 2840,
+    "language_code": "en",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-12-15 01:10:50 +00:00",
+     "competition": 0.09,
+     "competition_level": "LOW",
+     "cpc": 0.63,
+     "search_volume": 1220000,
+     "low_top_of_page_bid": 0.62,
+     "high_top_of_page_bid": 2.99,
+     "categories": [
+      10015,
+      10128,
+      10889
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 11,
+       "search_volume": 1220000
+      },
+      {
+       "year": 2026,
+       "month": 10,
+       "search_volume": 1220000
+      },
+      {
+       "year": 2026,
+       "month": 9,
+       "search_volume": 1220000
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": 0,
+      "yearly": -19
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": "keyword_metrics",
+     "keyword_difficulty": 12,
+     "detected_language": "en",
+     "is_another_language": false,
+     "words_count": 2
+    },
+    "serp_info": null,
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 324.4,
+     "dofollow": 241.5,
+     "referring_pages": 285.7,
+     "referring_domains": 130.7,
+     "referring_main_domains": 113.5,
+     "rank": 98.5,
+     "main_domain_rank": 599.9,
+     "last_updated_time": "2026-12-15 14:39:38 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "informational",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-29 04:55:15 +00:00"
+    }
+   },
+   {
+    "se_type": "google",
+    "keyword": "ramen",
+    "location_code": 2840,
+    "language_code": "en",
+    "keyword_info": {
+     "se_type": "google",
+     "last_updated_time": "2026-12-13 14:59:06 +00:00",
+     "competition": 0.35,
+     "competition_level": "MEDIUM",
+     "cpc": 0.36,
+     "search_volume": 1000000,
+     "low_top_of_page_bid": 0.19,
+     "high_top_of_page_bid": 1.9,
+     "categories": [
+      10015,
+      10015,
+      10128
+     ],
+     "monthly_searches": [
+      {
+       "year": 2026,
+       "month": 11,
+       "search_volume": 1000000
+      },
+      {
+       "year": 2026,
+       "month": 10,
+       "search_volume": 1000000
+      },
+      {
+       "year": 2026,
+       "month": 9,
+       "search_volume": 1000000
+      }
+     ],
+     "search_volume_trend": {
+      "monthly": 0,
+      "quarterly": 0,
+      "yearly": -18
+     }
+    },
+    "keyword_info_normalized_with_bing": null,
+    "keyword_info_normalized_with_clickstream": null,
+    "clickstream_keyword_info": null,
+    "keyword_properties": {
+     "se_type": "google",
+     "core_keyword": null,
+     "synonym_clustering_algorithm": "keyword_metrics",
+     "keyword_difficulty": 27,
+     "detected_language": "ca",
+     "is_another_language": true,
+     "words_count": 1
+    },
+    "serp_info": null,
+    "avg_backlinks_info": {
+     "se_type": "google",
+     "backlinks": 377.6,
+     "dofollow": 261.6,
+     "referring_pages": 302,
+     "referring_domains": 144.4,
+     "referring_main_domains": 136.7,
+     "rank": 184.7,
+     "main_domain_rank": 452.3,
+     "last_updated_time": "2026-12-15 14:53:27 +00:00"
+    },
+    "search_intent_info": {
+     "se_type": "google",
+     "main_intent": "informational",
+     "foreign_intent": null,
+     "last_updated_time": "2026-04-29 18:56:23 +00:00"
+    }
+   }
+  ]
+ }
+}

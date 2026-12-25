@@ -1,0 +1,726 @@
+{
+ "id": "e01d",
+ "path": "business_data/business_listings/search/live",
+ "request": {
+  "categories": [
+   "candy_store"
+  ],
+  "filters": [
+   "address_info.country_code",
+   "=",
+   "JP"
+  ],
+  "limit": 5
+ },
+ "status": "Ok.",
+ "cost": 0.0138,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "total_count": 383,
+  "count": 5,
+  "offset": 0,
+  "offset_token": "eyJDdXJyZW50T2Zmc2V0Ijo1LCJSZXF1ZXN0RGF0YSI6eyJuYW1lIjpudWxsLCJkZXNjcmlwdGlvbiI6bnVsbCwiY2F0ZWdvcmllcyI6WyJjYW5keV9zdG9yZSJdLCJjb3VudHJ5X2NvZGUiOm51bGwsImNpdHkiOm51bGwsImlzX2NsYWltZWQiOm51bGwsIm9ubHlfZ29vZ2xlX2J1c2luZXNzIjpmYWxzZSwiZ2VvIjpu…",
+  "items": [
+   {
+    "type": "business_listing",
+    "title": "OUSAMA-NO-OKASHILAND",
+    "original_title": "王様のお菓子ランド",
+    "description": null,
+    "category": "Japanese cheap sweets shop",
+    "category_ids": [
+     "japanese_cheap_sweets_shop",
+     "candy_store"
+    ],
+    "additional_categories": [
+     "Candy store"
+    ],
+    "cid": "10078280307429434238",
+    "feature_id": "0x6018c6bb0d140653:0x8bdd3e8ae725637e",
+    "address": "〒331-0812 Saitama, Kita Ward, Miyaharacho, 1 Chome−854-1 ステラタウンステラモール 2F",
+    "address_info": {
+     "borough": "1 Chome Miyaharacho, Kita Ward",
+     "address": "Miyaharacho, 1 Chome−854-1 ステラタウンステラモール 2F",
+     "city": "Saitama",
+     "zip": "331-0812",
+     "region": "Saitama",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJUwYUDbvGGGARfmMl54o-3Ys",
+    "phone": "+8148-651-0100",
+    "url": "https://www.toraya-shouji.co.jp/blogpost_category/land/",
+    "domain": "www.toraya-shouji.co.jp",
+    "total_photos": 12,
+    "snippet": "〒331-0812 Saitama, Kita Ward, Miyaharacho, 1 Chome−854-1 ステラタウンステラモール 2F",
+    "latitude": 35.9326632,
+    "longitude": 139.6232799,
+    "is_claimed": false,
+    "attributes": {
+     "available_attributes": {
+      "accessibility": [
+       "has_wheelchair_accessible_parking"
+      ]
+     },
+     "unavailable_attributes": null
+    },
+    "place_topics": {
+     "Variety of traditional sweets": 2,
+     "Good value items": 3,
+     "Selection": 2,
+     "bag": 2,
+     "name": 2,
+     "Supermarket": 2,
+     "Staff member": 2,
+     "cash register": 4,
+     "Variety of sweets": 3
+    },
+    "rating": {
+     "rating_type": "Max5",
+     "value": 3.7,
+     "votes_count": 106,
+     "rating_max": null
+    },
+    "hotel_rating": null,
+    "price_level": null,
+    "people_also_search": [
+     {
+      "cid": "6737339402761513482",
+      "feature_id": "0x0:0x5d7fd67da8d7aa0a",
+      "title": "Osamanokashi Land Konosuten",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 3.7,
+       "votes_count": 98,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "4301241649450105836",
+      "feature_id": "0x0:0x3bb1147dc096bbec",
+      "title": "Okashinomachioka Omiya Maruiten",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 3.7,
+       "votes_count": 41,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "18296438565163189690",
+      "feature_id": "0x0:0xfdea01efb34f45ba",
+      "title": "王様のお菓子ランド 赤羽店",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 3.7,
+       "votes_count": 35,
+       "rating_max": null
+      }
+     }
+    ],
+    "work_time": {
+     "work_hours": {
+      "timetable": {
+       "sunday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 21,
+          "minute": 0
+         }
+        }
+       ],
+       "monday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 21,
+          "minute": 0
+         }
+        }
+       ],
+       "tuesday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 21,
+          "minute": 0
+         }
+        }
+       ],
+       "wednesday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 21,
+          "minute": 0
+         }
+        }
+       ],
+       "thursday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 21,
+          "minute": 0
+         }
+        }
+       ],
+       "friday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 21,
+          "minute": 0
+         }
+        }
+       ],
+       "saturday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 21,
+          "minute": 0
+         }
+        }
+       ]
+      },
+      "current_status": "open"
+     }
+    },
+    "popular_times": null,
+    "local_business_links": null,
+    "contact_info": [
+     {
+      "type": "telephone",
+      "value": "+81486510100",
+      "source": "google_business"
+     }
+    ],
+    "check_url": "https://www.google.com/maps?cid=10078280307429434238&hl=en&gl=JP",
+    "last_updated_time": "2026-12-03 11:01:24 +00:00",
+    "first_seen": "2024-07-28 18:26:19 +00:00",
+    "services": null
+   },
+   {
+    "type": "business_listing",
+    "title": "CANDY A GO GO!",
+    "original_title": "キャンディー・ア・ゴー・ゴー",
+    "description": null,
+    "category": "Candy store",
+    "category_ids": [
+     "candy_store"
+    ],
+    "additional_categories": null,
+    "cid": "10145448321548839636",
+    "feature_id": "0x60187389eb1a1e07:0x8ccbdf7edd006ad4",
+    "address": "398 Nakajima, Kisarazu, Chiba 292-0009",
+    "address_info": {
+     "borough": "3 Chome Nakajima",
+     "address": "398 Nakajima",
+     "city": "Kisarazu",
+     "zip": "292-0009",
+     "region": "Chiba",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJBx4a64lzGGAR1GoA3X7fy4w",
+    "phone": "+8180-7090-9640",
+    "url": "http://www.candyagogo.com/",
+    "domain": "www.candyagogo.com",
+    "total_photos": 7,
+    "snippet": "398 Nakajima, Kisarazu, Chiba 292-0009",
+    "latitude": 35.4358556,
+    "longitude": 139.9353719,
+    "is_claimed": false,
+    "attributes": {
+     "available_attributes": {
+      "accessibility": [
+       "has_wheelchair_accessible_parking",
+       "has_wheelchair_accessible_entrance"
+      ],
+      "planning": [
+       "quick_visit"
+      ],
+      "payments": [
+       "pay_credit_card"
+      ]
+     },
+     "unavailable_attributes": {
+      "service_options": [
+       "has_delivery"
+      ]
+     }
+    },
+    "place_topics": null,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 3,
+     "votes_count": 23,
+     "rating_max": null
+    },
+    "hotel_rating": null,
+    "price_level": null,
+    "people_also_search": [
+     {
+      "cid": "13426230742498881745",
+      "feature_id": "0x0:0xba538db99f1330d1",
+      "title": "CANDY COAT直売所",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 4.9,
+       "votes_count": 19,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "126292892354061494",
+      "feature_id": "0x0:0x1c0aeb76a6ba4b6",
+      "title": "Godiva Chocolatier",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 3.7,
+       "votes_count": 300,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "218133926247539159",
+      "feature_id": "0x0:0x306f7a6737221d7",
+      "title": "CANDY CORT 上烏田HOME",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 4.6,
+       "votes_count": 37,
+       "rating_max": null
+      }
+     }
+    ],
+    "work_time": {
+     "work_hours": {
+      "timetable": {
+       "sunday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 21,
+          "minute": 0
+         }
+        }
+       ],
+       "monday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 21,
+          "minute": 0
+         }
+        }
+       ],
+       "tuesday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 21,
+          "minute": 0
+         }
+        }
+       ],
+       "wednesday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 21,
+          "minute": 0
+         }
+        }
+       ],
+       "thursday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 21,
+          "minute": 0
+         }
+        }
+       ],
+       "friday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 21,
+          "minute": 0
+         }
+        }
+       ],
+       "saturday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 21,
+          "minute": 0
+         }
+        }
+       ]
+      },
+      "current_status": "close"
+     }
+    },
+    "popular_times": {
+     "popular_times_by_days": {
+      "sunday": [
+       {
+        "time": {
+         "hour": 6,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 7,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 8,
+         "minute": 0
+        },
+        "popular_index": 0
+       }
+      ],
+      "monday": [
+       {
+        "time": {
+         "hour": 6,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 7,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 8,
+         "minute": 0
+        },
+        "popular_index": 0
+       }
+      ],
+      "tuesday": [
+       {
+        "time": {
+         "hour": 6,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 7,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 8,
+         "minute": 0
+        },
+        "popular_index": 0
+       }
+      ],
+      "wednesday": [
+       {
+        "time": {
+         "hour": 6,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 7,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 8,
+         "minute": 0
+        },
+        "popular_index": 0
+       }
+      ],
+      "thursday": [
+       {
+        "time": {
+         "hour": 6,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 7,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 8,
+         "minute": 0
+        },
+        "popular_index": 0
+       }
+      ],
+      "friday": [
+       {
+        "time": {
+         "hour": 6,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 7,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 8,
+         "minute": 0
+        },
+        "popular_index": 0
+       }
+      ],
+      "saturday": [
+       {
+        "time": {
+         "hour": 6,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 7,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 8,
+         "minute": 0
+        },
+        "popular_index": 0
+       }
+      ]
+     }
+    },
+    "local_business_links": null,
+    "contact_info": [
+     {
+      "type": "telephone",
+      "value": "+818070909640",
+      "source": "google_business"
+     }
+    ],
+    "check_url": "https://www.google.com/maps?cid=10145448321548839636&hl=en&gl=JP",
+    "last_updated_time": "2026-09-23 00:28:33 +00:00",
+    "first_seen": "2024-07-29 01:31:02 +00:00",
+    "services": null
+   },
+   {
+    "type": "business_listing",
+    "title": "Toho Cinemas Kounan",
+    "original_title": "TOHOシネマズ 岡南",
+    "description": "TOHOシネマズ株式会社は、現在全国70ヶ所以上の映画館を運営しており、新作や話題作の上映だけでなく、パンフレット、キャラクターグッズ、ポップコーンやホットドッグをはじめとしたフード・ドリンクの販売など、快適な映画体験をご提供いたします。 映画鑑賞をされる際はぜひTOHOシネマズにお越しください。 スタッフ一同お待ちしております。",
+    "category": "Movie theater",
+    "category_ids": [
+     "movie_theater",
+     "beer_distributor",
+     "candy_store"
+    ],
+    "additional_categories": [
+     "Beer distributor",
+     "Candy store",
+     "Coffee shop"
+    ],
+    "cid": "10150338156177517478",
+    "feature_id": "0x3553f81e916587a9:0x8cdd3ec6350deba6",
+    "address": "〒702-8056 Okayama, Minami Ward, Chikkoshinmachi, 1 Chome−25−1 2F",
+    "address_info": {
+     "borough": "1 Chome Chikkoshinmachi, Minami Ward",
+     "address": "Chikkoshinmachi, 1 Chome−25−1 2F",
+     "city": "Okayama",
+     "zip": "702-8056",
+     "region": "Okayama",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJqYdlkR74UzURpusNNcY-3Yw",
+    "phone": "+8150-6868-5042",
+    "url": "https://hlo.tohotheater.jp/net/schedule/031/TNPI2000J01.do",
+    "domain": "hlo.tohotheater.jp",
+    "total_photos": 646,
+    "snippet": "〒702-8056 Okayama, Minami Ward, Chikkoshinmachi, 1 Chome−25−1 2F",
+    "latitude": 34.602740499999996,
+    "longitude": 133.9405028,
+    "is_claimed": true,
+    "attributes": {
+     "available_attributes": {
+      "accessibility": [
+       "has_wheelchair_accessible_parking",
+       "has_wheelchair_accessible_entrance",
+       "has_wheelchair_accessible_restroom"
+      ],
+      "offerings": [
+       "serves_food"
+      ],
+      "amenities": [
+       "has_restaurant",
+       "has_restroom"
+      ],
+      "payments": [
+       "pay_epayment_aupay",
+       "pay_credit_card",
+       "pay_epayment_dbarai"
+      ],
+      "children": [
+       "welcomes_children"
+      ]
+     },
+     "unavailable_attributes": null
+    },
+    "place_topics": {
+     "corona": 13,
+     "starbucks": 22,
+     "cleanliness of toilets": 7,
+     "not crowded": 17,
+     "late show": 7,
+     "caramel popcorn": 3,
+     "cinema-style popcorn": 2,
+     "covid-19 measures": 7,
+     "staff's response": 16,
+     "hand sanitizer installation": 2
+    },
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4,
+     "votes_count": 2021,
+     "rating_max": null
+    },
+    "hotel_rating": null,
+    "price_level": null,
+    "people_also_search": [
+     {
+      "cid": "15779743592822800518",
+      "feature_id": "0x0:0xdafce93168f30086",
+      "title": "Cinema Town Kohnan",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 3.9,
+       "votes_count": 2230,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "18233901968802068526",
+      "feature_id": "0x0:0xfd0bd53bb7be382e",
+      "title": "Aeon Cinema Okayama",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 4,
+       "votes_count": 2778,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "6720594864453916151",
+      "feature_id": "0x0:0x5d44596c071715f7",
+      "title": "Merpa Okayama",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 3.8,
+       "votes_count": 419,
+       "rating_max": null
+      }
+     }
+    ],
+    "work_time": null,
+    "popular_times": null,
+    "local_business_links": null,
+    "contact_info": [
+     {
+      "type": "telephone",
+      "value": "+815068685042",
+      "source": "google_business"
+     }
+    ],
+    "check_url": "https://www.google.com/maps?cid=10150338156177517478&hl=en&gl=JP",
+    "last_updated_time": "2026-08-08 08:00:14 +00:00",
+    "first_seen": "2024-06-16 23:16:22 +00:00",
+    "services": [
+     {
+      "category": "Cinema",
+      "title": "映画",
+      "snippet": null,
+      "price": null
+     }
+    ]
+   }
+  ]
+ }
+}

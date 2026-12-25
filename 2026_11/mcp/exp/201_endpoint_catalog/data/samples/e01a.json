@@ -1,0 +1,318 @@
+{
+ "id": "e01a",
+ "path": "business_data/business_listings/search/live",
+ "request": {
+  "categories": [
+   "japanese_inns"
+  ],
+  "filters": [
+   "address_info.country_code",
+   "=",
+   "JP"
+  ],
+  "limit": 5
+ },
+ "status": "Ok.",
+ "cost": 0.0138,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "total_count": 9740,
+  "count": 5,
+  "offset": 0,
+  "offset_token": "eyJDdXJyZW50T2Zmc2V0Ijo1LCJSZXF1ZXN0RGF0YSI6eyJuYW1lIjpudWxsLCJkZXNjcmlwdGlvbiI6bnVsbCwiY2F0ZWdvcmllcyI6WyJqYXBhbmVzZV9pbm5zIl0sImNvdW50cnlfY29kZSI6bnVsbCwiY2l0eSI6bnVsbCwiaXNfY2xhaW1lZCI6bnVsbCwib25seV9nb29nbGVfYnVzaW5lc3MiOmZhbHNlLCJnZW8i…",
+  "items": [
+   {
+    "type": "business_listing",
+    "title": "Isuzu-so",
+    "original_title": "伊鈴荘",
+    "description": "Pared-back rooms in an unassuming inn overlooking a bay, featuring kaiseki dining & an onsen.",
+    "category": "Japanese inn",
+    "category_ids": [
+     "japanese_inns",
+     "hotel"
+    ],
+    "additional_categories": [
+     "Hotel"
+    ],
+    "cid": "10000494920889307185",
+    "feature_id": "0x60175f246ea24c25:0x8ac8e52549b49031",
+    "address": "781-1 Kakisaki, Shimoda, Shizuoka 415-0013",
+    "address_info": {
+     "borough": "Kakisaki",
+     "address": "781-1 Kakisaki",
+     "city": "Shimoda",
+     "zip": "415-0013",
+     "region": "Shizuoka",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJJUyibiRfF2ARMZC0SSXlyIo",
+    "phone": "+81558-22-3886",
+    "url": "http://isuzusou.com/",
+    "domain": "isuzusou.com",
+    "total_photos": 36,
+    "snippet": "781-1 Kakisaki, Shimoda, Shizuoka 415-0013",
+    "latitude": 34.673185,
+    "longitude": 138.9748471,
+    "is_claimed": false,
+    "attributes": {
+     "available_attributes": null,
+     "unavailable_attributes": null
+    },
+    "place_topics": {
+     "futon": 3,
+     "sound of waves": 2,
+     "Mold": 4,
+     "in-room dining": 2,
+     "sashimi": 3,
+     "sea": 6,
+     "B&B": 2,
+     "Customer reviews": 2,
+     "staff's response": 2,
+     "dust": 3
+    },
+    "rating": {
+     "rating_type": "Max5",
+     "value": 2.9,
+     "votes_count": 31,
+     "rating_max": null
+    },
+    "hotel_rating": 3,
+    "price_level": null,
+    "people_also_search": [
+     {
+      "cid": "1026780545738645909",
+      "feature_id": "0x60175f45aed9fbed:0xe3fdb775b08a195",
+      "title": "Shirahama beach",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 4.5,
+       "votes_count": 2139,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "13195160172885484188",
+      "feature_id": "0x601758c49a442261:0xb71ea0442b38a29c",
+      "title": "Shimoda Floating Aquarium",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 4.1,
+       "votes_count": 5180,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "8987949935874607084",
+      "feature_id": "0x60175f2532a64a6f:0x7cbb9cd8b2cd07ec",
+      "title": "Sotoura Beach",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 4.4,
+       "votes_count": 944,
+       "rating_max": null
+      }
+     }
+    ],
+    "work_time": null,
+    "popular_times": null,
+    "local_business_links": null,
+    "contact_info": [
+     {
+      "type": "telephone",
+      "value": "+81558223886",
+      "source": "google_business"
+     }
+    ],
+    "check_url": "https://www.google.com/maps?cid=10000494920889307185&hl=en&gl=JP",
+    "last_updated_time": "2026-10-02 01:19:44 +00:00",
+    "first_seen": "2024-08-07 20:29:52 +00:00",
+    "services": null
+   },
+   {
+    "type": "business_listing",
+    "title": "みのりや旅館",
+    "original_title": null,
+    "description": null,
+    "category": "Japanese inn",
+    "category_ids": [
+     "japanese_inns"
+    ],
+    "additional_categories": null,
+    "cid": "10000977333071606894",
+    "feature_id": "0x600433c90988ead9:0x8aca9be5a077746e",
+    "address": "209-13 Nishiki, Taiki, Watarai District, Mie 519-2911",
+    "address_info": {
+     "borough": "Nishiki",
+     "address": "209-13 Nishiki",
+     "city": "Taiki",
+     "zip": "519-2911",
+     "region": "Watarai District, Mie",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJ2eqICckzBGARbnR3oOWbyoo",
+    "phone": null,
+    "url": null,
+    "domain": null,
+    "total_photos": 2,
+    "snippet": "209-13 Nishiki, Taiki, Watarai District, Mie 519-2911",
+    "latitude": 34.2174392,
+    "longitude": 136.4002313,
+    "is_claimed": false,
+    "attributes": {
+     "available_attributes": null,
+     "unavailable_attributes": null
+    },
+    "place_topics": null,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 5,
+     "votes_count": 1,
+     "rating_max": null
+    },
+    "hotel_rating": null,
+    "price_level": null,
+    "people_also_search": [
+     {
+      "cid": "1556571268854929416",
+      "feature_id": "0x0:0x159a0d526bad5808",
+      "title": "民泊みくに屋",
+      "rating": {
+       "rating_type": "Max5",
+       "value": null,
+       "votes_count": null,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "17821109159418496452",
+      "feature_id": "0x0:0xf7514c5c369985c4",
+      "title": "Taiya",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 3.7,
+       "votes_count": 15,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "9474833630962214720",
+      "feature_id": "0x0:0x837d5efccf6d6740",
+      "title": "丸二清三屋",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 4.5,
+       "votes_count": 6,
+       "rating_max": null
+      }
+     }
+    ],
+    "work_time": {
+     "work_hours": {
+      "timetable": null,
+      "current_status": "closed_forever"
+     }
+    },
+    "popular_times": null,
+    "local_business_links": null,
+    "contact_info": null,
+    "check_url": "https://www.google.co.jp/maps?cid=10000977333071606894&hl=en&gl=JP",
+    "last_updated_time": "2025-11-16 11:21:31 +00:00",
+    "first_seen": "2024-08-04 17:34:35 +00:00",
+    "services": null
+   },
+   {
+    "type": "business_listing",
+    "title": "彩の宿 虹",
+    "original_title": null,
+    "description": null,
+    "category": "Japanese inn",
+    "category_ids": [
+     "japanese_inns"
+    ],
+    "additional_categories": null,
+    "cid": "10001582663528728205",
+    "feature_id": "0x60196fed28ca492f:0x8accc2711b55c68d",
+    "address": "506-195 Hirano, Yamanakako, Minamitsuru District, Yamanashi 401-0502",
+    "address_info": {
+     "borough": "Hirano",
+     "address": "506-195 Hirano",
+     "city": "Yamanakako",
+     "zip": "401-0502",
+     "region": "Minamitsuru District, Yamanashi",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJL0nKKO1vGWARjcZVG3HCzIo",
+    "phone": "+8190-2062-1818",
+    "url": null,
+    "domain": null,
+    "total_photos": 109,
+    "snippet": "506-195 Hirano, Yamanakako, Minamitsuru District, Yamanashi 401-0502",
+    "latitude": 35.4041844,
+    "longitude": 138.8844253,
+    "is_claimed": true,
+    "attributes": {
+     "available_attributes": null,
+     "unavailable_attributes": null
+    },
+    "place_topics": null,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4,
+     "votes_count": 3,
+     "rating_max": null
+    },
+    "hotel_rating": null,
+    "price_level": null,
+    "people_also_search": [
+     {
+      "cid": "12007156022150145247",
+      "feature_id": "0x6019629a42fdc899:0xa6a1fcc916f3a4df",
+      "title": "Mount Fuji",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 4.6,
+       "votes_count": 13532,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "486079754156440068",
+      "feature_id": "0x6019656b9ab462b3:0x6bee6f60700fa04",
+      "title": "Lake Yamanaka",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 4.5,
+       "votes_count": 1395,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "1601773399916388209",
+      "feature_id": "0x601966859f99842b:0x163aa46bb0af9f71",
+      "title": "Oshino hakkai",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 4.2,
+       "votes_count": 44178,
+       "rating_max": null
+      }
+     }
+    ],
+    "work_time": null,
+    "popular_times": null,
+    "local_business_links": null,
+    "contact_info": [
+     {
+      "type": "telephone",
+      "value": "+819020621818",
+      "source": "google_business"
+     }
+    ],
+    "check_url": "https://www.google.com/maps?cid=10001582663528728205&hl=en&gl=JP",
+    "last_updated_time": "2026-10-05 16:18:20 +00:00",
+    "first_seen": "2026-10-05 16:18:20 +00:00",
+    "services": null
+   }
+  ]
+ }
+}

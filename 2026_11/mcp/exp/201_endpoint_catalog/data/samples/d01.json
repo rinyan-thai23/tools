@@ -1,0 +1,63 @@
+{
+ "id": "d01",
+ "path": "domain_analytics/technologies/domain_technologies/live",
+ "request": {
+  "target": "japan-guide.com"
+ },
+ "status": "Ok.",
+ "cost": 0.012,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "type": "domain_technology_item",
+  "domain": "www.japan-guide.com",
+  "title": "japan-guide.com - Japan Travel and Living Guide",
+  "description": "Everything about modern and traditional Japan with emphasis on travel and living related information.",
+  "meta_keywords": [
+   "japan",
+   "travel",
+   "guide"
+  ],
+  "domain_rank": 502,
+  "last_visited": "2026-11-30 22:54:36 +00:00",
+  "country_iso_code": "WW",
+  "language_code": "en",
+  "content_language_code": "en",
+  "phone_numbers": null,
+  "emails": null,
+  "social_graph_urls": null,
+  "technologies": {
+   "marketing": {
+    "advertising": [
+     "Adara"
+    ]
+   },
+   "analytics": {
+    "analytics": [
+     "Google Analytics"
+    ],
+    "tag_managers": [
+     "Google Tag Manager"
+    ]
+   },
+   "servers": {
+    "cdn": [
+     "Google Hosted Libraries"
+    ],
+    "web_servers": [
+     "Nginx"
+    ],
+    "reverse_proxies": [
+     "Nginx"
+    ]
+   },
+   "web_development": {
+    "javascript_libraries": [
+     "jQuery"
+    ],
+    "programming_languages": [
+     "PHP"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "id": "k05",
+ "path": "keywords_data/google_trends/explore/live",
+ "request": {
+  "keywords": [
+   "ryokan",
+   "japan ramen",
+   "kimono rental japan",
+   "dagashi"
+  ],
+  "location_code": 2840,
+  "time_range": "past_12_months"
+ },
+ "status": "Ok.",
+ "cost": 0.011,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keywords": [
+   "ryokan",
+   "japan ramen",
+   "kimono rental japan"
+  ],
+  "type": "trends",
+  "location_code": 2840,
+  "language_code": "en",
+  "check_url": "https://trends.google.com/trends/explore?hl=en&geo=US&date=today%2012-m&q=ryokan,japan%20ramen,kimono%20rental%20japan,dagashi",
+  "datetime": "2026-12-25 07:34:03 +00:00",
+  "items_count": 1,
+  "items": [
+   {
+    "position": 1,
+    "type": "google_trends_graph",
+    "title": null,
+    "keywords": [
+     "ryokan",
+     "japan ramen",
+     "kimono rental japan"
+    ],
+    "data": [
+     {
+      "date_from": "2025-12-21",
+      "date_to": "2025-12-27",
+      "timestamp": 1766275200,
+      "missing_data": false,
+      "values": [
+       67,
+       28,
+       null
+      ]
+     },
+     {
+      "date_from": "2025-12-28",
+      "date_to": "2026-01-03",
+      "timestamp": 1766880000,
+      "missing_data": false,
+      "values": [
+       78,
+       34,
+       null
+      ]
+     },
+     {
+      "date_from": "2026-01-04",
+      "date_to": "2026-01-10",
+      "timestamp": 1767484800,
+      "missing_data": false,
+      "values": [
+       69,
+       28,
+       null
+      ]
+     }
+    ],
+    "averages": [
+     57,
+     24,
+     0
+    ]
+   }
+  ]
+ }
+}

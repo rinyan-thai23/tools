@@ -1,0 +1,95 @@
+{
+ "id": "i01",
+ "path": "ai_optimization/ai_keyword_data/keywords_search_volume/live",
+ "request": {
+  "keywords": [
+   "ryokan",
+   "japan ryokan",
+   "minshuku guesthouse japan",
+   "japan ramen",
+   "izakaya japan",
+   "best sushi japan",
+   "kimono rental japan",
+   "tea ceremony japan",
+   "japan cooking class",
+   "japan souvenirs",
+   "dagashi japanese snacks",
+   "tax free shopping japan"
+  ],
+  "location_code": 2840,
+  "language_code": "en"
+ },
+ "status": "Ok.",
+ "cost": 0.0112,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "location_code": 2840,
+  "language_code": "en",
+  "items_count": 12,
+  "items": [
+   {
+    "keyword": "ryokan",
+    "ai_search_volume": 5355,
+    "ai_monthly_searches": [
+     {
+      "year": 2026,
+      "month": 11,
+      "ai_search_volume": 5355
+     },
+     {
+      "year": 2026,
+      "month": 10,
+      "ai_search_volume": 6336
+     },
+     {
+      "year": 2026,
+      "month": 9,
+      "ai_search_volume": 7595
+     }
+    ]
+   },
+   {
+    "keyword": "japan ryokan",
+    "ai_search_volume": 943,
+    "ai_monthly_searches": [
+     {
+      "year": 2026,
+      "month": 11,
+      "ai_search_volume": 943
+     },
+     {
+      "year": 2026,
+      "month": 10,
+      "ai_search_volume": 1095
+     },
+     {
+      "year": 2026,
+      "month": 9,
+      "ai_search_volume": 1192
+     }
+    ]
+   },
+   {
+    "keyword": "minshuku guesthouse japan",
+    "ai_search_volume": 0,
+    "ai_monthly_searches": [
+     {
+      "year": 2026,
+      "month": 11,
+      "ai_search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 10,
+      "ai_search_volume": 0
+     },
+     {
+      "year": 2026,
+      "month": 9,
+      "ai_search_volume": 0
+     }
+    ]
+   }
+  ]
+ }
+}

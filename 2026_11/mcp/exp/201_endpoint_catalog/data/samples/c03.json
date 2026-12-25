@@ -1,0 +1,115 @@
+{
+ "id": "c03",
+ "path": "content_analysis/phrase_trends/live",
+ "request": {
+  "keyword": "kimono rental",
+  "date_from": "2025-12-01"
+ },
+ "status": "Ok.",
+ "cost": 0.024468,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "type": "content_analysis_trends",
+  "date": "2025-12-01",
+  "total_count": 1549,
+  "rank": 215,
+  "top_domains": [
+   {
+    "domain": "happytovisit.com",
+    "count": 129
+   },
+   {
+    "domain": "tanan.jp",
+    "count": 72
+   },
+   {
+    "domain": "theabroadguide.com",
+    "count": 57
+   }
+  ],
+  "sentiment_connotations": {
+   "anger": 0,
+   "happiness": 1,
+   "love": 39,
+   "sadness": 0,
+   "share": 0,
+   "fun": 0
+  },
+  "connotation_types": {
+   "positive": 1321,
+   "negative": 15,
+   "neutral": 252
+  },
+  "text_categories": [
+   {
+    "category": [
+     10017
+    ],
+    "count": 877
+   },
+   {
+    "category": [
+     10142
+    ],
+    "count": 861
+   },
+   {
+    "category": [
+     10769
+    ],
+    "count": 860
+   }
+  ],
+  "page_categories": [
+   {
+    "category": [
+     10017
+    ],
+    "count": 331
+   },
+   {
+    "category": [
+     10142
+    ],
+    "count": 281
+   },
+   {
+    "category": [
+     10769
+    ],
+    "count": 281
+   }
+  ],
+  "page_types": {
+   "blogs": 465,
+   "organization": 378,
+   "news": 20,
+   "message-boards": null,
+   "ecommerce": 340
+  },
+  "countries": {
+   "US": 225,
+   "JP": 107,
+   "WW": 76,
+   "GB": 9,
+   "AI": 8,
+   "AU": 6,
+   "GY": 5,
+   "CO": 4,
+   "IN": 4,
+   "LU": 4
+  },
+  "languages": {
+   "en": 1402,
+   "id": 83,
+   "ja": 35,
+   "tl": 8,
+   "lt": 7,
+   "th": 3,
+   "br": 2,
+   "es": 2,
+   "ms": 2,
+   "bs": 1
+  }
+ }
+}

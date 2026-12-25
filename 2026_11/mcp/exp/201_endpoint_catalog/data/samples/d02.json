@@ -1,0 +1,125 @@
+{
+ "id": "d02",
+ "path": "domain_analytics/technologies/domains_by_technology/live",
+ "request": {
+  "keywords": [
+   "ryokan"
+  ],
+  "limit": 5
+ },
+ "status": "Ok.",
+ "cost": 0.018,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "total_count": 216,
+  "items_count": 5,
+  "offset": 0,
+  "offset_token": "eyJDdXJyZW50T2Zmc2V0Ijo1LCJSYXdSZXF1ZXN0Ijp7ImxpbWl0Ijo1LCJvZmZzZXQiOjAsImtleXdvcmRzIjpbInJ5b2thbiJdLCJhaWQiOjEyODk2OSwidGFza19pZCI6IjEyMjUwNzQwLTEyODktMDQ4NC0wMDAwLTU4MTU1MTAzNWM3MiJ9LCJTZWFyY2hBZnRlckRhdGEiOnsiVmVyc2lvbiI6MSwiU2VhcmNoQWZ0…",
+  "items": [
+   {
+    "type": "domain_technology_item",
+    "domain": "murataya-ryokan.com",
+    "title": "murataya-ryokan",
+    "description": "Murataya Ryokan is a genuine Japanese styles inn and we are sure that you can make yourself comfortable.",
+    "meta_keywords": [
+     "japanese-inn",
+     "ryokan",
+     "yokata"
+    ],
+    "domain_rank": 141,
+    "last_visited": "2026-10-21 02:19:03 +00:00",
+    "country_iso_code": null,
+    "language_code": null,
+    "content_language_code": "en",
+    "phone_numbers": null,
+    "emails": null,
+    "social_graph_urls": null,
+    "technologies": {
+     "servers": {
+      "web_servers": [
+       "Apache HTTP Server"
+      ]
+     }
+    }
+   },
+   {
+    "type": "domain_technology_item",
+    "domain": "sengakukan.com",
+    "title": "Sengakukan –  Ryokan of Carbonated Hot Springs｜Gifu Gero \"Sengakukan\" official page",
+    "description": "Sengakukan - Ryokan of Carbonated Hot Springs",
+    "meta_keywords": [
+     "Sengakukan - Ryokan of Carbonated Hot Springs"
+    ],
+    "domain_rank": 53,
+    "last_visited": "2026-12-21 01:52:38 +00:00",
+    "country_iso_code": null,
+    "language_code": null,
+    "content_language_code": "en",
+    "phone_numbers": null,
+    "emails": null,
+    "social_graph_urls": null,
+    "technologies": {
+     "servers": {
+      "web_servers": [
+       "Apache HTTP Server"
+      ]
+     },
+     "web_development": {
+      "javascript_libraries": [
+       "jQuery"
+      ]
+     }
+    }
+   },
+   {
+    "type": "domain_technology_item",
+    "domain": "kyoto-ryokan-ishicho.com",
+    "title": "Oyado Ishicho & Ishicho Shogikuen Official Website | Ryokan in Kyoto",
+    "description": "Best price guaranteed at our Oyado Ishicho & Ishicho Shogikuen website. Traditional ryokan hotels next to each other in Japan's most historical city, Kyoto.",
+    "meta_keywords": [
+     "oyado ishicho",
+     "ishicho shogikuen",
+     "kyoto ryokan"
+    ],
+    "domain_rank": 74,
+    "last_visited": "2026-11-22 02:38:09 +00:00",
+    "country_iso_code": null,
+    "language_code": "en",
+    "content_language_code": "en",
+    "phone_numbers": null,
+    "emails": null,
+    "social_graph_urls": null,
+    "technologies": {
+     "web_development": {
+      "ui_frameworks": [
+       "Bootstrap"
+      ],
+      "javascript_libraries": [
+       "jQuery",
+       "Modernizr"
+      ]
+     },
+     "analytics": {
+      "analytics": [
+       "Google Analytics"
+      ],
+      "tag_managers": [
+       "Google Tag Manager"
+      ]
+     },
+     "servers": {
+      "cdn": [
+       "Google Hosted Libraries"
+      ],
+      "web_servers": [
+       "Nginx"
+      ],
+      "reverse_proxies": [
+       "Nginx"
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

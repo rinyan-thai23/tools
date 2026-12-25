@@ -1,0 +1,293 @@
+{
+ "id": "s01d",
+ "path": "serp/google/organic/live/advanced",
+ "request": {
+  "keyword": "japanese souvenirs to buy",
+  "location_code": 2840,
+  "language_code": "en",
+  "depth": 10
+ },
+ "status": "Ok.",
+ "cost": 0.004,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "japanese souvenirs to buy",
+  "type": "organic",
+  "se_domain": "google.com",
+  "location_code": 2840,
+  "language_code": "en",
+  "check_url": "https://www.google.com/search?q=japanese%20souvenirs%20to%20buy&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+  "datetime": "2026-12-25 07:32:23 +00:00",
+  "spell": null,
+  "refinement_chips": {
+   "type": "refinement_chips",
+   "items": [
+    {
+     "type": "refinement_chips_element",
+     "title": "Online",
+     "url": "https://www.google.com/search?q=online+japanese+souvenirs+to+buy&hl=en&gl=US&shoprs=GBIqGWphcGFuZXNlIHNvdXZlbmlycyB0byBidXkyCggSEgZPbmxpbmVgAQ&sa=X&ved=2ahUKEwi6z-CYhe6YAxWKmWoFHTnYOTQQip4GKAB6BAgjEAI",
+     "domain": "www.google.com",
+     "options": null
+    },
+    {
+     "type": "refinement_chips_element",
+     "title": "Nearby",
+     "url": "https://www.google.com/search?q=japanese+souvenirs+to+buy+nearby&hl=en&gl=US&shoprs=GAMqGWphcGFuZXNlIHNvdXZlbmlycyB0byBidXkyDAgDEgZOZWFyYnkYAljAuiBgAQ&sa=X&ved=2ahUKEwi6z-CYhe6YAxWKmWoFHTnYOTQQip4GKAF6BAgjEAM",
+     "domain": "www.google.com",
+     "options": null
+    },
+    {
+     "type": "refinement_chips_element",
+     "title": "Under $15",
+     "url": "https://www.google.com/search?q=japanese+souvenirs+to+buy+under+$15&hl=en&gl=US&shoprs=Eg0SCxEAAAAAOJxsQRgBGAUqGWphcGFuZXNlIHNvdXZlbmlycyB0byBidXkyIggFEglVbmRlciAkMTUYAiINEgsRAAAAADicbEEYASoCGAFYwLogYAE&sa=X&ved=2ahUKEwi6z-CYhe6YAxWKmWoFHTn…",
+     "domain": "www.google.com",
+     "options": null
+    }
+   ]
+  },
+  "item_types": [
+   "ai_overview",
+   "organic",
+   "people_also_ask"
+  ],
+  "se_results_count": 88,
+  "pages_count": 1,
+  "items_count": 13,
+  "items": [
+   {
+    "type": "ai_overview",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "page": 1,
+    "position": "left",
+    "asynchronous_ai_overview": false,
+    "markdown": "![Everything We Bought In Japan – The Best Souvenirs To Buy ...](https://api.dataforseo.com/cdn/i/12250732-1289-0139-0000-f29d18d8f030:4)\nThe best souvenirs to buy in Japan mix practical everyday upgrades—like nail clippers, knives, and ski…",
+    "items": [
+     {
+      "type": "ai_overview_element",
+      "position": "left",
+      "title": null,
+      "markdown": "![Everything We Bought In Japan – The Best Souvenirs To Buy ...](https://api.dataforseo.com/cdn/i/12250732-1289-0139-0000-f29d18d8f030:2)\nThe best souvenirs to buy in Japan mix practical everyday upgrades—like nail clippers, knives, and ski…",
+      "links": null,
+      "references": [
+       {
+        "type": "ai_overview_reference",
+        "position": "left",
+        "source": "Reddit",
+        "domain": "google.com",
+        "url": "https://google.com/goto?url=CAESpQEBxCJF1xtMumcCa4EeQm0ybSjpK7lvbDqB9syiPJGSmB3Zat29Cmw8J2JgvAgpAV9InKBIXsT8y3CdB_GRrlk2yh9W873WFiRyodlLQIsocgl8hq8F_unA0cW9Tsn1r3UvaxMJUhk6JGs7GPERjbuh3c9ZFaFwFWlYwKURbppgwWaWpia6N0HtUuTxyF421UNGZbsV3azuB9h5…",
+        "title": "What Are Some Good Non-Food Related Souvenirs to Bring Back?"
+       },
+       {
+        "type": "ai_overview_reference",
+        "position": "left",
+        "source": "YouTube",
+        "domain": "google.com",
+        "url": "https://google.com/goto?url=CAESawHEIkXXM0pZbujoyZe3zmyX5HbToYpx-SDTQSRvd74pBysq2tZFVaiNm2iGUM2QM7BRW62hCBgPkBFQq55H-3GCxa9Ih_4bVHADBSh_38Mpy4UVbE0wDeBrStQ53CtvJNcMur-iZ10eYYqJ",
+        "title": "15 Japanese Souvenirs You'll Regret NOT Buying"
+       }
+      ]
+     },
+     {
+      "type": "ai_overview_element",
+      "position": "left",
+      "title": "Snacks & Drinks",
+      "markdown": "- **Regional & limited-edition KitKats:** Flavors like matcha, strawberry, and sakura are easy office/group gifts (often ~300–800 yen at discount stores like Don Quijote).⁠JapanTravel +1[[1]](https://google.com/goto?url=CAESggEBxCJF10SY8jym…",
+      "links": null,
+      "references": [
+       {
+        "type": "ai_overview_reference",
+        "position": "left",
+        "source": "JapanTravel",
+        "domain": "google.com",
+        "url": "https://google.com/goto?url=CAESggEBxCJF10SY8jymRhhIUMEEih8VRMBnJQ-fj3vHKHAaLJAlVLrtDevFm_TFjXj1Q97OkLl5A0NfzYGkaZmXPMFp33sJXTLiMAQpj6TJFJ_oTfURTaV3djhCnTJTLvry7ENuvuBbzhtReY_0azkuyh_Y159CF0s3CFXlQXv615k4JNnd",
+        "title": "Best souvenirs to buy in Japan | Unique, Cultural & Cool Souvenirs - Japan Travel"
+       },
+       {
+        "type": "ai_overview_reference",
+        "position": "left",
+        "source": "YouTube",
+        "domain": "google.com",
+        "url": "https://google.com/goto?url=CAESawHEIkXXM0pZbujoyZe3zmyX5HbToYpx-SDTQSRvd74pBysq2tZFVaiNm2iGUM2QM7BRW62hCBgPkBFQq55H-3GCxa9Ih_4bVHADBSh_38Mpy4UVbE0wDeBrStQ53CtvJNcMur-iZ10eYYqJ",
+        "title": "15 Japanese Souvenirs You'll Regret NOT Buying"
+       },
+       {
+        "type": "ai_overview_reference",
+        "position": "left",
+        "source": "YouTube",
+        "domain": "google.com",
+        "url": "https://google.com/goto?url=CAESZgHEIkXXk7Od2g2_eL1gjX6c-CqhSQ-UdT75R7DA7weYOjwPLWeLh6mQy_2Hk0dbBzTVMkew0inRhNKNlc7sATSmDCJx4mYWmYYoLBHi7-9p6jSLFYfkKw1879pFnoHdk0pTpVjZXg",
+        "title": "Top 15 Must Buy Souvenirs From Japan | Don't Leave ..."
+       }
+      ]
+     },
+     {
+      "type": "ai_overview_element",
+      "position": "left",
+      "title": "Practical Everyday Goods",
+      "markdown": "- **Nail clippers & grooming tools:** Several commenters on the [r/JapanTravelTips Reddit thread](https://google.com/goto?url=CAESpQEBxCJF1xtMumcCa4EeQm0ybSjpK7lvbDqB9syiPJGSmB3Zat29Cmw8J2JgvAgpAV9InKBIXsT8y3CdB_GRrlk2yh9W873WFiRyodlLQIsocg…",
+      "links": [
+       {
+        "type": "link_element",
+        "title": "r/JapanTravelTips Reddit thread",
+        "description": null,
+        "url": "https://google.com/goto?url=CAESpQEBxCJF1xtMumcCa4EeQm0ybSjpK7lvbDqB9syiPJGSmB3Zat29Cmw8J2JgvAgpAV9InKBIXsT8y3CdB_GRrlk2yh9W873WFiRyodlLQIsocgl8hq8F_unA0cW9Tsn1r3UvaxMJUhk6JGs7GPERjbuh3c9ZFaFwFWlYwKURbppgwWaWpia6N0HtUuTxyF421UNGZbsV3azuB9h5…",
+        "domain": "google.com"
+       }
+      ],
+      "references": [
+       {
+        "type": "ai_overview_reference",
+        "position": "left",
+        "source": "Reddit",
+        "domain": "google.com",
+        "url": "https://google.com/goto?url=CAESpQEBxCJF1xtMumcCa4EeQm0ybSjpK7lvbDqB9syiPJGSmB3Zat29Cmw8J2JgvAgpAV9InKBIXsT8y3CdB_GRrlk2yh9W873WFiRyodlLQIsocgl8hq8F_unA0cW9Tsn1r3UvaxMJUhk6JGs7GPERjbuh3c9ZFaFwFWlYwKURbppgwWaWpia6N0HtUuTxyF421UNGZbsV3azuB9h5…",
+        "title": "What Are Some Good Non-Food Related Souvenirs to Bring Back?"
+       },
+       {
+        "type": "ai_overview_reference",
+        "position": "left",
+        "source": "YouTube",
+        "domain": "google.com",
+        "url": "https://google.com/goto?url=CAESawHEIkXXM0pZbujoyZe3zmyX5HbToYpx-SDTQSRvd74pBysq2tZFVaiNm2iGUM2QM7BRW62hCBgPkBFQq55H-3GCxa9Ih_4bVHADBSh_38Mpy4UVbE0wDeBrStQ53CtvJNcMur-iZ10eYYqJ",
+        "title": "15 Japanese Souvenirs You'll Regret NOT Buying"
+       },
+       {
+        "type": "ai_overview_reference",
+        "position": "left",
+        "source": "YouTube",
+        "domain": "google.com",
+        "url": "https://google.com/goto?url=CAESawHEIkXXT-H62pmkre81H_APtV_jrDL3q0K8pV3gzp4hAon0CxFWTv4fLOoaxeR-RljXmsaue-EoCVQIxFKKRt512YrgNwtjQJM3K8vEJGUisf__ObgEWJ59LF2JtaCwCNFJsOPB2F3GVpeg",
+        "title": "10 Japanese Souvenirs You Must Buy (And Where to Get Them)"
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "type": "ai_overview_reference",
+      "position": "right",
+      "source": "Reddit",
+      "domain": "google.com",
+      "url": "https://google.com/goto?url=CAESpQEBxCJF1xtMumcCa4EeQm0ybSjpK7lvbDqB9syiPJGSmB3Zat29Cmw8J2JgvAgpAV9InKBIXsT8y3CdB_GRrlk2yh9W873WFiRyodlLQIsocgl8hq8F_unA0cW9Tsn1r3UvaxMJUhk6JGs7GPERjbuh3c9ZFaFwFWlYwKURbppgwWaWpia6N0HtUuTxyF421UNGZbsV3azuB9h5…",
+      "title": "What Are Some Good Non-Food Related Souvenirs to Bring Back?"
+     },
+     {
+      "type": "ai_overview_reference",
+      "position": "right",
+      "source": "YouTube",
+      "domain": "google.com",
+      "url": "https://google.com/goto?url=CAESZgHEIkXXk7Od2g2_eL1gjX6c-CqhSQ-UdT75R7DA7weYOjwPLWeLh6mQy_2Hk0dbBzTVMkew0inRhNKNlc7sATSmDCJx4mYWmYYoLBHi7-9p6jSLFYfkKw1879pFnoHdk0pTpVjZXg",
+      "title": "Top 15 Must Buy Souvenirs From Japan | Don't Leave ..."
+     },
+     {
+      "type": "ai_overview_reference",
+      "position": "right",
+      "source": "YouTube",
+      "domain": "google.com",
+      "url": "https://google.com/goto?url=CAESawHEIkXXM0pZbujoyZe3zmyX5HbToYpx-SDTQSRvd74pBysq2tZFVaiNm2iGUM2QM7BRW62hCBgPkBFQq55H-3GCxa9Ih_4bVHADBSh_38Mpy4UVbE0wDeBrStQ53CtvJNcMur-iZ10eYYqJ",
+      "title": "15 Japanese Souvenirs You'll Regret NOT Buying"
+     }
+    ],
+    "rectangle": null
+   },
+   {
+    "type": "organic",
+    "rank_group": 1,
+    "rank_absolute": 2,
+    "page": 1,
+    "position": "left",
+    "domain": "google.com",
+    "title": "23 Best Souvenirs From Japan to Buy (That Are Actually ...",
+    "url": "https://google.com/goto?url=CAESgwEBxCJF122t926RsXLymLTstOxo1GcPDdYC3JvhtNXTrNAHSTyvBMTcIusQfnszeVjyukvtH7gNLpAjCyRcsZhk7RqG85qehqqNvgGDnVoy6xibnxD79FS75VZPM0W818lMzXHX9zdWlHW2HmYxw7g1Acpd-XKAp0KyJTXBOy1IuX98aA&gsessionid=ZIXzVQwhB4MYgIQkmN…",
+    "cache_url": null,
+    "related_search_url": null,
+    "breadcrumb": "https://www.theinvisibletourist.com › souvenirs-from-ja...",
+    "website_name": "The Invisible Tourist",
+    "is_image": true,
+    "is_video": false,
+    "is_featured_snippet": false,
+    "is_malicious": false,
+    "is_web_story": false,
+    "checks": [
+     "is_image",
+     "from_web"
+    ],
+    "description": "Nov 19, 2026 — Sake sets, bowls, matcha bowls, dishes, mugs, cups, teapots, plates and the like are popular homeware souvenirs to buy in Japan. Read more",
+    "pre_snippet": "11/19/2026 00:00:00",
+    "extended_snippet": null,
+    "amp_version": false,
+    "rating": null,
+    "price": null,
+    "highlighted": [
+     "Sake sets, bowls, matcha bowls, dishes, mugs, cups, teapots, plates"
+    ],
+    "links": [
+     {
+      "type": "link_element",
+      "title": "The best souvenirs from Japan...",
+      "description": null,
+      "url": "https://google.com/goto?url=CAESmgEBxCJF1zho8xJbN84m9aH01KHlUUSPzmEy-8Dy1GHIkNOshAV5fhke8GTQsHa_6ST40UKyMAe1zzs6L2bWj7zyqPqceYlrP_2K-5qUdzHwjygIir40Q1dX762HABvqjwrYESxjCoXzkU7AXJx9v71HOwZ3eY97OVZXlAVMVFJX5rsECCa7x60CcQYjOiiXZMEneNUz2vHFh-0-…",
+      "domain": "google.com"
+     },
+     {
+      "type": "link_element",
+      "title": "Lucky amulets",
+      "description": null,
+      "url": "https://google.com/goto?url=CAESlQEBxCJF1xjBDMOVCGHJf9PcbuAtTRjaPtR8sGwoCpPq8SX1DEtcMC0G8jfNIaUHrc1SIVsObMuEo9TBIy9kgZuHQpfuCiAMZ-QTyl24lSq6g2CskOanxuDXLoco5wUxAoTVslAspTYaitHRo2X0PJJ3q5kVcFSuq3RHmAHuqFvbPcvQiONNNIZ7__9TNpgIuoGc9XQg1g&gsess…",
+      "domain": "google.com"
+     },
+     {
+      "type": "link_element",
+      "title": "Art, stationery and paper...",
+      "description": null,
+      "url": "https://google.com/goto?url=CAESoAEBxCJF1-fOQotjZNz0o-R9HCpITtJLFVS2h3IdYk5ApDhLfKuM0l4f7doPcj-kObzuqL125rSb6KkIOIWL4sSlnrErLSW5fsV1hQ6Hq53DU38dvaim1Iivupi70H6t2e5T44-uRVNXAXiQIV_pc1cg9SSvixQf_Y36Ylr6qQbdonn7-LH4zQtlFesxR60efTq_nKpuGE0G4s9k…",
+      "domain": "google.com"
+     }
+    ],
+    "faq": null,
+    "extended_people_also_search": null,
+    "about_this_result": null,
+    "related_result": null,
+    "timestamp": "2026-11-19 00:00:00 +00:00",
+    "rectangle": null
+   },
+   {
+    "type": "organic",
+    "rank_group": 2,
+    "rank_absolute": 3,
+    "page": 1,
+    "position": "left",
+    "domain": "google.com",
+    "title": "What Are Some Good Non-Food Related Souvenirs to ...",
+    "url": "https://google.com/goto?url=CAESqAEBxCJF1yaGttrqJvn6Ffwkvgiy9Pf9qLvWDJG_uxEYZCuiVi5Zy3tRmq2l6ejP0TWztaiMNh0-cCPs8gJW04T7MrcIhyD9CUKOlym0hrLxSpVlGQQpHSPLleY06Gk3-VaUcgiZlvILIvqlvl_t2QGxxMQI5rJEmL_YLGEq7kMacrmx4PRIT_UV5MSyDBkDQfjfwf-VI5Y1a-nP…",
+    "cache_url": null,
+    "related_search_url": null,
+    "breadcrumb": "140+ comments  ·  2 years ago",
+    "website_name": "Reddit · r/JapanTravelTips",
+    "is_image": false,
+    "is_video": false,
+    "is_featured_snippet": false,
+    "is_malicious": false,
+    "is_web_story": false,
+    "checks": [
+     "from_web"
+    ],
+    "description": "I'm planning to travel to Japan in the summer and plan to bring back a plethora of souvenirs to bring back. Regarding souvenirs, I like to bring back items ...",
+    "pre_snippet": null,
+    "extended_snippet": null,
+    "amp_version": false,
+    "rating": null,
+    "price": null,
+    "highlighted": null,
+    "links": null,
+    "faq": null,
+    "extended_people_also_search": null,
+    "about_this_result": null,
+    "related_result": null,
+    "timestamp": null,
+    "rectangle": null
+   }
+  ]
+ }
+}

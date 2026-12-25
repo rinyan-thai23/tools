@@ -1,0 +1,103 @@
+{
+ "id": "b01",
+ "path": "backlinks/summary/live",
+ "request": {
+  "target": "japan-guide.com"
+ },
+ "status": "Ok.",
+ "cost": 0.024036,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "target": "japan-guide.com",
+  "first_seen": "2019-01-15 23:23:06 +00:00",
+  "lost_date": null,
+  "rank": 498,
+  "backlinks": 510537,
+  "backlinks_spam_score": 16,
+  "crawled_pages": 276135,
+  "info": {
+   "server": "nginx",
+   "cms": "wordpress",
+   "platform_type": [
+    "unknown"
+   ],
+   "ip_address": "52.117.136.103",
+   "country": "WW",
+   "is_ip": false,
+   "target_spam_score": 10
+  },
+  "internal_links_count": 7966156,
+  "external_links_count": 277146,
+  "broken_backlinks": 4165,
+  "broken_pages": 1674,
+  "referring_domains": 30948,
+  "referring_domains_nofollow": 8208,
+  "referring_main_domains": 26942,
+  "referring_main_domains_nofollow": 6079,
+  "referring_ips": 16386,
+  "referring_subnets": 7575,
+  "referring_pages": 457612,
+  "referring_pages_nofollow": 37721,
+  "referring_links_tld": {
+   "net": 184706,
+   "com": 104926,
+   "blogspot.com": 80858,
+   "org": 13012,
+   "info": 12017,
+   "de": 5472,
+   "fr": 5043,
+   "ru": 3148,
+   "online": 2837,
+   "edu": 2357
+  },
+  "referring_links_types": {
+   "anchor": 421977,
+   "image": 35553,
+   "redirect": 82
+  },
+  "referring_links_attributes": {
+   "noopener": 61481,
+   "nofollow": 37678,
+   "noreferrer": 25595,
+   "ugc": 3210,
+   "external": 3077,
+   "sponsored": 55,
+   "alternate": 23,
+   "self": 1
+  },
+  "referring_links_platform_types": {
+   "unknown": 260787,
+   "blogs": 144551,
+   "organization": 69346,
+   "cms": 62958,
+   "news": 4957,
+   "ecommerce": 4620,
+   "wikis": 3522,
+   "message-boards": 2114
+  },
+  "referring_links_semantic_locations": {
+   "": 282973,
+   "aside": 57591,
+   "article": 56416,
+   "section": 25232,
+   "main": 22520,
+   "nav": 7727,
+   "details": 2261,
+   "figcaption": 1023,
+   "header": 805,
+   "footer": 622
+  },
+  "referring_links_countries": {
+   "JP": 184700,
+   "": 149475,
+   "US": 45078,
+   "WW": 27474,
+   "FR": 10906,
+   "DE": 6396,
+   "RU": 3274,
+   "AU": 3104,
+   "GB": 2854,
+   "NL": 2159
+  }
+ }
+}

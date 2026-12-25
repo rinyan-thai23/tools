@@ -1,0 +1,79 @@
+{
+ "id": "e06",
+ "path": "business_data/tripadvisor/search/task_post",
+ "request": {
+  "keyword": "ryokan",
+  "location_code": 2392,
+  "language_code": "en",
+  "depth": 10
+ },
+ "status": "Ok.",
+ "cost": 0.00075,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "ryokan",
+  "se_domain": "tripadvisor.com",
+  "location_code": 2392,
+  "language_code": "en",
+  "check_url": "https://www.tripadvisor.com/Search?q=ryokan&geo=294232",
+  "datetime": "2026-12-25 07:36:13 +00:00",
+  "item_types": [
+   "tripadvisor_search_organic"
+  ],
+  "se_results_count": 2000,
+  "items_count": 30,
+  "items": [
+   {
+    "type": "tripadvisor_search_organic",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "title": "NISHIYAMA RYOKAN",
+    "url_path": "/Hotel_Review-g298564-d558353-Reviews-NISHIYAMA_RYOKAN-Kyoto_Kyoto_Prefecture_Kinki.html",
+    "is_sponsored": false,
+    "reviews_count": 761,
+    "category": "Hotel",
+    "price_rate": null,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.6,
+     "votes_count": 761,
+     "rating_max": 5
+    }
+   },
+   {
+    "type": "tripadvisor_search_organic",
+    "rank_group": 2,
+    "rank_absolute": 2,
+    "title": "Ryokan Sawanoya",
+    "url_path": "/Hotel_Review-g14134297-d310298-Reviews-Ryokan_Sawanoya-Yanaka_Taito_Tokyo_Tokyo_Prefecture_Kanto.html",
+    "is_sponsored": false,
+    "reviews_count": 738,
+    "category": "Hotel",
+    "price_rate": null,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.8,
+     "votes_count": 738,
+     "rating_max": 5
+    }
+   },
+   {
+    "type": "tripadvisor_search_organic",
+    "rank_group": 3,
+    "rank_absolute": 3,
+    "title": "HOSHINOYA Tokyo",
+    "url_path": "/Hotel_Review-g14129477-d10426242-Reviews-HOSHINOYA_Tokyo-Otemachi_Chiyoda_Tokyo_Tokyo_Prefecture_Kanto.html",
+    "is_sponsored": false,
+    "reviews_count": 586,
+    "category": "Hotel",
+    "price_rate": null,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.6,
+     "votes_count": 586,
+     "rating_max": 5
+    }
+   }
+  ]
+ }
+}

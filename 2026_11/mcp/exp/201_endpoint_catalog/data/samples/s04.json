@@ -1,0 +1,74 @@
+{
+ "id": "s04",
+ "path": "serp/google/news/live/advanced",
+ "request": {
+  "keyword": "インバウンド 地方",
+  "location_code": 2392,
+  "language_code": "ja",
+  "depth": 10
+ },
+ "status": "Ok.",
+ "cost": 0.002,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "インバウンド 地方",
+  "type": "news",
+  "se_domain": "google.com",
+  "location_code": 2392,
+  "language_code": "ja",
+  "check_url": "https://www.google.com/search?q=%E3%82%A4%E3%83%B3%E3%83%90%E3%82%A6%E3%83%B3%E3%83%89%20%E5%9C%B0%E6%96%B9&num=10&hl=ja&gl=JP&gws_rd=cr&tbm=nws&uule=w+CAIQIFISCS8Zf9cPTmc0EURSZnzUdUL1&ie=UTF-8&oe=UTF-8",
+  "datetime": "2026-12-25 07:32:58 +00:00",
+  "spell": null,
+  "refinement_chips": null,
+  "includes_non_news_search_results": false,
+  "item_types": [
+   "news_search"
+  ],
+  "se_results_count": 3910,
+  "items_count": 10,
+  "items": [
+   {
+    "type": "news_search",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "domain": "google.com",
+    "title": "航空ネットワークの強化",
+    "url": "https://google.com/goto?url=CAESjwEBxCJF18681KedKGDuMlGdAfi53VSurrwpwkJYfIqJaVjHslhsWR-9cghMgtJvqPu7IknNYL8K_Uec_p8PUpnyV75NJoyRRLGlJHac2KMwcLipEJmShBWLCQHTrInCMKWaKbcBvn4mqkzW4YdpSZ6rRVGrtdNc7S5ZFnJ9Wir0ckibzMs8zy1c6ech4LQJVQ&gsessionid=0K…",
+    "snippet": "インバウンド需要の増加に的確に対応するため、航空ネットワークを支える航空・空港関連企業の経営基盤強化を図るとともに、インバウンド地方誘客の...",
+    "time_published": "1日前",
+    "timestamp": "2026-12-23 13:52:52 +00:00",
+    "source": "国土交通省",
+    "stories_cluster_id": null,
+    "rectangle": null
+   },
+   {
+    "type": "news_search",
+    "rank_group": 2,
+    "rank_absolute": 2,
+    "domain": "google.com",
+    "title": "インバウンド戦略の定説は本当か？ リピーターと地方滞在の実態、今後の打ち手がわかる最新レポートを解説（PR）",
+    "url": "https://google.com/goto?url=CAESZgHEIkXXh8sm7DbgGMY_FmpuvAOUgi-nJDOXZBIC1DE0neHY2pm5fkcTmP0-q_eU4D8_rRZD7RKXT7676Nx3Lt3Lec93BezGn8bmF3oLBZpL9iRsnYEYrpufdCO2XeI_78Ou5nVwWA&gsessionid=0K_gWJsNmP7SVWUAadwQLDxnKd6g9_UL2fEN_FiNDGpxooYBqAgx9g",
+    "snippet": "新たな観光立国推進基本計画では、2030年の目標に、リピーター4000万人の獲得と地方部での宿泊1.3億人泊が追加された。6000万人達成時のリピーター割合は...",
+    "time_published": "2026/06/15",
+    "timestamp": "2026-06-15 07:00:00 +00:00",
+    "source": "トラベルボイス",
+    "stories_cluster_id": "4685124449",
+    "rectangle": null
+   },
+   {
+    "type": "news_search",
+    "rank_group": 3,
+    "rank_absolute": 3,
+    "domain": "google.com",
+    "title": "インバウンド「地方スルー」で偏る恩恵 34県の客数・消費単価が低調",
+    "url": "https://google.com/goto?url=CAESeAHEIkXXwFN7WKxYSB8RPZHcWIFBPewLjDOia-pHl2p-HJovEda5zCjQ4n4Fx3ZxWgt8se2WFKgmfAvMXC7mfVNvD4pE8HIMXr9No0HX0wmPsf-58K9lGhQQUB-totOvE0fFBKswUGhwgks9de427vuyqK-8us_5mw&gsessionid=0K_gWJsNmP7SVWUAadwQLDxnKd6g9_UL2f…",
+    "snippet": "残る34県は客数・単価が共に平均を下回った。大都市圏から離れた地方部が多く、県の数は19年より1県増えた。訪日客全体の消費額はコロナ禍を除き増えたが...",
+    "time_published": "1か月前",
+    "timestamp": "2026-11-22 08:00:00 +00:00",
+    "source": "日本経済新聞",
+    "stories_cluster_id": "4934085821",
+    "rectangle": null
+   }
+  ]
+ }
+}

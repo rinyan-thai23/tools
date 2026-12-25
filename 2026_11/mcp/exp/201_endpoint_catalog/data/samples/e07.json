@@ -1,0 +1,83 @@
+{
+ "id": "e07",
+ "path": "business_data/tripadvisor/reviews/task_post",
+ "request": {
+  "url_path": "/Hotel_Review-g298564-d558353-Reviews-NISHIYAMA_RYOKAN-Kyoto_Kyoto_Prefecture_Kinki.html",
+  "depth": 10
+ },
+ "status": "Ok.",
+ "cost": 0.00075,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "url_path": "Hotel_Review-g298564-d558353-Reviews-NISHIYAMA_RYOKAN-Kyoto_Kyoto_Prefecture_Kinki.html",
+  "type": "tripadvisor_reviews",
+  "se_domain": "tripadvisor.com",
+  "check_url": "https://www.tripadvisor.com/Hotel_Review-g298564-d558353-Reviews-NISHIYAMA_RYOKAN-Kyoto_Kyoto_Prefecture_Kinki.html",
+  "datetime": "2026-12-25 07:36:38 +00:00",
+  "location": "433 Gokomachi St, Sagaru, Nakagyo-Ku, 604-0933, Kyoto Prefecture, JP",
+  "reviews_count": 761,
+  "rating": {
+   "rating_type": "Max5",
+   "value": 4.6,
+   "votes_count": 761,
+   "rating_max": 5
+  },
+  "items_count": 10,
+  "items": [
+   {
+    "type": "tripadvisor_review_search",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "position": "left",
+    "url": "https://www.tripadvisor.com/ShowUserReviews-g298564-d558353-r1089115767-NISHIYAMA_RYOKAN-Kyoto_Kyoto_Prefecture_Kinki.html",
+    "rating": {
+     "rating_type": "Max5",
+     "value": 5,
+     "votes_count": null,
+     "rating_max": 5
+    },
+    "date_of_visit": "2026-12-01 00:00:00 +00:00",
+    "timestamp": "2026-12-17 10:45:21 +00:00",
+    "review_id": "1089115767",
+    "language": "en",
+    "original_language": "en"
+   },
+   {
+    "type": "tripadvisor_review_search",
+    "rank_group": 2,
+    "rank_absolute": 2,
+    "position": "left",
+    "url": "https://www.tripadvisor.com/ShowUserReviews-g298564-d558353-r1086943781-NISHIYAMA_RYOKAN-Kyoto_Kyoto_Prefecture_Kinki.html",
+    "rating": {
+     "rating_type": "Max5",
+     "value": 5,
+     "votes_count": null,
+     "rating_max": 5
+    },
+    "date_of_visit": "2026-11-01 00:00:00 +00:00",
+    "timestamp": "2026-11-27 21:15:47 +00:00",
+    "review_id": "1086943781",
+    "language": "en",
+    "original_language": "en"
+   },
+   {
+    "type": "tripadvisor_review_search",
+    "rank_group": 3,
+    "rank_absolute": 3,
+    "position": "left",
+    "url": "https://www.tripadvisor.com/ShowUserReviews-g298564-d558353-r1086697843-NISHIYAMA_RYOKAN-Kyoto_Kyoto_Prefecture_Kinki.html",
+    "rating": {
+     "rating_type": "Max5",
+     "value": 5,
+     "votes_count": null,
+     "rating_max": 5
+    },
+    "date_of_visit": "2026-11-01 00:00:00 +00:00",
+    "timestamp": "2026-11-25 13:09:17 +00:00",
+    "review_id": "1086697843",
+    "language": "en",
+    "original_language": "en"
+   }
+  ]
+ }
+}

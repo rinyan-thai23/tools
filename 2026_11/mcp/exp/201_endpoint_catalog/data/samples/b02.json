@@ -1,0 +1,135 @@
+{
+ "id": "b02",
+ "path": "backlinks/referring_domains/live",
+ "request": {
+  "target": "japan-guide.com",
+  "limit": 5
+ },
+ "status": "Ok.",
+ "cost": 0.02418,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "target": "japan-guide.com",
+  "total_count": 26968,
+  "items_count": 5,
+  "items": [
+   {
+    "type": "backlinks_referring_domain",
+    "domain": "worldflower.net",
+    "rank": 483,
+    "backlinks": 175067,
+    "first_seen": "2021-01-19 10:45:41 +00:00",
+    "lost_date": null,
+    "backlinks_spam_score": 8,
+    "broken_backlinks": 0,
+    "broken_pages": 0,
+    "referring_domains": 1,
+    "referring_domains_nofollow": 0,
+    "referring_main_domains": 1,
+    "referring_main_domains_nofollow": 0,
+    "referring_ips": 2,
+    "referring_subnets": 2,
+    "referring_pages": 175067,
+    "referring_pages_nofollow": 0,
+    "referring_links_tld": {
+     "net": 175067
+    },
+    "referring_links_types": {
+     "anchor": 175067
+    },
+    "referring_links_attributes": null,
+    "referring_links_platform_types": {
+     "unknown": 175067
+    },
+    "referring_links_semantic_locations": {
+     "": 175067
+    },
+    "referring_links_countries": {
+     "JP": 175067
+    }
+   },
+   {
+    "type": "backlinks_referring_domain",
+    "domain": "jbc-web.info",
+    "rank": 387,
+    "backlinks": 11682,
+    "first_seen": "2024-07-05 08:32:24 +00:00",
+    "lost_date": null,
+    "backlinks_spam_score": 0,
+    "broken_backlinks": 0,
+    "broken_pages": 0,
+    "referring_domains": 1,
+    "referring_domains_nofollow": 0,
+    "referring_main_domains": 1,
+    "referring_main_domains_nofollow": 0,
+    "referring_ips": 1,
+    "referring_subnets": 1,
+    "referring_pages": 11681,
+    "referring_pages_nofollow": 0,
+    "referring_links_tld": {
+     "info": 11681
+    },
+    "referring_links_types": {
+     "image": 11681
+    },
+    "referring_links_attributes": {
+     "noopener": 11681
+    },
+    "referring_links_platform_types": {
+     "unknown": 11681
+    },
+    "referring_links_semantic_locations": {
+     "aside": 11680,
+     "article": 1
+    },
+    "referring_links_countries": {
+     "": 11681
+    }
+   },
+   {
+    "type": "backlinks_referring_domain",
+    "domain": "japan-guide.co.jp",
+    "rank": 360,
+    "backlinks": 265,
+    "first_seen": "2019-12-07 08:45:03 +00:00",
+    "lost_date": null,
+    "backlinks_spam_score": 0,
+    "broken_backlinks": 0,
+    "broken_pages": 0,
+    "referring_domains": 1,
+    "referring_domains_nofollow": 0,
+    "referring_main_domains": 1,
+    "referring_main_domains_nofollow": 0,
+    "referring_ips": 1,
+    "referring_subnets": 1,
+    "referring_pages": 245,
+    "referring_pages_nofollow": 0,
+    "referring_links_tld": {
+     "co.jp": 245
+    },
+    "referring_links_types": {
+     "anchor": 244,
+     "image": 1
+    },
+    "referring_links_attributes": {
+     "noopener": 240,
+     "noreferrer": 51
+    },
+    "referring_links_platform_types": {
+     "blogs": 245,
+     "cms": 245,
+     "organization": 245
+    },
+    "referring_links_semantic_locations": {
+     "article": 209,
+     "section": 18,
+     "figcaption": 12,
+     "figure": 6
+    },
+    "referring_links_countries": {
+     "JP": 245
+    }
+   }
+  ]
+ }
+}

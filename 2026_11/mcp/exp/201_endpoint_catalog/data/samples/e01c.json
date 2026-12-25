@@ -1,0 +1,624 @@
+{
+ "id": "e01c",
+ "path": "business_data/business_listings/search/live",
+ "request": {
+  "categories": [
+   "kimono_store"
+  ],
+  "filters": [
+   "address_info.country_code",
+   "=",
+   "JP"
+  ],
+  "limit": 5
+ },
+ "status": "Ok.",
+ "cost": 0.0138,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "total_count": 5526,
+  "count": 5,
+  "offset": 0,
+  "offset_token": "eyJDdXJyZW50T2Zmc2V0Ijo1LCJSZXF1ZXN0RGF0YSI6eyJuYW1lIjpudWxsLCJkZXNjcmlwdGlvbiI6bnVsbCwiY2F0ZWdvcmllcyI6WyJraW1vbm9fc3RvcmUiXSwiY291bnRyeV9jb2RlIjpudWxsLCJjaXR5IjpudWxsLCJpc19jbGFpbWVkIjpudWxsLCJvbmx5X2dvb2dsZV9idXNpbmVzcyI6ZmFsc2UsImdlbyI6…",
+  "items": [
+   {
+    "type": "business_listing",
+    "title": "にしか呉服店",
+    "original_title": null,
+    "description": "創業75年の地元大垣市に、永く愛されてきたきもの専門店です。お宮詣り・七五三から振袖はもちろん訪問着などの高級きものまで幅広く取り扱っています。また着付教室も開講しており、親身にわかりやすく、安心してご利用できる呉服店として多くのお客様に支持されています。\nフォトスタジオ「パレット」も店内に併設しており、各記念写真も高い技術と品質で多くのお客様にご利用いただいております。\n\nkeyword to link\n大垣市 振袖レンタル,大垣市 成人式 振袖,大垣 振袖専門店,岐阜県 …",
+    "category": "Kimono store",
+    "category_ids": [
+     "kimono_store"
+    ],
+    "additional_categories": null,
+    "cid": "10002689975673959465",
+    "feature_id": "0x6003b16f7cf3fc79:0x8ad0b1894e683429",
+    "address": "2 Chome-55番地 Honmachi, Ogaki, Gifu 503-0885",
+    "address_info": {
+     "borough": "2 Chome Honmachi",
+     "address": "2 Chome-55番地 Honmachi",
+     "city": "Ogaki",
+     "zip": "503-0885",
+     "region": "Gifu",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJefzzfG-xA2ARKTRoTomx0Io",
+    "phone": "+81120-155-298",
+    "url": "http://furisode-24ka.com/",
+    "domain": "furisode-24ka.com",
+    "total_photos": 36,
+    "snippet": "2 Chome-55番地 Honmachi, Ogaki, Gifu 503-0885",
+    "latitude": 35.3598125,
+    "longitude": 136.6193735,
+    "is_claimed": true,
+    "attributes": {
+     "available_attributes": {
+      "service_options": [
+       "has_in_store_shopping"
+      ],
+      "amenities": [
+       "has_restroom"
+      ],
+      "planning": [
+       "requires_appointments"
+      ],
+      "payments": [
+       "pay_epayment_aupay",
+       "pay_credit_card",
+       "pay_epayment_dbarai"
+      ],
+      "parking": [
+       "has_parking_lot_free"
+      ]
+     },
+     "unavailable_attributes": {
+      "service_options": [
+       "has_delivery"
+      ]
+     }
+    },
+    "place_topics": {
+     "seijin-shiki": 11,
+     "pre-wedding photos": 2,
+     "furisode": 3,
+     "hair and makeup": 3,
+     "Photography": 2,
+     "polite": 2,
+     "haircut": 2,
+     "graduation ceremony": 2,
+     "child": 2,
+     "kimono dressing": 8
+    },
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.8,
+     "votes_count": 37,
+     "rating_max": null
+    },
+    "hotel_rating": null,
+    "price_level": null,
+    "people_also_search": [
+     {
+      "cid": "10856394032628157184",
+      "feature_id": "0x0:0x96a9a8da6078cb00",
+      "title": "Itsuwaogakiten",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 4.7,
+       "votes_count": 72,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "6507233938718595251",
+      "feature_id": "0x0:0x5a4e56ca5bb018b3",
+      "title": "きものレンタルにしか",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 5,
+       "votes_count": 1,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "9270391612382471027",
+      "feature_id": "0x0:0x80a70c0e08d16373",
+      "title": "特撰呉服いとはな",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 4.5,
+       "votes_count": 34,
+       "rating_max": null
+      }
+     }
+    ],
+    "work_time": {
+     "work_hours": {
+      "timetable": {
+       "sunday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 18,
+          "minute": 30
+         }
+        }
+       ],
+       "monday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 18,
+          "minute": 30
+         }
+        }
+       ],
+       "tuesday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 18,
+          "minute": 30
+         }
+        }
+       ],
+       "wednesday": null,
+       "thursday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 18,
+          "minute": 30
+         }
+        }
+       ],
+       "friday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 18,
+          "minute": 30
+         }
+        }
+       ],
+       "saturday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 18,
+          "minute": 30
+         }
+        }
+       ]
+      },
+      "current_status": "open"
+     }
+    },
+    "popular_times": null,
+    "local_business_links": null,
+    "contact_info": [
+     {
+      "type": "telephone",
+      "value": "+81120155298",
+      "source": "google_business"
+     }
+    ],
+    "check_url": "https://www.google.com/maps?cid=10002689975673959465&hl=en&gl=JP",
+    "last_updated_time": "2026-10-04 01:57:20 +00:00",
+    "first_seen": "2024-08-12 02:11:21 +00:00",
+    "services": null
+   },
+   {
+    "type": "business_listing",
+    "title": "きものブティックあおき",
+    "original_title": null,
+    "description": "第一第三火曜日・毎週水曜日は定休日となっております。\n着物のお手入れ・着付け教室・冠婚葬祭時の着付け",
+    "category": "Kimono store",
+    "category_ids": [
+     "kimono_store"
+    ],
+    "additional_categories": null,
+    "cid": "10002847102926211444",
+    "feature_id": "0x5ff78df329e1af7b:0x8ad1407158764974",
+    "address": "6 Chome-1339-2 Tsukiokamachi, Toyama, 939-8132",
+    "address_info": {
+     "borough": "6 Chome Tsukiokamachi",
+     "address": "6 Chome-1339-2 Tsukiokamachi",
+     "city": "Toyama",
+     "zip": "939-8132",
+     "region": "Toyama",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJe6_hKfON918RdEl2WHFA0Yo",
+    "phone": "+81120-382-529",
+    "url": "http://www.aoki-kimono.jp/",
+    "domain": "www.aoki-kimono.jp",
+    "total_photos": 36,
+    "snippet": "6 Chome-1339-2 Tsukiokamachi, Toyama, 939-8132",
+    "latitude": 36.628419199999996,
+    "longitude": 137.2439959,
+    "is_claimed": true,
+    "attributes": {
+     "available_attributes": {
+      "amenities": [
+       "has_restroom"
+      ],
+      "payments": [
+       "pay_credit_card",
+       "pay_debit_card",
+       "pay_epayment_paypay"
+      ]
+     },
+     "unavailable_attributes": {
+      "service_options": [
+       "has_delivery"
+      ]
+     }
+    },
+    "place_topics": {
+     "cafe-like atmosphere": 4,
+     "fun store": 2
+    },
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.3,
+     "votes_count": 29,
+     "rating_max": null
+    },
+    "hotel_rating": null,
+    "price_level": null,
+    "people_also_search": [
+     {
+      "cid": "10295203324542195344",
+      "feature_id": "0x0:0x8edfe8e099c21690",
+      "title": "あいおい青木呉服店",
+      "rating": {
+       "rating_type": "Max5",
+       "value": null,
+       "votes_count": null,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "7153169493057649983",
+      "feature_id": "0x0:0x634529c13bdcbd3f",
+      "title": "きもの蒼志",
+      "rating": {
+       "rating_type": "Max5",
+       "value": null,
+       "votes_count": null,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "927528450740368744",
+      "feature_id": "0x0:0xcdf3e363172b568",
+      "title": "おかもと呉服店",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 5,
+       "votes_count": 2,
+       "rating_max": null
+      }
+     }
+    ],
+    "work_time": {
+     "work_hours": {
+      "timetable": {
+       "sunday": [
+        {
+         "open": {
+          "hour": 9,
+          "minute": 30
+         },
+         "close": {
+          "hour": 18,
+          "minute": 30
+         }
+        }
+       ],
+       "monday": [
+        {
+         "open": {
+          "hour": 9,
+          "minute": 30
+         },
+         "close": {
+          "hour": 18,
+          "minute": 30
+         }
+        }
+       ],
+       "tuesday": [
+        {
+         "open": {
+          "hour": 9,
+          "minute": 30
+         },
+         "close": {
+          "hour": 18,
+          "minute": 30
+         }
+        }
+       ],
+       "wednesday": null,
+       "thursday": [
+        {
+         "open": {
+          "hour": 9,
+          "minute": 30
+         },
+         "close": {
+          "hour": 18,
+          "minute": 30
+         }
+        }
+       ],
+       "friday": [
+        {
+         "open": {
+          "hour": 9,
+          "minute": 30
+         },
+         "close": {
+          "hour": 18,
+          "minute": 30
+         }
+        }
+       ],
+       "saturday": [
+        {
+         "open": {
+          "hour": 9,
+          "minute": 30
+         },
+         "close": {
+          "hour": 18,
+          "minute": 30
+         }
+        }
+       ]
+      },
+      "current_status": "open"
+     }
+    },
+    "popular_times": null,
+    "local_business_links": null,
+    "contact_info": [
+     {
+      "type": "telephone",
+      "value": "+81120382529",
+      "source": "google_business"
+     }
+    ],
+    "check_url": "https://www.google.com/maps?cid=10002847102926211444&hl=en&gl=JP",
+    "last_updated_time": "2026-09-12 05:12:40 +00:00",
+    "first_seen": "2024-07-23 09:16:48 +00:00",
+    "services": null
+   },
+   {
+    "type": "business_listing",
+    "title": "振袖フェアリー熊取店",
+    "original_title": null,
+    "description": "きもののきらりグループ初の大阪店として熊取駅前に新たにオープンいたしました振袖＆袴レンタル フォト専門店「振袖フェアリー」です。振袖や袴など、常時500点を取り揃えおり、泉州イチの品揃えとなっております。お気軽にご来店くださいませ。\n\nkeyword to link\n熊取 振袖レンタル,振袖販売 熊取,振袖レンタル 成人式,振袖購入 泉佐野市,振袖 レンタル 泉佐野市,成人式 振袖 岸和田,泉佐野市 振袖 おすすめ,岸和田市 振袖 おすすめ,阪南 振袖,岸和田 振袖,泉南 振…",
+    "category": "Costume rental service",
+    "category_ids": [
+     "costume_rental_service",
+     "kimono_store"
+    ],
+    "additional_categories": [
+     "Kimono store"
+    ],
+    "cid": "10005450417241887148",
+    "feature_id": "0x6000c9bf80b1984f:0x8ada8024b17c91ac",
+    "address": "〒590-0403 Osaka, Sennan District, Kumatori, Okubonaka, 1 Chome−16−18 2階",
+    "address_info": {
+     "borough": "1 Chome Okubonaka",
+     "address": "Okubonaka, 1 Chome−16−18 2階",
+     "city": "Kumatori",
+     "zip": "590-0403",
+     "region": "Sennan District, Osaka",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJT5ixgL_JAGARrJF8sSSA2oo",
+    "phone": "+8172-489-4814",
+    "url": "https://furisodefee.com/",
+    "domain": "furisodefee.com",
+    "total_photos": 106,
+    "snippet": "〒590-0403 Osaka, Sennan District, Kumatori, Okubonaka, 1 Chome−16−18 2階",
+    "latitude": 34.4056125,
+    "longitude": 135.3417584,
+    "is_claimed": true,
+    "attributes": {
+     "available_attributes": {
+      "service_options": [
+       "has_onsite_services"
+      ],
+      "crowd": [
+       "welcomes_lgbtq",
+       "is_transgender_safespace"
+      ],
+      "parking": [
+       "has_onsite_parking"
+      ]
+     },
+     "unavailable_attributes": null
+    },
+    "place_topics": {
+     "furisode selection": 25,
+     "seijin-shiki": 6,
+     "kimono": 13,
+     "yukata": 2,
+     "kimono rental": 2,
+     "staff's response": 8,
+     "polite advice": 2,
+     "comfortable atmosphere": 2,
+     "sense of style": 2,
+     "choosing accessories": 3
+    },
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.8,
+     "votes_count": 79,
+     "rating_max": null
+    },
+    "hotel_rating": null,
+    "price_level": null,
+    "people_also_search": [
+     {
+      "cid": "12010912108196418887",
+      "feature_id": "0x0:0xa6af54ed057c5547",
+      "title": "Kimono Rinka Vintejifurisodekan Kumatori",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 4.8,
+       "votes_count": 135,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "3499122269897275211",
+      "feature_id": "0x0:0x308f612a52e2b74b",
+      "title": "扇屋 熊取店",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 4.6,
+       "votes_count": 5,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "5483147676394767913",
+      "feature_id": "0x0:0x4c180dc2be84c629",
+      "title": "ベルファッシノ",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 5,
+       "votes_count": 4,
+       "rating_max": null
+      }
+     }
+    ],
+    "work_time": {
+     "work_hours": {
+      "timetable": {
+       "sunday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 18,
+          "minute": 0
+         }
+        }
+       ],
+       "monday": [
+        {
+         "open": {
+          "hour": 11,
+          "minute": 0
+         },
+         "close": {
+          "hour": 18,
+          "minute": 0
+         }
+        }
+       ],
+       "tuesday": null,
+       "wednesday": null,
+       "thursday": [
+        {
+         "open": {
+          "hour": 11,
+          "minute": 0
+         },
+         "close": {
+          "hour": 18,
+          "minute": 0
+         }
+        }
+       ],
+       "friday": [
+        {
+         "open": {
+          "hour": 11,
+          "minute": 0
+         },
+         "close": {
+          "hour": 18,
+          "minute": 0
+         }
+        }
+       ],
+       "saturday": [
+        {
+         "open": {
+          "hour": 10,
+          "minute": 0
+         },
+         "close": {
+          "hour": 18,
+          "minute": 0
+         }
+        }
+       ]
+      },
+      "current_status": "close"
+     }
+    },
+    "popular_times": null,
+    "local_business_links": null,
+    "contact_info": [
+     {
+      "type": "telephone",
+      "value": "+81724894814",
+      "source": "google_business"
+     }
+    ],
+    "check_url": "https://www.google.com/maps?cid=10005450417241887148&hl=en&gl=JP",
+    "last_updated_time": "2026-07-15 08:59:58 +00:00",
+    "first_seen": "2026-07-15 08:59:58 +00:00",
+    "services": [
+     {
+      "category": "Costume hire service",
+      "title": "Child costume hire",
+      "snippet": null,
+      "price": null
+     },
+     {
+      "category": "Costume hire service",
+      "title": "Adult costume hire",
+      "snippet": null,
+      "price": null
+     },
+     {
+      "category": "Costume hire service",
+      "title": "成人式用衣装",
+      "snippet": null,
+      "price": null
+     }
+    ]
+   }
+  ]
+ }
+}

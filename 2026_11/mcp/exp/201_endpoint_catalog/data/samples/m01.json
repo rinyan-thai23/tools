@@ -1,0 +1,114 @@
+{
+ "id": "m01",
+ "path": "merchant/amazon/products/live/advanced",
+ "request": {
+  "keyword": "japanese dagashi candy",
+  "location_code": 2840,
+  "language_code": "en_US",
+  "depth": 10
+ },
+ "status": "Ok.",
+ "cost": 0.0033,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "japanese dagashi candy",
+  "type": "organic",
+  "se_domain": "amazon.com",
+  "location_code": 2840,
+  "language_code": "en_US",
+  "check_url": "https://www.amazon.com/s?k=japanese+dagashi+candy&crid=6J6NPDMEXBJ8&sprefix=japanese%2Bdagashi%2Bcandy%2Caps%2C192&language=en_US&ref=nb_sb_noss",
+  "datetime": "2026-12-25 07:37:05 +00:00",
+  "spell": null,
+  "item_types": [
+   "amazon_paid",
+   "amazon_serp"
+  ],
+  "se_results_count": 907,
+  "categories": [
+   "Gummy Candies",
+   "Hard Candy",
+   "Food & Beverage Gifts"
+  ],
+  "items_count": 62,
+  "items": [
+   {
+    "type": "amazon_paid",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "domain": "sponsored-ads.amazon.com",
+    "title": "Turkish Delight with Rose Flavor 454gr Gourmet Medium Size Snacks Gift Box | No Nuts Sweet Luxury Traditional Confectionery Vegan Soft Candy Dessert Glucose Free Lokum (Loukoumi) Approx.42 Pcs",
+    "url": "https://sponsored-ads.amazon.com/clk/?_encoding=UTF8&p=eAFVkLuO00AARRVWQGTtCpRiF6UjRYpIE89MjPNA0cqvXSIHO7GdZUljTezxYzexvZ7JQylSUlIhUSJ-gQrR8xHwF_wB4iEhTnWlU1zpCLT64cvnbw9qJ4p3NdHNkXkNdcNpVFDrNKJZuvNvyAXepbL9msz319PNZnC6ZKXFEhyv7ZkLjMkNS01dn…",
+    "bought_past_month": null,
+    "price_from": null,
+    "price_to": null,
+    "currency": null,
+    "special_offers": null,
+    "data_asin": "B01N6TCQNW",
+    "rating": {
+     "type": "rating_element",
+     "position": "left",
+     "rating_type": "Max5",
+     "value": 4.2,
+     "votes_count": 803,
+     "rating_max": 5
+    },
+    "is_amazon_choice": false,
+    "is_best_seller": false,
+    "delivery_info": null,
+    "labels": null
+   },
+   {
+    "type": "amazon_paid",
+    "rank_group": 2,
+    "rank_absolute": 2,
+    "domain": "sponsored-ads.amazon.com",
+    "title": "Turkish Delight Pomegranate Flavor, Gourmet Medium Size Snacks Gift Box, Sweet Luxury Traditional Confectionery, Vegan Soft Candy Dessert Loukoumi, Nuts & Glucose-Free Lokum, Approx. 42 Pcs, 16 oz.",
+    "url": "https://sponsored-ads.amazon.com/clk/?_encoding=UTF8&p=eAFVkLtu01AAhhUqILJagTK0VTYyZIh04nNOjHNBVuVb28ghTmynlC7WiX18aRPb9Tm5KENGRiYkRsQrMCF2HgLegjdAXCTEN_3SN_zSJ9Dqhy-fvz2qHane1cSwhtY1NEynUUGt44hm6da_Jed4m8r2a3Kzu56u14PjBSvHLMHxyp65wJzcstQy5…",
+    "bought_past_month": null,
+    "price_from": null,
+    "price_to": null,
+    "currency": null,
+    "special_offers": null,
+    "data_asin": "B083WHCS2S",
+    "rating": {
+     "type": "rating_element",
+     "position": "left",
+     "rating_type": "Max5",
+     "value": 4.2,
+     "votes_count": 499,
+     "rating_max": 5
+    },
+    "is_amazon_choice": false,
+    "is_best_seller": false,
+    "delivery_info": null,
+    "labels": null
+   },
+   {
+    "type": "amazon_paid",
+    "rank_group": 3,
+    "rank_absolute": 3,
+    "domain": "sponsored-ads.amazon.com",
+    "title": "Cerez Pazari Turkish Delights Candy With Assorted Flavors 8.1 oz, Vegan Fruit Snacks Gift Box, Sweet Luxury Traditional Confectionery Lokum, Loukoumi With No Nuts",
+    "url": "https://sponsored-ads.amazon.com/clk/?_encoding=UTF8&p=eAFVkLtu2lAAhkWjtshK1IohidjKwIB08DkH1xgqFPmWFEEw2CYKLNbBPr4kYDs-h4sYGDt2qtSx6it0qrr3Idq36BtUvUhVv-mXvuGXPoGWP3z5_O1J5UR1b8bGoD-4hYZp10qocRrSNNl5d-QS7xLZmpH5_nay2XRPl6wYsRhHa2vqAHN8x5KBI…",
+    "bought_past_month": null,
+    "price_from": null,
+    "price_to": null,
+    "currency": null,
+    "special_offers": null,
+    "data_asin": "B086MYYCL3",
+    "rating": {
+     "type": "rating_element",
+     "position": "left",
+     "rating_type": "Max5",
+     "value": 4.2,
+     "votes_count": 11400,
+     "rating_max": 5
+    },
+    "is_amazon_choice": false,
+    "is_best_seller": false,
+    "delivery_info": null,
+    "labels": null
+   }
+  ]
+ }
+}

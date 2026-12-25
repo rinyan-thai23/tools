@@ -1,0 +1,292 @@
+{
+ "id": "m03",
+ "path": "merchant/google/products/task_post",
+ "request": {
+  "keyword": "japanese candy gift",
+  "location_code": 2840,
+  "language_code": "en",
+  "depth": 10
+ },
+ "status": "Ok.",
+ "cost": 0.001,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "japanese candy gift",
+  "type": "shopping",
+  "se_domain": "google.com",
+  "location_code": 2840,
+  "language_code": "en",
+  "check_url": "https://www.google.com/search?q=japanese%20candy%20gift&hl=en&gl=US&udm=28&gws_rd=cr&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+  "datetime": "2026-12-25 07:37:48 +00:00",
+  "spell": null,
+  "item_types": [
+   "google_shopping_carousel",
+   "google_shopping_serp"
+  ],
+  "items_count": 44,
+  "items": [
+   {
+    "type": "google_shopping_carousel",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "position": "left",
+    "title": "Deals",
+    "items": [
+     {
+      "type": "google_shopping_carousel_element",
+      "title": "Persimmon Wagashi Gummy",
+      "tags": [
+       "40% OFF"
+      ],
+      "seller": "Sakuraco",
+      "snippet": "& more",
+      "price": 6,
+      "currency": "USD",
+      "product_rating": null,
+      "product_images": [
+       "https://api.dataforseo.com/cdn/i/12250737-1289-0179-0000-c74887cb4095:0"
+      ],
+      "shopping_url": "https://google.com/search?ibp=oshop&q=japanese+candy+gift&prds=gpcid:6168302072615030820,rds:PC_6168302072615030820%7CPROD_PC_6168302072615030820,headlineOfferDocid:13797329856957911219,catalogid:14046628704318773677,pvo:3,pvt:hg&hl=en&gl=U…",
+      "product_id": "14046628704318773677",
+      "data_docid": "13797329856957911219",
+      "gid": "6168302072615030820",
+      "delivery_info": null,
+      "special_offer_info": null
+     },
+     {
+      "type": "google_shopping_carousel_element",
+      "title": "Ramune Soda Candy (30pcs set)",
+      "tags": [
+       "40% OFF"
+      ],
+      "seller": "TokyoTreat",
+      "snippet": null,
+      "price": 12.6,
+      "currency": "USD",
+      "product_rating": null,
+      "product_images": [
+       "https://api.dataforseo.com/cdn/i/12250737-1289-0179-0000-c74887cb4095:1"
+      ],
+      "shopping_url": "https://google.com/search?ibp=oshop&q=japanese+candy+gift&prds=headlineOfferDocid:17534873183367369562,pvo:3,pvt:hg&hl=en&gl=US",
+      "product_id": null,
+      "data_docid": "17534873183367369562",
+      "gid": null,
+      "delivery_info": null,
+      "special_offer_info": null
+     },
+     {
+      "type": "google_shopping_carousel_element",
+      "title": "30 Piece Japanese Snack & Candy Box",
+      "tags": [
+       "16% OFF"
+      ],
+      "seller": "Sakura Box",
+      "snippet": "& more",
+      "price": 29.97,
+      "currency": "USD",
+      "product_rating": {
+       "type": "rating_element",
+       "position": "left",
+       "rating_type": "Max5",
+       "value": 4.8,
+       "votes_count": 5,
+       "rating_max": 5
+      },
+      "product_images": [
+       "https://api.dataforseo.com/cdn/i/12250737-1289-0179-0000-c74887cb4095:2"
+      ],
+      "shopping_url": "https://google.com/search?ibp=oshop&q=japanese+candy+gift&prds=gpcid:5646876980222290082,rds:PC_5646876980222290082%7CPROD_PC_5646876980222290082,headlineOfferDocid:5053064215189508149,catalogid:9287381605608547232,pvo:3,pvt:hg&hl=en&gl=US",
+      "product_id": "9287381605608547232",
+      "data_docid": "5053064215189508149",
+      "gid": "5646876980222290082",
+      "delivery_info": {
+       "delivery_message": "Free delivery",
+       "delivery_price": null
+      },
+      "special_offer_info": null
+     }
+    ]
+   },
+   {
+    "type": "google_shopping_carousel",
+    "rank_group": 2,
+    "rank_absolute": 2,
+    "position": "left",
+    "title": "Box Candy",
+    "items": [
+     {
+      "type": "google_shopping_carousel_element",
+      "title": "Sakura Box Japanese Candy & Snacks Dagashi Set & Pamphlet 50 Pie",
+      "tags": [
+       "5% OFF"
+      ],
+      "seller": "Sakura Box",
+      "snippet": "& more",
+      "price": 49.97,
+      "currency": "USD",
+      "product_rating": {
+       "type": "rating_element",
+       "position": "left",
+       "rating_type": "Max5",
+       "value": 4.6,
+       "votes_count": 10,
+       "rating_max": 5
+      },
+      "product_images": [
+       "https://api.dataforseo.com/cdn/i/12250737-1289-0179-0000-c74887cb4095:6"
+      ],
+      "shopping_url": "https://google.com/search?ibp=oshop&q=japanese+candy+gift&prds=gpcid:10183961393597768536,rds:PC_10183961393597768536%7CPROD_PC_10183961393597768536,headlineOfferDocid:9378923527385156177,catalogid:1351110143249767092,pvo:3,pvt:hg&hl=en&gl=…",
+      "product_id": "1351110143249767092",
+      "data_docid": "9378923527385156177",
+      "gid": "10183961393597768536",
+      "delivery_info": {
+       "delivery_message": "Free delivery",
+       "delivery_price": null
+      },
+      "special_offer_info": null
+     },
+     {
+      "type": "google_shopping_carousel_element",
+      "title": "Artisanal Japanese Candy Box - Kyoto Candies | Bokksu Japanese Sweets",
+      "tags": [
+       "49% OFF"
+      ],
+      "seller": "Bokksu Boutique",
+      "snippet": null,
+      "price": 18.5,
+      "currency": "USD",
+      "product_rating": null,
+      "product_images": [
+       "https://api.dataforseo.com/cdn/i/12250737-1289-0179-0000-c74887cb4095:7"
+      ],
+      "shopping_url": "https://google.com/search?ibp=oshop&q=japanese+candy+gift&prds=headlineOfferDocid:10400661124333993335,pvo:3,pvt:hg&hl=en&gl=US",
+      "product_id": null,
+      "data_docid": "10400661124333993335",
+      "gid": null,
+      "delivery_info": {
+       "delivery_message": "Free delivery",
+       "delivery_price": null
+      },
+      "special_offer_info": null
+     },
+     {
+      "type": "google_shopping_carousel_element",
+      "title": "Pre-Order January 2027 | || Damso Classic Assorted Box",
+      "tags": [
+       "15% OFF"
+      ],
+      "seller": "Etsy - DamsoByLisa",
+      "snippet": null,
+      "price": 32.29,
+      "currency": "USD",
+      "product_rating": {
+       "type": "rating_element",
+       "position": "left",
+       "rating_type": "Max5",
+       "value": 4.8,
+       "votes_count": 878,
+       "rating_max": 5
+      },
+      "product_images": [
+       "https://api.dataforseo.com/cdn/i/12250737-1289-0179-0000-c74887cb4095:8"
+      ],
+      "shopping_url": "https://google.com/search?ibp=oshop&q=japanese+candy+gift&prds=gpcid:16458057274185590240,rds:PC_16458057274185590240%7CPROD_PC_16458057274185590240,headlineOfferDocid:18374852194984824612,catalogid:9748023544358718927,pvo:3,pvt:hg&hl=en&gl…",
+      "product_id": "9748023544358718927",
+      "data_docid": "18374852194984824612",
+      "gid": "16458057274185590240",
+      "delivery_info": null,
+      "special_offer_info": null
+     }
+    ]
+   },
+   {
+    "type": "google_shopping_carousel",
+    "rank_group": 3,
+    "rank_absolute": 3,
+    "position": "left",
+    "title": "Candy & Chocolate Gift Boxes",
+    "items": [
+     {
+      "type": "google_shopping_carousel_element",
+      "title": "Sakura Box Japanese Candy & Snacks Dagashi Set & Pamphlet 50 Pie",
+      "tags": [
+       "5% OFF"
+      ],
+      "seller": "Sakura Box",
+      "snippet": "& more",
+      "price": 49.97,
+      "currency": "USD",
+      "product_rating": {
+       "type": "rating_element",
+       "position": "left",
+       "rating_type": "Max5",
+       "value": 4.6,
+       "votes_count": 10,
+       "rating_max": 5
+      },
+      "product_images": [
+       "https://api.dataforseo.com/cdn/i/12250737-1289-0179-0000-c74887cb4095:11"
+      ],
+      "shopping_url": "https://google.com/search?ibp=oshop&q=japanese+candy+gift&prds=gpcid:10183961393597768536,rds:PC_10183961393597768536%7CPROD_PC_10183961393597768536,headlineOfferDocid:9378923527385156177,catalogid:1351110143249767092,pvo:3,pvt:hg&hl=en&gl=…",
+      "product_id": "1351110143249767092",
+      "data_docid": "9378923527385156177",
+      "gid": "10183961393597768536",
+      "delivery_info": {
+       "delivery_message": "Free delivery",
+       "delivery_price": null
+      },
+      "special_offer_info": null
+     },
+     {
+      "type": "google_shopping_carousel_element",
+      "title": "Curated Japanese Candy Gift Box, 70 Handpicked Japanese Candies, Gummies, Lollipops, Jelly & Gum, Authentic Japan-Inspired Birthday Gift",
+      "tags": null,
+      "seller": "Etsy - Seller",
+      "snippet": null,
+      "price": 42.38,
+      "currency": "USD",
+      "product_rating": {
+       "type": "rating_element",
+       "position": "left",
+       "rating_type": "Max5",
+       "value": 5,
+       "votes_count": 18,
+       "rating_max": 5
+      },
+      "product_images": [
+       "https://api.dataforseo.com/cdn/i/12250737-1289-0179-0000-c74887cb4095:12"
+      ],
+      "shopping_url": "https://google.com/search?ibp=oshop&q=japanese+candy+gift&prds=headlineOfferDocid:3039510287785526992,catalogid:13090979202407415577,pvo:3,pvt:hg&hl=en&gl=US",
+      "product_id": "13090979202407415577",
+      "data_docid": "3039510287785526992",
+      "gid": null,
+      "delivery_info": null,
+      "special_offer_info": null
+     },
+     {
+      "type": "google_shopping_carousel_element",
+      "title": "Traditional Japanese Candy Gift Box (Sampler)",
+      "tags": null,
+      "seller": "Etsy - OceanTeabag",
+      "snippet": null,
+      "price": 39.99,
+      "currency": "USD",
+      "product_rating": null,
+      "product_images": [
+       "https://api.dataforseo.com/cdn/i/12250737-1289-0179-0000-c74887cb4095:13"
+      ],
+      "shopping_url": "https://google.com/search?ibp=oshop&q=japanese+candy+gift&prds=headlineOfferDocid:4162820076990161172,catalogid:16444035958530711994,pvo:3,pvt:hg&hl=en&gl=US",
+      "product_id": "16444035958530711994",
+      "data_docid": "4162820076990161172",
+      "gid": null,
+      "delivery_info": {
+       "delivery_message": "Free delivery",
+       "delivery_price": null
+      },
+      "special_offer_info": null
+     }
+    ]
+   }
+  ]
+ }
+}

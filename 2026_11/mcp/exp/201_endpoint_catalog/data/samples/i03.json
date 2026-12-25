@@ -1,0 +1,72 @@
+{
+ "id": "i03",
+ "path": "ai_optimization/perplexity/llm_responses/live",
+ "request": {
+  "user_prompt": "I'm planning my first trip to Japan and want to avoid crowds. Which regional towns, where should I stay and eat, and what experiences or souvenirs? Keep it short.",
+  "model_name": "sonar",
+  "max_output_tokens": 300
+ },
+ "status": "Ok.",
+ "cost": 0.005918,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "model_name": "sonar",
+  "input_tokens": 44,
+  "output_tokens": 274,
+  "reasoning_tokens": 0,
+  "web_search": true,
+  "money_spent": 0.005318,
+  "datetime": "2026-12-25 07:38:56 +00:00",
+  "items": [
+   {
+    "type": "message",
+    "sections": [
+     {
+      "type": "text",
+      "annotations": [
+       {
+        "title": "Best Places to Visit in Japan in 2027 Beyond Tokyo and Kyoto - The Rising Globe",
+        "url": "https://www.risingglobe.info/2026/12/best-places-to-visit-in-japan-beyond-tokyo-2027.html",
+        "start_index": null,
+        "end_index": null
+       },
+       {
+        "title": "Off the Beaten Path in Japan: 5 Prefectures for 2027",
+        "url": "https://offtheeatentrack.co/travel-tips/off-the-beaten-path-japan",
+        "start_index": null,
+        "end_index": null
+       },
+       {
+        "title": "Our Picks for Japan in 2027: Five Places Beyond Tokyo and Kyoto",
+        "url": "https://offtheeatentrack.co/travel-tips/best-places-japan-2027-beyond-tokyo-kyoto",
+        "start_index": null,
+        "end_index": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "fan_out_queries": null,
+  "search_results": [
+   {
+    "title": "Best Places to Visit in Japan in 2027 Beyond Tokyo and Kyoto - The Rising Globe",
+    "url": "https://www.risingglobe.info/2026/12/best-places-to-visit-in-japan-beyond-tokyo-2027.html",
+    "date": "2026-12-25 00:00:00 +00:00",
+    "snippet": "### Best Places to Visit in Japan in 2027 Beyond Tokyo and Kyoto\n...\n## 1. Kanazawa: The Kyoto That Kept Its Old Streets\nKanazawa, on the Japan Sea coast, is the single best answer to Kyoto's crowds.\n...\n## 2. Takayama: A Merchant Town in t…"
+   },
+   {
+    "title": "Off the Beaten Path in Japan: 5 Prefectures for 2027",
+    "url": "https://offtheeatentrack.co/travel-tips/off-the-beaten-path-japan",
+    "date": "2026-11-13 00:00:00 +00:00",
+    "snippet": "# Off the Beaten Path in Japan: 5 Prefectures for 2027\n...\nThe best off the beaten path destinations in Japan for 2027 are Akita, Toyama, Tokushima, Tottori and Saga.\nEach has a major draw that most itineraries miss: Akita's Kanto Matsuri, …"
+   },
+   {
+    "title": "Our Picks for Japan in 2027: Five Places Beyond Tokyo and Kyoto",
+    "url": "https://offtheeatentrack.co/travel-tips/best-places-japan-2027-beyond-tokyo-kyoto",
+    "date": "2026-12-12 00:00:00 +00:00",
+    "snippet": "Shirakawa-go in Gifu gets the crowds, so I'd head to Gokayama instead, made up of the villages of Ainokura and Suganuma.\n...\nIn Ainokura, you can even stay overnight in a homestay inside one of the farmhouses and try your hand at making was…"
+   }
+  ]
+ }
+}

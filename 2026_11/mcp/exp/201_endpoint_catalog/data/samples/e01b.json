@@ -1,0 +1,796 @@
+{
+ "id": "e01b",
+ "path": "business_data/business_listings/search/live",
+ "request": {
+  "categories": [
+   "ramen_restaurant"
+  ],
+  "filters": [
+   "address_info.country_code",
+   "=",
+   "JP"
+  ],
+  "limit": 5
+ },
+ "status": "Ok.",
+ "cost": 0.0138,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "total_count": 41395,
+  "count": 5,
+  "offset": 0,
+  "offset_token": "eyJDdXJyZW50T2Zmc2V0Ijo1LCJSZXF1ZXN0RGF0YSI6eyJuYW1lIjpudWxsLCJkZXNjcmlwdGlvbiI6bnVsbCwiY2F0ZWdvcmllcyI6WyJyYW1lbl9yZXN0YXVyYW50Il0sImNvdW50cnlfY29kZSI6bnVsbCwiY2l0eSI6bnVsbCwiaXNfY2xhaW1lZCI6bnVsbCwib25seV9nb29nbGVfYnVzaW5lc3MiOmZhbHNlLCJn…",
+  "items": [
+   {
+    "type": "business_listing",
+    "title": "Fuunmaru Ramen, Ise Roadside Restaurant",
+    "original_title": "風雲丸 伊勢店",
+    "description": "風雲丸は石焼濃厚豚骨魚介スープが自慢のつけ麺専門店です。少ない浄水で豚肉・豚骨・豚背脂をふんだんに煮込んだ濃厚な豚骨熟成スープに鰹、煮干、宗田節などの魚介類のだしをブレンドし深い味わいの最強スープを完成させました。このスープにぴったりなのがツルツルとした喉越しの極太麺。石焼で摂氏304℃までグツグツに熱した濃厚スープとモチモチの極太麺の相性がクセになります。\nまた卓上の酢やサービスの魚粉、レモンで味変も可能。まだまだイケるという方は残ったスープを最後の一滴まで。温かい白ごはん…",
+    "category": "Ramen restaurant",
+    "category_ids": [
+     "ramen_restaurant",
+     "meal_takeaway"
+    ],
+    "additional_categories": [
+     "Takeout restaurant"
+    ],
+    "cid": "10000682815040820934",
+    "feature_id": "0x60045a471b733755:0x8ac99008cddc96c6",
+    "address": "〒516-0007 Mie, Ise, Kogicho, 653-1 １階",
+    "address_info": {
+     "borough": "Kogicho",
+     "address": "Kogicho, 653-1 １階",
+     "city": "Ise",
+     "zip": "516-0007",
+     "region": "Mie",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJVTdzG0daBGARxpbczQiQyYo",
+    "phone": "+81596-36-7667",
+    "url": "https://www.fuunmaru.biz/area/detail/?id=4",
+    "domain": "www.fuunmaru.biz",
+    "total_photos": 507,
+    "snippet": "〒516-0007 Mie, Ise, Kogicho, 653-1 １階",
+    "latitude": 34.5063272,
+    "longitude": 136.7265223,
+    "is_claimed": true,
+    "attributes": {
+     "available_attributes": null,
+     "unavailable_attributes": null
+    },
+    "place_topics": {
+     "Stone-grilled": 39,
+     "Tsukemen": 103,
+     "Hot stone rich tsukemen": 17,
+     "Liveliness": 3,
+     "Rich niboshi ramen": 4,
+     "Unlimited pickles": 4,
+     "Spicy Tsukemen": 3,
+     "free chashu coupon": 2,
+     "Chashu bowl": 3,
+     "Mazesoba": 5
+    },
+    "rating": {
+     "rating_type": "Max5",
+     "value": 3.8,
+     "votes_count": 414,
+     "rating_max": null
+    },
+    "hotel_rating": null,
+    "price_level": null,
+    "people_also_search": null,
+    "work_time": {
+     "work_hours": {
+      "timetable": {
+       "sunday": [
+        {
+         "open": {
+          "hour": 11,
+          "minute": 0
+         },
+         "close": {
+          "hour": 23,
+          "minute": 0
+         }
+        }
+       ],
+       "monday": [
+        {
+         "open": {
+          "hour": 11,
+          "minute": 0
+         },
+         "close": {
+          "hour": 14,
+          "minute": 30
+         }
+        },
+        {
+         "open": {
+          "hour": 18,
+          "minute": 0
+         },
+         "close": {
+          "hour": 23,
+          "minute": 0
+         }
+        }
+       ],
+       "tuesday": null,
+       "wednesday": [
+        {
+         "open": {
+          "hour": 11,
+          "minute": 0
+         },
+         "close": {
+          "hour": 14,
+          "minute": 30
+         }
+        },
+        {
+         "open": {
+          "hour": 18,
+          "minute": 0
+         },
+         "close": {
+          "hour": 23,
+          "minute": 0
+         }
+        }
+       ],
+       "thursday": [
+        {
+         "open": {
+          "hour": 11,
+          "minute": 0
+         },
+         "close": {
+          "hour": 14,
+          "minute": 30
+         }
+        },
+        {
+         "open": {
+          "hour": 18,
+          "minute": 0
+         },
+         "close": {
+          "hour": 23,
+          "minute": 0
+         }
+        }
+       ],
+       "friday": [
+        {
+         "open": {
+          "hour": 11,
+          "minute": 0
+         },
+         "close": {
+          "hour": 14,
+          "minute": 30
+         }
+        },
+        {
+         "open": {
+          "hour": 18,
+          "minute": 0
+         },
+         "close": {
+          "hour": 23,
+          "minute": 0
+         }
+        }
+       ],
+       "saturday": [
+        {
+         "open": {
+          "hour": 11,
+          "minute": 0
+         },
+         "close": {
+          "hour": 23,
+          "minute": 0
+         }
+        }
+       ]
+      },
+      "current_status": "close"
+     }
+    },
+    "popular_times": null,
+    "local_business_links": null,
+    "contact_info": [
+     {
+      "type": "telephone",
+      "value": "+81596367667",
+      "source": "google_business"
+     }
+    ],
+    "check_url": "https://www.google.com/maps?cid=10000682815040820934&hl=en&gl=JP",
+    "last_updated_time": "2026-11-02 21:14:29 +00:00",
+    "first_seen": "2024-05-01 10:33:35 +00:00",
+    "services": null
+   },
+   {
+    "type": "business_listing",
+    "title": "Manpuku Taro Nakanogo shop",
+    "original_title": "まんぷく太郎 中之郷店",
+    "description": "●好きな物を好きなだけ！\n食べ放題だから好きな物を好きなだけ食べることがでます。子供も大人もみんなが楽しめるから嬉しい。\n\n●まさに食のテーマパーク\n焼肉はもちろん、寿司・鉄板焼きも出来立てをご提供!! サラダ・惣菜・ラーメン・デザートまで豊富の品揃え\n\n●ランチタイムがお得！\nランチタイムは子ども連れでママ会にも使いたい。1人焼肉を存分に楽しむのもGOO!!",
+    "category": "Yakiniku restaurant",
+    "category_ids": [
+     "yakiniku_restaurant",
+     "barbecue_spots",
+     "buffet_restaurant"
+    ],
+    "additional_categories": [
+     "Barbecue area",
+     "Buffet restaurant",
+     "Children's party buffet"
+    ],
+    "cid": "10000904519148125776",
+    "feature_id": "0x6003754997770e5d:0x8aca59ac506c3e50",
+    "address": "Tenjin-191-1 Ubukuji, Kitanagoya, Aichi 481-0035",
+    "address_info": {
+     "borough": "Tenjin Ubukuji",
+     "address": "Tenjin-191-1 Ubukuji",
+     "city": "Kitanagoya",
+     "zip": "481-0035",
+     "region": "Aichi",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJXQ53l0l1A2ARUD5sUKxZyoo",
+    "phone": "+81568-23-0044",
+    "url": "https://www.instagram.com/manpukutarou.nakanogouten/",
+    "domain": "www.instagram.com",
+    "total_photos": 2040,
+    "snippet": "Tenjin-191-1 Ubukuji, Kitanagoya, Aichi 481-0035",
+    "latitude": 35.248356,
+    "longitude": 136.84428,
+    "is_claimed": true,
+    "attributes": {
+     "available_attributes": {
+      "service_options": [
+       "has_curbside_pickup",
+       "has_delivery",
+       "has_onsite_services"
+      ],
+      "highlights": [
+       "has_all_you_can_drink"
+      ],
+      "popular_for": [
+       "serves_lunch_popular",
+       "serves_dinner_popular"
+      ],
+      "accessibility": [
+       "has_wheelchair_accessible_parking",
+       "has_wheelchair_accessible_entrance",
+       "has_wheelchair_accessible_seating"
+      ],
+      "offerings": [
+       "serves_alcohol",
+       "has_all_you_can_eat_always",
+       "serves_beer"
+      ],
+      "dining_options": [
+       "serves_lunch",
+       "serves_dinner",
+       "serves_dessert"
+      ],
+      "amenities": [
+       "has_restroom"
+      ],
+      "crowd": [
+       "suitable_for_groups",
+       "popular_with_students"
+      ],
+      "planning": [
+       "accepts_reservations"
+      ],
+      "payments": [
+       "pay_credit_card",
+       "pay_mobile_nfc",
+       "pay_epayment_paypay"
+      ],
+      "children": [
+       "welcomes_children",
+       "good_for_kids_birthday",
+       "has_high_chairs"
+      ],
+      "parking": [
+       "has_parking_lot_free"
+      ]
+     },
+     "unavailable_attributes": {
+      "payments": [
+       "pay_epayment_aupay",
+       "pay_epayment_dbarai",
+       "pay_epayment_rakuten_pay"
+      ]
+     }
+    },
+    "place_topics": {
+     "naan": 9,
+     "all-you-can-eat": 59,
+     "restaurant atmosphere": 46,
+     "all-you-can-eat yakiniku": 15,
+     "dagashi": 8,
+     "soft serve ice cream": 7,
+     "sushi": 74,
+     "pho": 7,
+     "spacious interior": 3,
+     "all-you-can-eat desserts": 4
+    },
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.1,
+     "votes_count": 1460,
+     "rating_max": null
+    },
+    "hotel_rating": null,
+    "price_level": "moderate",
+    "people_also_search": [
+     {
+      "cid": "4430735394888774697",
+      "feature_id": "0x0:0x3d7d225dda187429",
+      "title": "Manpuku Taro Tokaidori",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 4.2,
+       "votes_count": 2320,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "757677766054696138",
+      "feature_id": "0x0:0xa83cfe9f3e6d4ca",
+      "title": "Stamina Taro Nagoya Komaki",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 3.6,
+       "votes_count": 693,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "15674227875646949113",
+      "feature_id": "0x0:0xd9860b35107646f9",
+      "title": "Manpukutaro Kakamigahara",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 3.8,
+       "votes_count": 669,
+       "rating_max": null
+      }
+     }
+    ],
+    "work_time": {
+     "work_hours": {
+      "timetable": {
+       "sunday": [
+        {
+         "open": {
+          "hour": 11,
+          "minute": 0
+         },
+         "close": {
+          "hour": 23,
+          "minute": 0
+         }
+        }
+       ],
+       "monday": [
+        {
+         "open": {
+          "hour": 11,
+          "minute": 0
+         },
+         "close": {
+          "hour": 23,
+          "minute": 0
+         }
+        }
+       ],
+       "tuesday": null,
+       "wednesday": [
+        {
+         "open": {
+          "hour": 11,
+          "minute": 0
+         },
+         "close": {
+          "hour": 23,
+          "minute": 0
+         }
+        }
+       ],
+       "thursday": [
+        {
+         "open": {
+          "hour": 11,
+          "minute": 0
+         },
+         "close": {
+          "hour": 23,
+          "minute": 0
+         }
+        }
+       ],
+       "friday": [
+        {
+         "open": {
+          "hour": 11,
+          "minute": 0
+         },
+         "close": {
+          "hour": 23,
+          "minute": 0
+         }
+        }
+       ],
+       "saturday": [
+        {
+         "open": {
+          "hour": 11,
+          "minute": 0
+         },
+         "close": {
+          "hour": 23,
+          "minute": 0
+         }
+        }
+       ]
+      },
+      "current_status": "close"
+     }
+    },
+    "popular_times": {
+     "popular_times_by_days": {
+      "sunday": [
+       {
+        "time": {
+         "hour": 6,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 7,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 8,
+         "minute": 0
+        },
+        "popular_index": 0
+       }
+      ],
+      "monday": [
+       {
+        "time": {
+         "hour": 6,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 7,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 8,
+         "minute": 0
+        },
+        "popular_index": 0
+       }
+      ],
+      "wednesday": [
+       {
+        "time": {
+         "hour": 6,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 7,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 8,
+         "minute": 0
+        },
+        "popular_index": 0
+       }
+      ],
+      "thursday": [
+       {
+        "time": {
+         "hour": 6,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 7,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 8,
+         "minute": 0
+        },
+        "popular_index": 0
+       }
+      ],
+      "friday": [
+       {
+        "time": {
+         "hour": 6,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 7,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 8,
+         "minute": 0
+        },
+        "popular_index": 0
+       }
+      ],
+      "saturday": [
+       {
+        "time": {
+         "hour": 6,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 7,
+         "minute": 0
+        },
+        "popular_index": 0
+       },
+       {
+        "time": {
+         "hour": 8,
+         "minute": 0
+        },
+        "popular_index": 0
+       }
+      ]
+     }
+    },
+    "local_business_links": [
+     {
+      "type": "reservation",
+      "title": "epark.jp",
+      "url": "https://epark.jp/shopinfo/jsp636272/"
+     }
+    ],
+    "contact_info": [
+     {
+      "type": "telephone",
+      "value": "+81568230044",
+      "source": "google_business"
+     }
+    ],
+    "check_url": "https://www.google.com/maps?cid=10000904519148125776&hl=en&gl=JP",
+    "last_updated_time": "2026-09-04 13:46:34 +00:00",
+    "first_seen": "2024-04-19 23:13:51 +00:00",
+    "services": null
+   },
+   {
+    "type": "business_listing",
+    "title": "こだわりのとんこつらーめん 佐々木家 秋田本店",
+    "original_title": null,
+    "description": "〜ガツンとくる旨さ、クセになる一杯〜\n\n当店自慢の「佐々木家」は、濃厚な豚骨醤油スープと、モチモチの太麺が魅力の本格家系ラーメン専門店です。\n\nじっくり炊き出した豚骨スープに、秘伝の醤油ダレを合わせたスープは、コクとキレの絶妙なバランス。濃厚なのにくどくない、“毎日でも食べたくなる”味を追求しました。\n\n麺は家系ならではのコシのある中太ストレート麺を使用。スープによく絡み、しっかりとした食べ応えがあります。\nトッピングには香ばしく炙ったチャーシュー、半熟とろとろの味玉、ほうれ…",
+    "category": "Ramen restaurant",
+    "category_ids": [
+     "ramen_restaurant"
+    ],
+    "additional_categories": null,
+    "cid": "10001321573225917502",
+    "feature_id": "0x5f8fc2e2598198ef:0x8acbd4fb4894ec3e",
+    "address": "7-21 Kawamotomutsumimachi, Akita, 010-0934",
+    "address_info": {
+     "borough": "Kawamotomutsumimachi",
+     "address": "7-21 Kawamotomutsumimachi",
+     "city": "Akita",
+     "zip": "010-0934",
+     "region": "Akita",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJ75iBWeLCj18RPuyUSPvUy4o",
+    "phone": null,
+    "url": "https://sasakiya.jimdofree.com/",
+    "domain": "sasakiya.jimdofree.com",
+    "total_photos": 748,
+    "snippet": "7-21 Kawamotomutsumimachi, Akita, 010-0934",
+    "latitude": 39.7078893,
+    "longitude": 140.1062057,
+    "is_claimed": true,
+    "attributes": {
+     "available_attributes": {
+      "service_options": [
+       "serves_dine_in"
+      ],
+      "popular_for": [
+       "serves_lunch_popular",
+       "serves_dinner_popular",
+       "suitable_for_solo_dining"
+      ],
+      "offerings": [
+       "serves_alcohol",
+       "serves_beer",
+       "serves_late_night_food"
+      ],
+      "dining_options": [
+       "serves_lunch",
+       "serves_dinner",
+       "has_seating"
+      ],
+      "amenities": [
+       "has_restroom"
+      ],
+      "crowd": [
+       "popular_with_students"
+      ],
+      "payments": [
+       "pay_epayment_paypay"
+      ],
+      "children": [
+       "welcomes_children",
+       "has_high_chairs",
+       "has_childrens_menu"
+      ],
+      "parking": [
+       "has_parking_lot_free"
+      ]
+     },
+     "unavailable_attributes": {
+      "accessibility": [
+       "has_wheelchair_accessible_parking",
+       "has_wheelchair_accessible_entrance",
+       "has_wheelchair_accessible_seating"
+      ]
+     }
+    },
+    "place_topics": {
+     "Iekei ramen": 47,
+     "Jiro-style ramen": 7,
+     "Soy sauce ramen with seasoned egg": 6,
+     "Homemade Jiro-style ramen": 19,
+     "Mayo Chashu Rice Bowl": 3,
+     "Tonkotsu miso ramen": 3,
+     "Free noodle refill": 3,
+     "Hee-Haa Ramen": 2,
+     "Hustle Ramen": 2,
+     "Gyoza": 8
+    },
+    "rating": {
+     "rating_type": "Max5",
+     "value": 3.6,
+     "votes_count": 533,
+     "rating_max": null
+    },
+    "hotel_rating": null,
+    "price_level": null,
+    "people_also_search": [
+     {
+      "cid": "17014456925409698997",
+      "feature_id": "0x0:0xec1f7e6d5d3ae4b5",
+      "title": "Sakuragiya",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 4.2,
+       "votes_count": 1305,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "8097827570484046437",
+      "feature_id": "0x0:0x706143456f10ea65",
+      "title": "横浜家系ラーメン 若虎家",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 3.6,
+       "votes_count": 361,
+       "rating_max": null
+      }
+     },
+     {
+      "cid": "6181626915557316647",
+      "feature_id": "0x0:0x55c98ced93c99827",
+      "title": "Ramen Yamaokaya",
+      "rating": {
+       "rating_type": "Max5",
+       "value": 3.7,
+       "votes_count": 817,
+       "rating_max": null
+      }
+     }
+    ],
+    "work_time": {
+     "work_hours": {
+      "timetable": null,
+      "current_status": "closed_forever"
+     }
+    },
+    "popular_times": null,
+    "local_business_links": null,
+    "contact_info": null,
+    "check_url": "https://www.google.com/maps?cid=10001321573225917502&hl=en&gl=JP",
+    "last_updated_time": "2026-12-03 22:47:04 +00:00",
+    "first_seen": "2026-12-03 22:47:04 +00:00",
+    "services": [
+     {
+      "category": "ラーメンメニュー",
+      "title": "味玉らーめん",
+      "snippet": "【こだわりのとんこつラーメン】 110℃の高温で圧力寸胴にてじっくり炊き出した、臭みのない濃厚とんこつスープ。 スープに絡むのは、自家製の小麦香る特製麺。旨味を閉じ込めた自家製チャーシューと、とろーり半熟の味玉を添えてご提供。 選べるおいしさ ・スープ：醤油味 or 塩味 ・味の濃さ／鶏油の量／麺の硬さ／麺の量をお好みで調整可能。 素材・技法すべてに妥協なし。職人仕込みの一杯を、ぜひご堪能ください。",
+      "price": {
+       "current": 891,
+       "regular": null,
+       "max_value": null,
+       "currency": "JPY",
+       "is_price_range": false,
+       "displayed_price": "JP¥891"
+      }
+     },
+     {
+      "category": "ラーメンメニュー",
+      "title": "家次郎",
+      "snippet": "佐々木家が誇る本気の一杯、“家次郎”。 圧倒的存在感の極太自家製麺に、パンチの効いた濃厚背脂醤油スープが絡みつく！ 口の中でとろけるほろほろチャーシューは、食べ応えも旨さも別格。 山盛りのもやしとキャベツに、刻みニンニクをプラスすれば、満足度MAXの“漢の一杯”が完成。 ボリュームも、味も、満足感も、すべてを欲張りたいあなたへ―― **限界突破系ラーメン「家次郎」**をぜひ体感ください！",
+      "price": {
+       "current": 955,
+       "regular": null,
+       "max_value": null,
+       "currency": "JPY",
+       "is_price_range": false,
+       "displayed_price": "JP¥955"
+      }
+     },
+     {
+      "category": "ラーメンメニュー",
+      "title": "ジャンクまぜそば",
+      "snippet": "極太自家製麺に、旨みたっぷりの“次郎油”が絡みつく、全力系ジャンク飯！ とろける“ほろほろチャーシュー”が豪快に乗り、ひと口で満足感が爆発。 さらにうれしい無料トッピングで、背徳感は最高潮へ！ 背徳感倍増 背脂 魅惑のニンニク 言い訳野菜 混ぜてよし、かき込んでよし。 “罪深いけどうますぎる”、一度食べたらクセになるまぜそばです。 限界まで自分好みにカスタマイズして、とことんジャンクにキメろ！",
+      "price": {
+       "current": 1100,
+       "regular": null,
+       "max_value": null,
+       "currency": "JPY",
+       "is_price_range": false,
+       "displayed_price": "JP¥1,100"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

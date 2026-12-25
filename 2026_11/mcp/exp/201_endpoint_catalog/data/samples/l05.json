@@ -1,0 +1,545 @@
+{
+ "id": "l05",
+ "path": "dataforseo_labs/google/ranked_keywords/live",
+ "request": {
+  "target": "japan-guide.com",
+  "location_code": 2840,
+  "language_code": "en",
+  "limit": 10
+ },
+ "status": "Ok.",
+ "cost": 0.0132,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "se_type": "google",
+  "target": "japan-guide.com",
+  "location_code": 2840,
+  "language_code": "en",
+  "total_count": 91595,
+  "items_count": 10,
+  "metrics": {
+   "organic": {
+    "pos_1": 4552,
+    "pos_2_3": 9709,
+    "pos_4_10": 23256,
+    "pos_11_20": 21165,
+    "pos_21_30": 12905,
+    "pos_31_40": 8608,
+    "pos_41_50": 5273,
+    "pos_51_60": 3167,
+    "pos_61_70": 1529,
+    "pos_71_80": 786,
+    "pos_81_90": 420,
+    "pos_91_100": 225,
+    "etv": 510137.4999445482,
+    "count": 91595,
+    "estimated_paid_traffic_cost": 832202.245047405,
+    "is_new": 32704,
+    "is_up": 26060,
+    "is_down": 24898,
+    "is_lost": 0,
+    "clickstream_etv": null,
+    "clickstream_gender_distribution": null,
+    "clickstream_age_distribution": null
+   },
+   "paid": {
+    "pos_1": 0,
+    "pos_2_3": 0,
+    "pos_4_10": 0,
+    "pos_11_20": 0,
+    "pos_21_30": 0,
+    "pos_31_40": 0,
+    "pos_41_50": 0,
+    "pos_51_60": 0,
+    "pos_61_70": 0,
+    "pos_71_80": 0,
+    "pos_81_90": 0,
+    "pos_91_100": 0,
+    "etv": 0,
+    "count": 0,
+    "estimated_paid_traffic_cost": 0,
+    "is_new": 0,
+    "is_up": 0,
+    "is_down": 0,
+    "is_lost": 0,
+    "clickstream_etv": null,
+    "clickstream_gender_distribution": null,
+    "clickstream_age_distribution": null
+   },
+   "featured_snippet": null,
+   "local_pack": null,
+   "ai_overview_reference": null
+  },
+  "metrics_absolute": null,
+  "items": [
+   {
+    "se_type": "google",
+    "keyword_data": {
+     "se_type": "google",
+     "keyword": "10 000 gates kyoto",
+     "location_code": 2840,
+     "language_code": "en",
+     "keyword_info": {
+      "se_type": "google",
+      "last_updated_time": "2026-12-13 02:38:09 +00:00",
+      "competition": 0.029999999329447746,
+      "competition_level": "LOW",
+      "cpc": 1.2899999618530273,
+      "search_volume": 110,
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "categories": [
+       10015,
+       10135,
+       10719
+      ],
+      "monthly_searches": [
+       {
+        "year": 2026,
+        "month": 11,
+        "search_volume": 110
+       },
+       {
+        "year": 2026,
+        "month": 10,
+        "search_volume": 90
+       },
+       {
+        "year": 2026,
+        "month": 9,
+        "search_volume": 70
+       }
+      ],
+      "search_volume_trend": {
+       "monthly": 22,
+       "quarterly": 57,
+       "yearly": 0
+      }
+     },
+     "keyword_info_normalized_with_bing": null,
+     "keyword_info_normalized_with_clickstream": null,
+     "clickstream_keyword_info": null,
+     "keyword_properties": {
+      "se_type": "google",
+      "core_keyword": null,
+      "synonym_clustering_algorithm": "keyword_metrics",
+      "keyword_difficulty": 35,
+      "detected_language": "en",
+      "is_another_language": false
+     },
+     "serp_info": {
+      "se_type": "google",
+      "check_url": "https://www.google.com/search?q=10%20000%20gates%20kyoto&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+      "serp_item_types": [
+       "ai_overview",
+       "organic",
+       "people_also_ask"
+      ],
+      "se_results_count": 83,
+      "last_updated_time": "2026-12-10 07:48:57 +00:00",
+      "previous_updated_time": "2026-09-18 18:24:27 +00:00"
+     },
+     "avg_backlinks_info": {
+      "se_type": "google",
+      "backlinks": 429.8999938964844,
+      "dofollow": 349.79998779296875,
+      "referring_pages": 384.20001220703125,
+      "referring_domains": 179.5,
+      "referring_main_domains": 171.8000030517578,
+      "rank": 159.5,
+      "main_domain_rank": 599.2999877929688,
+      "last_updated_time": "2026-12-10 07:48:58 +00:00"
+     },
+     "search_intent_info": {
+      "se_type": "google",
+      "main_intent": "informational",
+      "foreign_intent": null,
+      "last_updated_time": "2026-05-03 22:04:57 +00:00"
+     }
+    },
+    "ranked_serp_element": {
+     "se_type": "google",
+     "serp_item": {
+      "se_type": "google",
+      "type": "organic",
+      "rank_group": 1,
+      "rank_absolute": 2,
+      "position": "left",
+      "domain": "www.japan-guide.com",
+      "title": "Fushimi Inari Shrine (Fushimi Inari Taisha) - Kyoto Travel",
+      "url": "https://www.japan-guide.com/e/e3915.html",
+      "breadcrumb": "https://www.japan-guide.com › ...",
+      "website_name": "Japan Guide",
+      "is_image": false,
+      "is_video": false,
+      "is_featured_snippet": false,
+      "is_malicious": false,
+      "checks": [
+       "from_web"
+      ],
+      "description": "Feb 10, 2026 — It is famous for its thousands of vermilion torii gates, which straddle a network of trails behind its main buildings. The trails lead into the ... Read more",
+      "pre_snippet": "02/10/2026 00:00:00",
+      "extended_snippet": null,
+      "amp_version": false,
+      "rating": null,
+      "highlighted": [
+       "thousands of vermilion torii gates"
+      ],
+      "links": [
+       {
+        "type": "link_element",
+        "title": "Read more",
+        "description": null,
+        "url": "https://www.japan-guide.com/e/e3915.html#:~:text=It%20is%20famous%20for%20its,belongs%20to%20the%20shrine%20grounds."
+       }
+      ],
+      "about_this_result": null,
+      "main_domain": "japan-guide.com",
+      "relative_url": "/e/e3915.html",
+      "etv": 5.086258411407471,
+      "estimated_paid_traffic_cost": 6.561273574829102,
+      "clickstream_etv": null,
+      "rank_changes": {
+       "previous_rank_absolute": 2,
+       "is_new": false,
+       "is_up": false,
+       "is_down": false
+      },
+      "backlinks_info": {
+       "referring_domains": 541,
+       "referring_main_domains": 523,
+       "referring_pages": 977,
+       "dofollow": 870,
+       "backlinks": 1063,
+       "time_update": "2026-12-12 00:36:58 +00:00"
+      },
+      "rank_info": {
+       "page_rank": 328,
+       "main_domain_rank": 498
+      }
+     },
+     "check_url": "https://www.google.com/search?q=10%20000%20gates%20kyoto&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+     "serp_item_types": [
+      "ai_overview",
+      "organic",
+      "people_also_ask"
+     ],
+     "se_results_count": 83,
+     "keyword_difficulty": 35,
+     "is_lost": false,
+     "last_updated_time": "2026-12-10 07:48:57 +00:00",
+     "previous_updated_time": "2026-09-18 18:24:27 +00:00"
+    }
+   },
+   {
+    "se_type": "google",
+    "keyword_data": {
+     "se_type": "google",
+     "keyword": "10 000 torii gates",
+     "location_code": 2840,
+     "language_code": "en",
+     "keyword_info": {
+      "se_type": "google",
+      "last_updated_time": "2026-12-13 02:17:20 +00:00",
+      "competition": 0.05999999865889549,
+      "competition_level": "LOW",
+      "cpc": null,
+      "search_volume": 110,
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "categories": [
+       10008
+      ],
+      "monthly_searches": [
+       {
+        "year": 2026,
+        "month": 11,
+        "search_volume": 110
+       },
+       {
+        "year": 2026,
+        "month": 10,
+        "search_volume": 70
+       },
+       {
+        "year": 2026,
+        "month": 9,
+        "search_volume": 90
+       }
+      ],
+      "search_volume_trend": {
+       "monthly": 57,
+       "quarterly": 22,
+       "yearly": -21
+      }
+     },
+     "keyword_info_normalized_with_bing": null,
+     "keyword_info_normalized_with_clickstream": null,
+     "clickstream_keyword_info": null,
+     "keyword_properties": {
+      "se_type": "google",
+      "core_keyword": "10000 torii gates",
+      "synonym_clustering_algorithm": "keyword_metrics",
+      "keyword_difficulty": 33,
+      "detected_language": "pl",
+      "is_another_language": true
+     },
+     "serp_info": {
+      "se_type": "google",
+      "check_url": "https://www.google.com/search?q=10%20000%20torii%20gates&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+      "serp_item_types": [
+       "ai_overview",
+       "organic",
+       "people_also_ask"
+      ],
+      "se_results_count": 132,
+      "last_updated_time": "2026-09-18 18:24:06 +00:00",
+      "previous_updated_time": "2026-07-14 09:57:12 +00:00"
+     },
+     "avg_backlinks_info": {
+      "se_type": "google",
+      "backlinks": 232.10000610351562,
+      "dofollow": 196.89999389648438,
+      "referring_pages": 212,
+      "referring_domains": 110.19999694824219,
+      "referring_main_domains": 105.19999694824219,
+      "rank": 129.3000030517578,
+      "main_domain_rank": 713.7000122070312,
+      "last_updated_time": "2026-09-18 18:24:45 +00:00"
+     },
+     "search_intent_info": {
+      "se_type": "google",
+      "main_intent": "transactional",
+      "foreign_intent": null,
+      "last_updated_time": "2026-04-29 04:00:46 +00:00"
+     }
+    },
+    "ranked_serp_element": {
+     "se_type": "google",
+     "serp_item": {
+      "se_type": "google",
+      "type": "organic",
+      "rank_group": 1,
+      "rank_absolute": 2,
+      "position": "left",
+      "domain": "www.japan-guide.com",
+      "title": "Fushimi Inari Shrine",
+      "url": "https://www.japan-guide.com/e/e3915.html",
+      "breadcrumb": "https://www.japan-guide.com › ...",
+      "website_name": "Japan Guide",
+      "is_image": true,
+      "is_video": false,
+      "is_featured_snippet": false,
+      "is_malicious": false,
+      "checks": [
+       "is_image"
+      ],
+      "description": "Feb 10, 2026 — It is famous for its thousands of vermilion torii gates, which straddle a network of trails behind its main buildings. The trails lead into the ... Read more",
+      "pre_snippet": "02/10/2026 00:00:00",
+      "extended_snippet": null,
+      "amp_version": false,
+      "rating": null,
+      "highlighted": [
+       "thousands of vermilion torii gates"
+      ],
+      "links": [
+       {
+        "type": "link_element",
+        "title": "Read more",
+        "description": null,
+        "url": "https://www.japan-guide.com/e/e3915.html#:~:text=It%20is%20famous%20for%20its,belongs%20to%20the%20shrine%20grounds."
+       }
+      ],
+      "about_this_result": null,
+      "main_domain": "japan-guide.com",
+      "relative_url": "/e/e3915.html",
+      "etv": 0.1200055256485939,
+      "estimated_paid_traffic_cost": null,
+      "clickstream_etv": null,
+      "rank_changes": {
+       "previous_rank_absolute": 2,
+       "is_new": false,
+       "is_up": false,
+       "is_down": false
+      },
+      "backlinks_info": {
+       "referring_domains": 541,
+       "referring_main_domains": 523,
+       "referring_pages": 977,
+       "dofollow": 870,
+       "backlinks": 1063,
+       "time_update": "2026-12-12 00:36:58 +00:00"
+      },
+      "rank_info": {
+       "page_rank": 329,
+       "main_domain_rank": 502
+      }
+     },
+     "check_url": "https://www.google.com/search?q=10%20000%20torii%20gates&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+     "serp_item_types": [
+      "ai_overview",
+      "organic",
+      "people_also_ask"
+     ],
+     "se_results_count": 132,
+     "keyword_difficulty": 33,
+     "is_lost": false,
+     "last_updated_time": "2026-09-18 18:24:06 +00:00",
+     "previous_updated_time": "2026-07-14 09:57:12 +00:00"
+    }
+   },
+   {
+    "se_type": "google",
+    "keyword_data": {
+     "se_type": "google",
+     "keyword": "100 yen in japan",
+     "location_code": 2840,
+     "language_code": "en",
+     "keyword_info": {
+      "se_type": "google",
+      "last_updated_time": "2026-12-12 17:59:47 +00:00",
+      "competition": 0,
+      "competition_level": "LOW",
+      "cpc": null,
+      "search_volume": 2900,
+      "low_top_of_page_bid": null,
+      "high_top_of_page_bid": null,
+      "categories": [
+       10015,
+       10135,
+       10719
+      ],
+      "monthly_searches": [
+       {
+        "year": 2026,
+        "month": 11,
+        "search_volume": 2900
+       },
+       {
+        "year": 2026,
+        "month": 10,
+        "search_volume": 2900
+       },
+       {
+        "year": 2026,
+        "month": 9,
+        "search_volume": 2900
+       }
+      ],
+      "search_volume_trend": {
+       "monthly": 0,
+       "quarterly": 0,
+       "yearly": -19
+      }
+     },
+     "keyword_info_normalized_with_bing": null,
+     "keyword_info_normalized_with_clickstream": null,
+     "clickstream_keyword_info": null,
+     "keyword_properties": {
+      "se_type": "google",
+      "core_keyword": "100 yen",
+      "synonym_clustering_algorithm": "keyword_metrics",
+      "keyword_difficulty": 4,
+      "detected_language": "en",
+      "is_another_language": false
+     },
+     "serp_info": {
+      "se_type": "google",
+      "check_url": "https://www.google.com/search?q=100%20yen%20in%20japan&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+      "serp_item_types": [
+       "ai_overview",
+       "organic",
+       "people_also_ask"
+      ],
+      "se_results_count": 48,
+      "last_updated_time": "2026-11-24 01:12:08 +00:00",
+      "previous_updated_time": "2026-07-30 22:18:04 +00:00"
+     },
+     "avg_backlinks_info": {
+      "se_type": "google",
+      "backlinks": 12.800000190734863,
+      "dofollow": 7,
+      "referring_pages": 7.800000190734863,
+      "referring_domains": 6.5,
+      "referring_main_domains": 5.300000190734863,
+      "rank": 54.900001525878906,
+      "main_domain_rank": 670.4000244140625,
+      "last_updated_time": "2026-11-24 01:12:51 +00:00"
+     },
+     "search_intent_info": {
+      "se_type": "google",
+      "main_intent": "informational",
+      "foreign_intent": null,
+      "last_updated_time": "2026-04-25 14:20:26 +00:00"
+     }
+    },
+    "ranked_serp_element": {
+     "se_type": "google",
+     "serp_item": {
+      "se_type": "google",
+      "type": "organic",
+      "rank_group": 1,
+      "rank_absolute": 2,
+      "position": "left",
+      "domain": "www.japan-guide.com",
+      "title": "100 Yen Shop",
+      "url": "https://www.japan-guide.com/e/e2077.html",
+      "breadcrumb": "https://www.japan-guide.com › ...",
+      "website_name": "Japan Guide",
+      "is_image": false,
+      "is_video": false,
+      "is_featured_snippet": false,
+      "is_malicious": false,
+      "checks": [
+       "from_web"
+      ],
+      "description": "Jun 9, 2025 — 100 yen shops (100円ショップ, Hyaku En Shop or 百均, Hyakkin) are a type of discount store that sell a wide range of products for 100 yen plus ...",
+      "pre_snippet": "06/09/2025 00:00:00",
+      "extended_snippet": null,
+      "amp_version": false,
+      "rating": null,
+      "highlighted": [
+       "100 yen shops"
+      ],
+      "links": null,
+      "about_this_result": null,
+      "main_domain": "japan-guide.com",
+      "relative_url": "/e/e2077.html",
+      "etv": 0.09247742593288422,
+      "estimated_paid_traffic_cost": null,
+      "clickstream_etv": null,
+      "rank_changes": {
+       "previous_rank_absolute": 5,
+       "is_new": false,
+       "is_up": true,
+       "is_down": false
+      },
+      "backlinks_info": {
+       "referring_domains": 24,
+       "referring_main_domains": 23,
+       "referring_pages": 27,
+       "dofollow": 23,
+       "backlinks": 28,
+       "time_update": "2026-12-12 01:24:09 +00:00"
+      },
+      "rank_info": {
+       "page_rank": 198,
+       "main_domain_rank": 502
+      }
+     },
+     "check_url": "https://www.google.com/search?q=100%20yen%20in%20japan&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+     "serp_item_types": [
+      "ai_overview",
+      "organic",
+      "people_also_ask"
+     ],
+     "se_results_count": 48,
+     "keyword_difficulty": 4,
+     "is_lost": false,
+     "last_updated_time": "2026-11-24 01:12:08 +00:00",
+     "previous_updated_time": "2026-07-30 22:18:04 +00:00"
+    }
+   }
+  ]
+ }
+}

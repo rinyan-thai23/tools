@@ -1,0 +1,77 @@
+{
+ "id": "l07",
+ "path": "dataforseo_labs/google/domain_rank_overview/live",
+ "request": {
+  "target": "japan-guide.com",
+  "location_code": 2840,
+  "language_code": "en"
+ },
+ "status": "Ok.",
+ "cost": 0.01212,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "se_type": "google",
+  "target": "japan-guide.com",
+  "location_code": 2840,
+  "language_code": "en",
+  "total_count": 1,
+  "items_count": 1,
+  "items": [
+   {
+    "se_type": "google",
+    "location_code": 2840,
+    "language_code": "en",
+    "metrics": {
+     "organic": {
+      "pos_1": 4552,
+      "pos_2_3": 9709,
+      "pos_4_10": 23256,
+      "pos_11_20": 21165,
+      "pos_21_30": 12905,
+      "pos_31_40": 8608,
+      "pos_41_50": 5273,
+      "pos_51_60": 3167,
+      "pos_61_70": 1529,
+      "pos_71_80": 786,
+      "pos_81_90": 420,
+      "pos_91_100": 225,
+      "etv": 510137.4999445481,
+      "count": 91595,
+      "estimated_paid_traffic_cost": 832202.245047405,
+      "is_new": 32704,
+      "is_up": 26060,
+      "is_down": 24898,
+      "is_lost": 42981,
+      "clickstream_etv": null,
+      "clickstream_gender_distribution": null,
+      "clickstream_age_distribution": null
+     },
+     "paid": {
+      "pos_1": 0,
+      "pos_2_3": 0,
+      "pos_4_10": 0,
+      "pos_11_20": 0,
+      "pos_21_30": 0,
+      "pos_31_40": 0,
+      "pos_41_50": 0,
+      "pos_51_60": 0,
+      "pos_61_70": 0,
+      "pos_71_80": 0,
+      "pos_81_90": 0,
+      "pos_91_100": 0,
+      "etv": 0,
+      "count": 0,
+      "estimated_paid_traffic_cost": 0,
+      "is_new": 0,
+      "is_up": 0,
+      "is_down": 0,
+      "is_lost": 0,
+      "clickstream_etv": null,
+      "clickstream_gender_distribution": null,
+      "clickstream_age_distribution": null
+     }
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "id": "m02",
+ "path": "merchant/amazon/asin/live/advanced",
+ "request": {
+  "asin": "B01N6TCQNW",
+  "location_code": 2840,
+  "language_code": "en_US"
+ },
+ "status": "Ok.",
+ "cost": 0.005,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "asin": "B01N6TCQNW",
+  "type": "asin",
+  "se_domain": "amazon.com",
+  "location_code": 2840,
+  "language_code": "en_US",
+  "check_url": "https://www.amazon.com/dp/B01N6TCQNW?language=en_US",
+  "datetime": "2026-12-25 07:40:45 +00:00",
+  "item_types": [
+   "amazon_product_info"
+  ],
+  "items_count": 1,
+  "items": [
+   {
+    "type": "amazon_product_info",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "position": "right",
+    "title": "Turkish Delight with Rose Flavor 454gr Gourmet Medium Size Snacks Gift Box | No Nuts Sweet Luxury Traditional Confectionery Vegan Soft Candy Dessert Glucose Free Lokum (Loukoumi) Approx.42 Pcs",
+    "details": "Product details Product Dimensions\n:\n7.7 x 6.8 x 0.9 inches; 1 pounds\nItem model number\n:\nN1-5B3D-GQZV\nManufacturer\n:\nNakal Tasimacilik Gida Ins. Tur.San. ve Tic. A.S.\nASIN\n:\nB01N6TCQNW\nUnits\n:\n16 Ounce\nBest Sellers Rank:  #18,576 in Grocer…",
+    "author": "Visit the Çerez Pazarı Store",
+    "data_asin": "B01N6TCQNW",
+    "parent_asin": null,
+    "product_asins": null,
+    "price_from": 12.99,
+    "price_to": null,
+    "percentage_discount": null,
+    "currency": "USD",
+    "is_amazon_choice": true,
+    "rating": {
+     "type": "rating_element",
+     "position": "left",
+     "rating_type": "Max5",
+     "value": 4.2,
+     "votes_count": 803,
+     "rating_max": 5
+    },
+    "is_newer_model_available": false,
+    "is_prime_video": false,
+    "applicable_vouchers": null,
+    "newer_model": null,
+    "categories": [
+     {
+      "category": "Grocery & Gourmet Food",
+      "url": "https://amazon.com/grocery-breakfast-foods-snacks-organic/b/ref=dp_bc_1?ie=UTF8&node=16310101"
+     },
+     {
+      "category": "Snacks & Sweets",
+      "url": "https://amazon.com/Snacks-Sweets/b/ref=dp_bc_2?ie=UTF8&node=23759921011"
+     },
+     {
+      "category": "Candy & Chocolate",
+      "url": "https://amazon.com/Sweets-Chocolate-Gum/b/ref=dp_bc_3?ie=UTF8&node=23759923011"
+     }
+    ],
+    "product_information": [
+     {
+      "type": "product_information_details_item",
+      "section_name": "Item details",
+      "body": {
+       "Flavor": "Rose",
+       "Brand Name": "Çerez Pazarı",
+       "Allergen Information": "Gluten Free",
+       "Container Type": "Box",
+       "Specialty": "Vegan",
+       "Diet Type": "Gluten Free, Halal, Vegan",
+       "Manufacturer": "Nakal Tasimacilik Gida Ins. Tur.San. ve Tic. A.S.",
+       "Age Range Description": "6+",
+       "Cuisine": "Middle Eastern",
+       "Model Number": "N1-5B3D-GQZV",
+       "Part Number": "N1-5B3D-GQZV",
+       "Best Sellers Rank": "#18,576 in Grocery & Gourmet Food ( See Top 100 in Grocery & Gourmet Food )\n #229 in Candy & Chocolate Gifts",
+       "ASIN": "B01N6TCQNW",
+       "Customer Reviews": "4.2 out of 5 stars"
+      }
+     },
+     {
+      "type": "product_information_details_item",
+      "section_name": "Measurements",
+      "body": {
+       "Item Weight": "1 pounds",
+       "Item Package Weight": "0.52 kg",
+       "Number of Pieces": "42",
+       "Unit Count": "16 Ounce",
+       "Number of Items": "1",
+       "Size": "14 Ounce (Pack of 1)"
+      }
+     },
+     {
+      "type": "product_information_details_item",
+      "section_name": "Additional details",
+      "body": {
+       "Allergen Information": "Gluten Free"
+      }
+     }
+    ],
+    "product_images_list": [
+     "https://m.media-amazon.com/images/I/71PiH1itTML._SL1500_.jpg",
+     "https://m.media-amazon.com/images/I/81nkp9ZNa9L._SL1500_.jpg",
+     "https://m.media-amazon.com/images/I/71JoaLNE09L._SL1500_.jpg"
+    ],
+    "product_videos_list": [
+     "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/8dc0ea4b-4080-4881-9627-3a7193e752c0/default.jobtemplate.hls.m3u8"
+    ],
+    "description": "About this item  GOURMET TURKISH DELIGHT WITH PURE ROSE FLAVOR: Amazing rose taste Turkish Delight Rose Flavor Candy assortment treat which is soft, juicy, chewy and very fresh from the middle east. – Gluten & Dairy Free -Vegan & Halal Food…",
+    "is_available": true,
+    "top_local_reviews": null,
+    "top_global_reviews": null
+   }
+  ]
+ }
+}

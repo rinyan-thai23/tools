@@ -1,0 +1,27 @@
+{
+ "id": "e04",
+ "path": "business_data/google/questions_and_answers/live",
+ "request": {
+  "keyword": "cid:10000494920889307185",
+  "location_code": 2392,
+  "language_code": "en",
+  "depth": 5
+ },
+ "status": "No Search Results.",
+ "cost": 0.0054,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "cid:10000494920889307185",
+  "se_domain": "google.co.jp",
+  "location_code": 2392,
+  "language_code": "en",
+  "check_url": "https://www.google.co.jp/maps/place/data=!4m3!3m2!1s0x0:0x8ac8e52549b49031!10e4?hl=en&gl=JP&gws_rd=cr&uule=w+CAIQIFISCS8Zf9cPTmc0EURSZnzUdUL1",
+  "datetime": "2026-12-25 07:40:13 +00:00",
+  "cid": "10000494920889307185",
+  "feature_id": "0x0:0x8ac8e52549b49031",
+  "item_types": null,
+  "items_without_answers": null,
+  "items_count": 0,
+  "items": null
+ }
+}

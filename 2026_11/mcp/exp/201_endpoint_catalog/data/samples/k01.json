@@ -1,0 +1,55 @@
+{
+ "id": "k01",
+ "path": "keywords_data/google_ads/search_volume/live",
+ "request": {
+  "keywords": [
+   "ryokan",
+   "japan ryokan",
+   "minshuku guesthouse japan",
+   "japan ramen",
+   "izakaya japan",
+   "best sushi japan",
+   "kimono rental japan",
+   "tea ceremony japan",
+   "japan cooking class",
+   "japan souvenirs",
+   "dagashi japanese snacks",
+   "tax free shopping japan"
+  ],
+  "location_code": 2840,
+  "language_code": "en"
+ },
+ "status": "Ok.",
+ "cost": 0.09,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "ryokan",
+  "spell": null,
+  "location_code": 2840,
+  "language_code": "en",
+  "search_partners": false,
+  "competition": "LOW",
+  "competition_index": 10,
+  "search_volume": 60500,
+  "low_top_of_page_bid": 0.6,
+  "high_top_of_page_bid": 3.99,
+  "cpc": 2.34,
+  "monthly_searches": [
+   {
+    "year": 2026,
+    "month": 11,
+    "search_volume": 49500
+   },
+   {
+    "year": 2026,
+    "month": 10,
+    "search_volume": 60500
+   },
+   {
+    "year": 2026,
+    "month": 9,
+    "search_volume": 60500
+   }
+  ]
+ }
+}

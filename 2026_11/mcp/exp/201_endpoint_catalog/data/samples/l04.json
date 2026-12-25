@@ -1,0 +1,306 @@
+{
+ "id": "l04",
+ "path": "dataforseo_labs/google/related_keywords/live",
+ "request": {
+  "keyword": "kimono rental japan",
+  "location_code": 2840,
+  "language_code": "en",
+  "limit": 10,
+  "depth": 1
+ },
+ "status": "Ok.",
+ "cost": 0.01272,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "se_type": "google",
+  "seed_keyword": "kimono rental japan",
+  "seed_keyword_data": null,
+  "location_code": 2840,
+  "language_code": "en",
+  "total_count": 6,
+  "items_count": 6,
+  "items": [
+   {
+    "se_type": "google",
+    "keyword_data": {
+     "se_type": "google",
+     "keyword": "kimono rental kyoto",
+     "location_code": 2840,
+     "language_code": "en",
+     "keyword_info": {
+      "se_type": "google",
+      "last_updated_time": "2026-12-11 02:36:58 +00:00",
+      "competition": 0.65,
+      "competition_level": "MEDIUM",
+      "cpc": 1.79,
+      "search_volume": 1900,
+      "low_top_of_page_bid": 0.54,
+      "high_top_of_page_bid": 2.3,
+      "categories": [
+       10015,
+       10135,
+       10719
+      ],
+      "monthly_searches": [
+       {
+        "year": 2026,
+        "month": 11,
+        "search_volume": 1600
+       },
+       {
+        "year": 2026,
+        "month": 10,
+        "search_volume": 1600
+       },
+       {
+        "year": 2026,
+        "month": 9,
+        "search_volume": 1600
+       }
+      ],
+      "search_volume_trend": {
+       "monthly": 0,
+       "quarterly": 0,
+       "yearly": -33
+      }
+     },
+     "keyword_info_normalized_with_bing": null,
+     "keyword_info_normalized_with_clickstream": null,
+     "clickstream_keyword_info": null,
+     "keyword_properties": {
+      "se_type": "google",
+      "core_keyword": null,
+      "synonym_clustering_algorithm": "keyword_metrics",
+      "keyword_difficulty": 18,
+      "detected_language": "en",
+      "is_another_language": false
+     },
+     "serp_info": {
+      "se_type": "google",
+      "check_url": "https://www.google.com/search?q=kimono%20rental%20kyoto&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+      "serp_item_types": [
+       "local_pack",
+       "ai_overview",
+       "organic"
+      ],
+      "se_results_count": 61,
+      "last_updated_time": "2026-11-24 23:06:49 +00:00",
+      "previous_updated_time": "2026-07-31 11:37:54 +00:00"
+     },
+     "avg_backlinks_info": {
+      "se_type": "google",
+      "backlinks": 817.4,
+      "dofollow": 493.1,
+      "referring_pages": 519.5,
+      "referring_domains": 58.2,
+      "referring_main_domains": 51.6,
+      "rank": 148.1,
+      "main_domain_rank": 411.6,
+      "last_updated_time": "2026-11-24 23:06:52 +00:00"
+     },
+     "search_intent_info": {
+      "se_type": "google",
+      "main_intent": "commercial",
+      "foreign_intent": [
+       "transactional"
+      ],
+      "last_updated_time": "2026-04-28 07:39:52 +00:00"
+     }
+    },
+    "depth": 1,
+    "related_keywords": [
+     "kimono rental kyoto reddit",
+     "kimono rental kyoto and photoshoot",
+     "kimono rental kyoto gion"
+    ]
+   },
+   {
+    "se_type": "google",
+    "keyword_data": {
+     "se_type": "google",
+     "keyword": "kimono rental tokyo",
+     "location_code": 2840,
+     "language_code": "en",
+     "keyword_info": {
+      "se_type": "google",
+      "last_updated_time": "2026-12-12 05:03:51 +00:00",
+      "competition": 0.43,
+      "competition_level": "MEDIUM",
+      "cpc": 1.5,
+      "search_volume": 480,
+      "low_top_of_page_bid": 0.5,
+      "high_top_of_page_bid": 1.5,
+      "categories": [
+       13575,
+       13842
+      ],
+      "monthly_searches": [
+       {
+        "year": 2026,
+        "month": 11,
+        "search_volume": 390
+       },
+       {
+        "year": 2026,
+        "month": 10,
+        "search_volume": 390
+       },
+       {
+        "year": 2026,
+        "month": 9,
+        "search_volume": 390
+       }
+      ],
+      "search_volume_trend": {
+       "monthly": 0,
+       "quarterly": 0,
+       "yearly": -34
+      }
+     },
+     "keyword_info_normalized_with_bing": null,
+     "keyword_info_normalized_with_clickstream": null,
+     "clickstream_keyword_info": null,
+     "keyword_properties": {
+      "se_type": "google",
+      "core_keyword": null,
+      "synonym_clustering_algorithm": "keyword_metrics",
+      "keyword_difficulty": 12,
+      "detected_language": "en",
+      "is_another_language": false
+     },
+     "serp_info": {
+      "se_type": "google",
+      "check_url": "https://www.google.com/search?q=kimono%20rental%20tokyo&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+      "serp_item_types": [
+       "local_pack",
+       "organic",
+       "people_also_ask"
+      ],
+      "se_results_count": 83,
+      "last_updated_time": "2026-11-18 13:38:44 +00:00",
+      "previous_updated_time": "2026-09-07 00:19:30 +00:00"
+     },
+     "avg_backlinks_info": {
+      "se_type": "google",
+      "backlinks": 23.3,
+      "dofollow": 16.9,
+      "referring_pages": 19.4,
+      "referring_domains": 13.4,
+      "referring_main_domains": 12.8,
+      "rank": 90.6,
+      "main_domain_rank": 487.1,
+      "last_updated_time": "2026-11-18 13:39:01 +00:00"
+     },
+     "search_intent_info": {
+      "se_type": "google",
+      "main_intent": "commercial",
+      "foreign_intent": [
+       "transactional"
+      ],
+      "last_updated_time": "2026-04-29 14:06:42 +00:00"
+     }
+    },
+    "depth": 1,
+    "related_keywords": [
+     "tokyo kimono rental and photoshoot",
+     "kimono rental tokyo asakusa",
+     "kimono rental tokyo ginza"
+    ]
+   },
+   {
+    "se_type": "google",
+    "keyword_data": {
+     "se_type": "google",
+     "keyword": "kimono rental japan",
+     "location_code": 2840,
+     "language_code": "en",
+     "keyword_info": {
+      "se_type": "google",
+      "last_updated_time": "2026-12-16 03:48:38 +00:00",
+      "competition": 0.16,
+      "competition_level": "LOW",
+      "cpc": 0.69,
+      "search_volume": 390,
+      "low_top_of_page_bid": 0.21,
+      "high_top_of_page_bid": 1.07,
+      "categories": [
+       10015,
+       10135,
+       10719
+      ],
+      "monthly_searches": [
+       {
+        "year": 2026,
+        "month": 11,
+        "search_volume": 210
+       },
+       {
+        "year": 2026,
+        "month": 10,
+        "search_volume": 210
+       },
+       {
+        "year": 2026,
+        "month": 9,
+        "search_volume": 260
+       }
+      ],
+      "search_volume_trend": {
+       "monthly": 0,
+       "quarterly": -19,
+       "yearly": -34
+      }
+     },
+     "keyword_info_normalized_with_bing": null,
+     "keyword_info_normalized_with_clickstream": null,
+     "clickstream_keyword_info": null,
+     "keyword_properties": {
+      "se_type": "google",
+      "core_keyword": null,
+      "synonym_clustering_algorithm": "keyword_metrics",
+      "keyword_difficulty": 8,
+      "detected_language": "en",
+      "is_another_language": false
+     },
+     "serp_info": {
+      "se_type": "google",
+      "check_url": "https://www.google.com/search?q=kimono%20rental%20japan&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+      "serp_item_types": [
+       "ai_overview",
+       "local_pack",
+       "organic"
+      ],
+      "se_results_count": 72,
+      "last_updated_time": "2026-11-20 05:14:37 +00:00",
+      "previous_updated_time": "2026-08-03 14:05:06 +00:00"
+     },
+     "avg_backlinks_info": {
+      "se_type": "google",
+      "backlinks": 601.5,
+      "dofollow": 293.8,
+      "referring_pages": 310,
+      "referring_domains": 32.3,
+      "referring_main_domains": 28.9,
+      "rank": 87.8,
+      "main_domain_rank": 536.5,
+      "last_updated_time": "2026-11-20 05:14:38 +00:00"
+     },
+     "search_intent_info": {
+      "se_type": "google",
+      "main_intent": "commercial",
+      "foreign_intent": [
+       "transactional"
+      ],
+      "last_updated_time": "2026-04-29 14:44:19 +00:00"
+     }
+    },
+    "depth": 0,
+    "related_keywords": [
+     "kimono rental japan reddit",
+     "kimono rental tokyo",
+     "kimono rental kyoto"
+    ]
+   }
+  ]
+ }
+}

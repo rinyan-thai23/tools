@@ -1,0 +1,138 @@
+{
+ "id": "i04",
+ "path": "ai_optimization/chat_gpt/llm_scraper/live/advanced",
+ "request": {
+  "keyword": "best regional towns in Japan to avoid crowds",
+  "location_code": 2840,
+  "language_code": "en"
+ },
+ "status": "Ok.",
+ "cost": 0.004,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "best regional towns in Japan to avoid crowds",
+  "location_code": 2840,
+  "language_code": "en",
+  "model": "gpt-6",
+  "check_url": "https://chatgpt.com/?prompt=best%20regional%20towns%20in%20Japan%20to%20avoid%20crowds",
+  "datetime": "2026-12-25 07:39:27 +00:00",
+  "markdown": "If your priority is experiencing traditional Japan without the crowds of Kyoto, Osaka, and the popular tourist circuit, I'd concentrate on **San'in, Tohoku, Shikoku, and the quieter parts of the Seto Inland Sea**\\.\n\nThere are some genuinely…",
+  "search_results": [
+   {
+    "type": "chatgpt_search_result",
+    "url": "https://www.japan.travel/en/destinations/chugoku/tottori/?utm_source=chatgpt.com",
+    "domain": "www.japan.travel",
+    "title": "Tottori | Chugoku | Destinations | Travel Japan - Japan National Tourism Organization (Official Site)",
+    "description": "CHUGOKU TOTTORI RESTORATIVE ONSEN, MASSIVE SAND DUNES AND A SPECTACULAR COASTLINE  JAPAN'S LEAST POPULATED PREFECTURE, TOTTORI IS A NATURE-RICH, OFF-THE-RADAR DESTINATION THAT HAS CHANGED LITTLE OVER...",
+    "breadcrumb": "japan.travel"
+   },
+   {
+    "type": "chatgpt_search_result",
+    "url": "https://www.japan-experience.com/plan-your-trip/travel-by-train/japan-itineraries/discover-western-japan-hidden-gems?utm_source=chatgpt.com",
+    "domain": "www.japan-experience.com",
+    "title": "Discover Western Japan's Hidden Gems | Japan Experience",
+    "description": "TOTTORI  Continue down south, and you’ll come across Tottori, the prefecture with the smallest population in all of Japan, having only around 570,000 people throughout its entirety. But it’s this dis...",
+    "breadcrumb": "japan-experience.com"
+   },
+   {
+    "type": "chatgpt_search_result",
+    "url": "https://www.japan-experience.com/plan-your-trip/to-know/traveling-japan/shimane-prefecture?utm_source=chatgpt.com",
+    "domain": "www.japan-experience.com",
+    "title": "Shimane Prefecture | Japan Experience",
+    "description": "SHIMANE PREFECTURE  * Published on : 19/03/2024 * by : Japan Experience  * Facebook * Twitter * Instagram * Pinterest * Youtube  Image: Izumo Taisha Shrine  @Wikimedia    Shimane Prefecture: read a g...",
+    "breadcrumb": "japan-experience.com"
+   }
+  ],
+  "sources": [
+   {
+    "type": "chat_gpt_source",
+    "title": "Tottori | Chugoku | Destinations | Travel Japan - Japan National Tourism Organization (Official Site)",
+    "snippet": null,
+    "domain": "www.japan.travel",
+    "url": "https://www.japan.travel/en/destinations/chugoku/tottori/?utm_source=chatgpt.com",
+    "thumbnail": null,
+    "source_name": "Japan Travel",
+    "publication_date": null,
+    "markdown": null
+   },
+   {
+    "type": "chat_gpt_source",
+    "title": "8 Things You Need to Know Before Visiting Tottori",
+    "snippet": null,
+    "domain": "guide.michelin.com",
+    "url": "https://guide.michelin.com/en/article/travel/8-things-to-know-when-travelling-to-tottori?utm_source=chatgpt.com",
+    "thumbnail": null,
+    "source_name": "MICHELIN Guide",
+    "publication_date": "2018-10-26 00:00:00 +00:00",
+    "markdown": null
+   },
+   {
+    "type": "chat_gpt_source",
+    "title": "Travelling Japan Without Big Crowds",
+    "snippet": null,
+    "domain": "www.japantravelpros.com",
+    "url": "https://www.japantravelpros.com/blog/how-can-you-enjoy-japan-without-big-tourist-crowds?utm_source=chatgpt.com",
+    "thumbnail": null,
+    "source_name": "Japan Travel Pros",
+    "publication_date": "2026-08-25 00:00:00 +00:00",
+    "markdown": null
+   }
+  ],
+  "fan_out_queries": [
+   "less crowded regional towns to visit in Japan alternatives to Kyoto popular destinations 2026",
+   "Japan tourism regional destinations lesser known towns Matsue Hagi Onomichi Tottori Kakunodate crowd levels"
+  ],
+  "brand_entities": null,
+  "se_results_count": 0,
+  "item_types": [
+   "chat_gpt_text",
+   "chat_gpt_images",
+   "chat_gpt_local_businesses"
+  ],
+  "items_count": 35,
+  "items": [
+   {
+    "type": "chat_gpt_text",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "markdown": "If your priority is experiencing traditional Japan without the crowds of Kyoto, Osaka, and the popular tourist circuit, I'd concentrate on **San'in, Tohoku, Shikoku, and the quieter parts of the Seto Inland Sea**\\.\n\nThere are some genuinely…",
+    "sources": null,
+    "brand_entities": null
+   },
+   {
+    "type": "chat_gpt_images",
+    "rank_group": 1,
+    "rank_absolute": 2,
+    "markdown": "![Calle Shiomi Nawate | Travel Japan - Organización Nacional de Turismo de Japón (sitio web oficial)](https://images.openai.com/static-rsc-4/GVv9IHoBmuerBNT7WUB_1cWznSaPkVEUzYIeAeikByZGknk1g970WfU0B45ExrhX6LrqoC6GMuJ4G_1Ebd32eQz2VxaSVICzTmW…",
+    "items": [
+     {
+      "type": "chat_gpt_images_element",
+      "url": "https://www.japan.travel/es/spot/2306/",
+      "alt": "Calle Shiomi Nawate | Travel Japan - Organización Nacional de Turismo de Japón (sitio web oficial)",
+      "markdown": "![Calle Shiomi Nawate | Travel Japan - Organización Nacional de Turismo de Japón (sitio web oficial)](https://images.openai.com/static-rsc-4/GVv9IHoBmuerBNT7WUB_1cWznSaPkVEUzYIeAeikByZGknk1g970WfU0B45ExrhX6LrqoC6GMuJ4G_1Ebd32eQz2VxaSVICzTmW…"
+     },
+     {
+      "type": "chat_gpt_images_element",
+      "url": "https://www.gltjp.com/en/article/item/20879/",
+      "alt": "A Journey Through Traditional Japan and Timeless Beauty: 9 Popular Tourist Spots in Matsue | GOOD LUCK TRIP",
+      "markdown": "![A Journey Through Traditional Japan and Timeless Beauty: 9 Popular Tourist Spots in Matsue | GOOD LUCK TRIP](https://images.openai.com/static-rsc-4/oaW81Y566_C_aOu3kHTqRed0Z9IDWLGX3Ke6t1RQBk7jjAJOWzfQGgPMuSIBdtAILrDYBPzyfU4W1K6bQOiOsJzaVq…"
+     },
+     {
+      "type": "chat_gpt_images_element",
+      "url": "https://note.com/zenpaku/n/nb34ce4374a46",
+      "alt": "松江武家屋敷｜Zenpaku",
+      "markdown": "![松江武家屋敷｜Zenpaku](https://images.openai.com/static-rsc-4/6_gDhvnzlTd5g3BtN5lrd_i_1Oc8p0uMA7dTUiTQiGjG2IFmAt9hh2PGpvB7cZgEjDieS--XPKP8DZ8eo8Ti8Z8YtQdQDP9XUSri_oLmlCBLjKw30tZk7uPZUr8uJtCfwmpm8kQ9hBOdDmO_RVFpuTghU_iof0lEOpYtwpYRf3ISLvE0LRz82iC…"
+     }
+    ]
+   },
+   {
+    "type": "chat_gpt_text",
+    "rank_group": 2,
+    "rank_absolute": 3,
+    "markdown": "\n\n**Why go\\:** One of Japan's most underrated historic cities.\n\n- Beautiful original feudal castle.\n- Traditional samurai residences and canals.\n- Gorgeous sunsets over Lake Shinji.\n- Excellent gardens and nearby hot springs.\n- Very relaxed…",
+    "sources": null,
+    "brand_entities": null
+   }
+  ]
+ }
+}

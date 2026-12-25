@@ -1,0 +1,876 @@
+{
+ "id": "c02",
+ "path": "content_analysis/sentiment_analysis/live",
+ "request": {
+  "keyword": "ramen japan"
+ },
+ "status": "Ok.",
+ "cost": 0.024,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "type": "content_analysis_sentiment_analysis",
+  "positive_connotation_distribution": {
+   "positive": {
+    "type": "content_analysis_summary",
+    "total_count": 222720,
+    "rank": 457,
+    "top_domains": [
+     {
+      "domain": "japankuru.com",
+      "count": 8544
+     },
+     {
+      "domain": "evendo.com",
+      "count": 3448
+     },
+     {
+      "domain": "wirelessgate.com",
+      "count": 3064
+     }
+    ],
+    "sentiment_connotations": {
+     "anger": 0,
+     "happiness": 960,
+     "love": 952,
+     "sadness": 88,
+     "share": 168,
+     "fun": 4888
+    },
+    "connotation_types": {
+     "positive": 222720,
+     "negative": 896,
+     "neutral": 25384
+    },
+    "text_categories": [
+     {
+      "category": [
+       10017,
+       10142,
+       10769
+      ],
+      "count": 21728
+     },
+     {
+      "category": null,
+      "count": 18600
+     },
+     {
+      "category": [
+       10017,
+       10142,
+       10769
+      ],
+      "count": 7896
+     }
+    ],
+    "page_categories": [
+     {
+      "category": null,
+      "count": 59384
+     },
+     {
+      "category": [
+       10020,
+       11870,
+       10017
+      ],
+      "count": 4000
+     },
+     {
+      "category": [
+       10017,
+       10142,
+       10769
+      ],
+      "count": 1480
+     }
+    ],
+    "page_types": {
+     "blogs": 133752,
+     "organization": 120312,
+     "news": 43272,
+     "message-boards": 344,
+     "ecommerce": 56696
+    },
+    "countries": {
+     "US": 52728,
+     "WW": 28744,
+     "JP": 16920,
+     "DE": 11672,
+     "GB": 8480,
+     "AU": 5928,
+     "IN": 4608,
+     "CA": 3832,
+     "NL": 3680,
+     "SE": 2000
+    },
+    "languages": {
+     "en": 192696,
+     "de": 13632,
+     "nl": 4528,
+     "ja": 3392,
+     "sv": 2488,
+     "es": 1696,
+     "fr": 1080,
+     "da": 1008,
+     "vi": 952,
+     "it": 528
+    }
+   },
+   "negative": {
+    "type": "content_analysis_summary",
+    "total_count": 18464,
+    "rank": 400,
+    "top_domains": [
+     {
+      "domain": "expressen.se",
+      "count": 1576
+     },
+     {
+      "domain": "cision.com",
+      "count": 1240
+     },
+     {
+      "domain": "dae-yang.online",
+      "count": 784
+     }
+    ],
+    "sentiment_connotations": {
+     "anger": 0,
+     "happiness": 192,
+     "love": 88,
+     "sadness": 0,
+     "share": 64,
+     "fun": 112
+    },
+    "connotation_types": {
+     "positive": 896,
+     "negative": 18464,
+     "neutral": 776
+    },
+    "text_categories": [
+     {
+      "category": null,
+      "count": 5784
+     },
+     {
+      "category": [
+       10108,
+       13691,
+       10013
+      ],
+      "count": 1304
+     },
+     {
+      "category": [
+       10013,
+       10108,
+       13691
+      ],
+      "count": 504
+     }
+    ],
+    "page_categories": [
+     {
+      "category": null,
+      "count": 5848
+     },
+     {
+      "category": [
+       10108,
+       13647,
+       13700
+      ],
+      "count": 1544
+     },
+     {
+      "category": [
+       10017,
+       10142,
+       10769
+      ],
+      "count": 248
+     }
+    ],
+    "page_types": {
+     "blogs": 8256,
+     "organization": 8224,
+     "news": 7080,
+     "message-boards": 104,
+     "ecommerce": 4248
+    },
+    "countries": {
+     "SE": 3296,
+     "US": 2432,
+     "WW": 2352,
+     "DE": 2072,
+     "NL": 880,
+     "DK": 448,
+     "GB": 360,
+     "JP": 328,
+     "FR": 240,
+     "CH": 176
+    },
+    "languages": {
+     "en": 6192,
+     "sv": 5408,
+     "de": 2600,
+     "nl": 2336,
+     "da": 720,
+     "fr": 392,
+     "es": 272,
+     "ja": 216,
+     "it": 120,
+     "pl": 64
+    }
+   },
+   "neutral": {
+    "type": "content_analysis_summary",
+    "total_count": 49192,
+    "rank": 399,
+    "top_domains": [
+     {
+      "domain": "freizeitmonster.de",
+      "count": 2984
+     },
+     {
+      "domain": "carousell.sg",
+      "count": 488
+     },
+     {
+      "domain": "theramenrater.com",
+      "count": 400
+     }
+    ],
+    "sentiment_connotations": {
+     "anger": 0,
+     "happiness": 56,
+     "love": 56,
+     "sadness": 0,
+     "share": 0,
+     "fun": 3264
+    },
+    "connotation_types": {
+     "positive": 25384,
+     "negative": 776,
+     "neutral": 49192
+    },
+    "text_categories": [
+     {
+      "category": null,
+      "count": 3720
+     },
+     {
+      "category": [
+       10108,
+       13691,
+       10013
+      ],
+      "count": 3488
+     },
+     {
+      "category": [
+       10020,
+       10015,
+       10128
+      ],
+      "count": 2992
+     }
+    ],
+    "page_categories": [
+     {
+      "category": null,
+      "count": 16576
+     },
+     {
+      "category": [
+       10108,
+       10020,
+       10169
+      ],
+      "count": 248
+     },
+     {
+      "category": [
+       10108,
+       10020,
+       10169
+      ],
+      "count": 248
+     }
+    ],
+    "page_types": {
+     "blogs": 33912,
+     "organization": 25688,
+     "news": 7696,
+     "message-boards": 384,
+     "ecommerce": 9424
+    },
+    "countries": {
+     "US": 11424,
+     "DE": 5384,
+     "WW": 5312,
+     "GB": 1968,
+     "JP": 1904,
+     "AU": 1128,
+     "CA": 816,
+     "SG": 624,
+     "NL": 608,
+     "IN": 472
+    },
+    "languages": {
+     "en": 41080,
+     "de": 6336,
+     "nl": 824,
+     "da": 240,
+     "it": 248,
+     "sv": 168,
+     "pl": 136,
+     "fi": 64,
+     "ja": 56,
+     "tr": 40
+    }
+   }
+  },
+  "sentiment_connotation_distribution": {
+   "anger": {
+    "type": "content_analysis_summary",
+    "total_count": 0,
+    "rank": 0,
+    "top_domains": null,
+    "sentiment_connotations": {
+     "anger": 0,
+     "happiness": 0,
+     "love": 0,
+     "sadness": 0,
+     "share": 0,
+     "fun": 0
+    },
+    "connotation_types": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0
+    },
+    "text_categories": null,
+    "page_categories": null,
+    "page_types": null,
+    "countries": null,
+    "languages": null
+   },
+   "happiness": {
+    "type": "content_analysis_summary",
+    "total_count": 1320,
+    "rank": 259,
+    "top_domains": [
+     {
+      "domain": "buypinnaclesystems814959.blogspot.com",
+      "count": 232
+     },
+     {
+      "domain": "starngage.com",
+      "count": 48
+     },
+     {
+      "domain": "storm.mg",
+      "count": 48
+     }
+    ],
+    "sentiment_connotations": {
+     "anger": 0,
+     "happiness": 1320,
+     "love": 8,
+     "sadness": 0,
+     "share": 0,
+     "fun": 8
+    },
+    "connotation_types": {
+     "positive": 960,
+     "negative": 192,
+     "neutral": 56
+    },
+    "text_categories": [
+     {
+      "category": null,
+      "count": 288
+     },
+     {
+      "category": [
+       10108,
+       10584,
+       10013
+      ],
+      "count": 216
+     },
+     {
+      "category": [
+       10013,
+       10109,
+       13560
+      ],
+      "count": 112
+     }
+    ],
+    "page_categories": [
+     {
+      "category": null,
+      "count": 376
+     },
+     {
+      "category": [
+       10013,
+       10109,
+       13560
+      ],
+      "count": 72
+     },
+     {
+      "category": [
+       10013,
+       10109,
+       13560
+      ],
+      "count": 48
+     }
+    ],
+    "page_types": {
+     "blogs": 504,
+     "organization": 800,
+     "news": 256,
+     "message-boards": null,
+     "ecommerce": 584
+    },
+    "countries": {
+     "DE": 112,
+     "JP": 96,
+     "US": 96,
+     "WW": 56,
+     "GB": 48,
+     "MG": 48,
+     "AT": 32,
+     "FR": 24,
+     "NL": 24,
+     "AU": 16
+    },
+    "languages": {
+     "ja": 720,
+     "en": 456,
+     "de": 144,
+     "fr": 16,
+     "nl": 16,
+     "pl": 8,
+     "ru": 8
+    }
+   },
+   "love": {
+    "type": "content_analysis_summary",
+    "total_count": 1064,
+    "rank": 239,
+    "top_domains": [
+     {
+      "domain": "spreadshirt.de",
+      "count": 80
+     },
+     {
+      "domain": "plakaty.de",
+      "count": 56
+     },
+     {
+      "domain": "spreadshirt.ch",
+      "count": 56
+     }
+    ],
+    "sentiment_connotations": {
+     "anger": 0,
+     "happiness": 8,
+     "love": 1064,
+     "sadness": 0,
+     "share": 0,
+     "fun": 0
+    },
+    "connotation_types": {
+     "positive": 952,
+     "negative": 88,
+     "neutral": 56
+    },
+    "text_categories": [
+     {
+      "category": [
+       10017,
+       10142,
+       10769
+      ],
+      "count": 56
+     },
+     {
+      "category": [
+       10017,
+       10142,
+       10769
+      ],
+      "count": 64
+     },
+     {
+      "category": null,
+      "count": 40
+     }
+    ],
+    "page_categories": [
+     {
+      "category": null,
+      "count": 120
+     },
+     {
+      "category": [
+       10013,
+       10108,
+       13691
+      ],
+      "count": 16
+     },
+     {
+      "category": [
+       10015,
+       10135,
+       10013
+      ],
+      "count": 16
+     }
+    ],
+    "page_types": {
+     "blogs": 440,
+     "organization": 464,
+     "news": 40,
+     "message-boards": null,
+     "ecommerce": 592
+    },
+    "countries": {
+     "DE": 272,
+     "WW": 96,
+     "JP": 88,
+     "CH": 80,
+     "US": 64,
+     "FR": 56,
+     "BE": 40,
+     "NL": 40,
+     "AT": 32,
+     "FM": 16
+    },
+    "languages": {
+     "de": 456,
+     "en": 280,
+     "fr": 208,
+     "nl": 56,
+     "ja": 48,
+     "pl": 16,
+     "tr": 8
+    }
+   },
+   "sadness": {
+    "type": "content_analysis_summary",
+    "total_count": 88,
+    "rank": 72,
+    "top_domains": [
+     {
+      "domain": "123movieseries.com",
+      "count": 32
+     },
+     {
+      "domain": "sugoimart.com",
+      "count": 24
+     },
+     {
+      "domain": "123moviesflix.co",
+      "count": 16
+     }
+    ],
+    "sentiment_connotations": {
+     "anger": 0,
+     "happiness": 0,
+     "love": 0,
+     "sadness": 88,
+     "share": 0,
+     "fun": 0
+    },
+    "connotation_types": {
+     "positive": 88,
+     "negative": 0,
+     "neutral": 0
+    },
+    "text_categories": [
+     {
+      "category": [
+       10108,
+       10015,
+       10135
+      ],
+      "count": 48
+     },
+     {
+      "category": [
+       10020,
+       10013,
+       10108
+      ],
+      "count": 24
+     },
+     {
+      "category": [
+       10108,
+       10008,
+       13665
+      ],
+      "count": 24
+     }
+    ],
+    "page_categories": [
+     {
+      "category": [
+       10013,
+       10103,
+       10562
+      ],
+      "count": 32
+     },
+     {
+      "category": null,
+      "count": 16
+     },
+     {
+      "category": [
+       10004,
+       10013,
+       10103
+      ],
+      "count": 8
+     }
+    ],
+    "page_types": {
+     "blogs": 64,
+     "organization": 24,
+     "news": null,
+     "message-boards": null,
+     "ecommerce": 24
+    },
+    "countries": {
+     "CO": 16,
+     "IS": 16,
+     "WW": 16,
+     "US": 8
+    },
+    "languages": {
+     "en": 88
+    }
+   },
+   "share": {
+    "type": "content_analysis_summary",
+    "total_count": 232,
+    "rank": 0,
+    "top_domains": [
+     {
+      "domain": "travellingtom.com",
+      "count": 40
+     },
+     {
+      "domain": "idiyas.com",
+      "count": 24
+     },
+     {
+      "domain": "kantenna.com",
+      "count": 16
+     }
+    ],
+    "sentiment_connotations": {
+     "anger": 0,
+     "happiness": 0,
+     "love": 0,
+     "sadness": 0,
+     "share": 232,
+     "fun": 0
+    },
+    "connotation_types": {
+     "positive": 168,
+     "negative": 64,
+     "neutral": 0
+    },
+    "text_categories": [
+     {
+      "category": [
+       10017,
+       10142,
+       10769
+      ],
+      "count": 40
+     },
+     {
+      "category": [
+       10108,
+       10012,
+       10098
+      ],
+      "count": 32
+     },
+     {
+      "category": [
+       10020,
+       10108,
+       10112
+      ],
+      "count": 24
+     }
+    ],
+    "page_categories": [
+     {
+      "category": null,
+      "count": 96
+     },
+     {
+      "category": [
+       10018,
+       10163,
+       10871
+      ],
+      "count": 16
+     },
+     {
+      "category": [
+       10009
+      ],
+      "count": 8
+     }
+    ],
+    "page_types": {
+     "blogs": 136,
+     "organization": 120,
+     "news": 104,
+     "message-boards": null,
+     "ecommerce": 8
+    },
+    "countries": {
+     "US": 64,
+     "GB": 48,
+     "AU": 8,
+     "CA": 8,
+     "DE": 8,
+     "ES": 8,
+     "IN": 8,
+     "JP": 8,
+     "NG": 8,
+     "ZA": 8
+    },
+    "languages": {
+     "en": 216,
+     "es": 16
+    }
+   },
+   "fun": {
+    "type": "content_analysis_summary",
+    "total_count": 6056,
+    "rank": 324,
+    "top_domains": [
+     {
+      "domain": "freizeitmonster.de",
+      "count": 2968
+     },
+     {
+      "domain": "sushihaus-dellbrueck.de",
+      "count": 176
+     },
+     {
+      "domain": "superlekker.es",
+      "count": 112
+     }
+    ],
+    "sentiment_connotations": {
+     "anger": 0,
+     "happiness": 8,
+     "love": 0,
+     "sadness": 0,
+     "share": 0,
+     "fun": 6056
+    },
+    "connotation_types": {
+     "positive": 4888,
+     "negative": 112,
+     "neutral": 3264
+    },
+    "text_categories": [
+     {
+      "category": [
+       10020,
+       10015,
+       10128
+      ],
+      "count": 2712
+     },
+     {
+      "category": [
+       10020,
+       10015,
+       10128
+      ],
+      "count": 448
+     },
+     {
+      "category": [
+       10015,
+       10128,
+       10679
+      ],
+      "count": 336
+     }
+    ],
+    "page_categories": [
+     {
+      "category": null,
+      "count": 728
+     },
+     {
+      "category": [
+       10108,
+       10020,
+       10169
+      ],
+      "count": 464
+     },
+     {
+      "category": [
+       10108,
+       10020,
+       10169
+      ],
+      "count": 384
+     }
+    ],
+    "page_types": {
+     "blogs": 4920,
+     "organization": 4576,
+     "news": 568,
+     "message-boards": 8,
+     "ecommerce": 776
+    },
+    "countries": {
+     "DE": 3872,
+     "US": 264,
+     "NL": 192,
+     "ES": 120,
+     "JP": 120,
+     "WW": 120,
+     "FR": 104,
+     "CH": 80,
+     "AT": 72,
+     "GB": 48
+    },
+    "languages": {
+     "de": 4336,
+     "en": 776,
+     "ja": 472,
+     "nl": 192,
+     "fr": 128,
+     "es": 88,
+     "it": 56,
+     "ca": 8
+    }
+   }
+  }
+ }
+}

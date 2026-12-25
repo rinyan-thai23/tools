@@ -1,0 +1,418 @@
+{
+ "id": "l10",
+ "path": "dataforseo_labs/google/historical_keyword_data/live",
+ "request": {
+  "keywords": [
+   "ryokan",
+   "japan ramen",
+   "kimono rental japan",
+   "dagashi"
+  ],
+  "location_code": 2840,
+  "language_code": "en"
+ },
+ "status": "Ok.",
+ "cost": 0.01248,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "se_type": "google",
+  "location_code": 2840,
+  "language_code": "en",
+  "items_count": 4,
+  "items": [
+   {
+    "se_type": "google",
+    "keyword": "dagashi",
+    "location_code": 2840,
+    "language_code": "en",
+    "history": [
+     {
+      "year": 2026,
+      "month": 11,
+      "keyword_info": {
+       "se_type": "google",
+       "last_updated_time": "2026-12-10 11:21:56 +00:00",
+       "competition": 0.11,
+       "competition_level": "LOW",
+       "cpc": 2.65,
+       "search_volume": 1300,
+       "low_top_of_page_bid": 0.82,
+       "high_top_of_page_bid": 4,
+       "categories": [
+        10013,
+        13417,
+        13518
+       ],
+       "monthly_searches": [
+        {
+         "year": 2026,
+         "month": 11,
+         "search_volume": 1000
+        },
+        {
+         "year": 2026,
+         "month": 10,
+         "search_volume": 1000
+        },
+        {
+         "year": 2026,
+         "month": 9,
+         "search_volume": 1300
+        }
+       ],
+       "search_volume_trend": {
+        "monthly": 0,
+        "quarterly": -23,
+        "yearly": -23
+       }
+      }
+     },
+     {
+      "year": 2026,
+      "month": 10,
+      "keyword_info": {
+       "se_type": "google",
+       "last_updated_time": "2026-11-12 09:49:47 +00:00",
+       "competition": 0.08,
+       "competition_level": "LOW",
+       "cpc": 0.84,
+       "search_volume": 1300,
+       "low_top_of_page_bid": 0.78,
+       "high_top_of_page_bid": 4.69,
+       "categories": [
+        10013,
+        13417,
+        13518
+       ],
+       "monthly_searches": [
+        {
+         "year": 2026,
+         "month": 10,
+         "search_volume": 1000
+        },
+        {
+         "year": 2026,
+         "month": 9,
+         "search_volume": 1300
+        },
+        {
+         "year": 2026,
+         "month": 8,
+         "search_volume": 1300
+        }
+       ],
+       "search_volume_trend": {
+        "monthly": -23,
+        "quarterly": -23,
+        "yearly": -23
+       }
+      }
+     },
+     {
+      "year": 2026,
+      "month": 9,
+      "keyword_info": {
+       "se_type": "google",
+       "last_updated_time": "2026-10-15 11:20:52 +00:00",
+       "competition": 0.1,
+       "competition_level": "LOW",
+       "cpc": 0.36,
+       "search_volume": 1300,
+       "low_top_of_page_bid": 0.54,
+       "high_top_of_page_bid": 1.79,
+       "categories": [
+        10013,
+        13417,
+        13518
+       ],
+       "monthly_searches": [
+        {
+         "year": 2026,
+         "month": 9,
+         "search_volume": 1300
+        },
+        {
+         "year": 2026,
+         "month": 8,
+         "search_volume": 1300
+        },
+        {
+         "year": 2026,
+         "month": 7,
+         "search_volume": 1300
+        }
+       ],
+       "search_volume_trend": {
+        "monthly": 0,
+        "quarterly": 0,
+        "yearly": 0
+       }
+      }
+     }
+    ]
+   },
+   {
+    "se_type": "google",
+    "keyword": "japan ramen",
+    "location_code": 2840,
+    "language_code": "en",
+    "history": [
+     {
+      "year": 2026,
+      "month": 11,
+      "keyword_info": {
+       "se_type": "google",
+       "last_updated_time": "2026-12-15 11:09:07 +00:00",
+       "competition": 0.59,
+       "competition_level": "MEDIUM",
+       "cpc": 0.49,
+       "search_volume": 22200,
+       "low_top_of_page_bid": 0.28,
+       "high_top_of_page_bid": 1.8,
+       "categories": [
+        10015,
+        10015,
+        10128
+       ],
+       "monthly_searches": [
+        {
+         "year": 2026,
+         "month": 11,
+         "search_volume": 18100
+        },
+        {
+         "year": 2026,
+         "month": 10,
+         "search_volume": 18100
+        },
+        {
+         "year": 2026,
+         "month": 9,
+         "search_volume": 18100
+        }
+       ],
+       "search_volume_trend": {
+        "monthly": 0,
+        "quarterly": 0,
+        "yearly": -33
+       }
+      }
+     },
+     {
+      "year": 2026,
+      "month": 10,
+      "keyword_info": {
+       "se_type": "google",
+       "last_updated_time": "2026-11-21 22:48:36 +00:00",
+       "competition": 0.51,
+       "competition_level": "MEDIUM",
+       "cpc": 0.39,
+       "search_volume": 22200,
+       "low_top_of_page_bid": 0.21,
+       "high_top_of_page_bid": 1.8,
+       "categories": [
+        10015,
+        10015,
+        10128
+       ],
+       "monthly_searches": [
+        {
+         "year": 2026,
+         "month": 10,
+         "search_volume": 18100
+        },
+        {
+         "year": 2026,
+         "month": 9,
+         "search_volume": 18100
+        },
+        {
+         "year": 2026,
+         "month": 8,
+         "search_volume": 18100
+        }
+       ],
+       "search_volume_trend": {
+        "monthly": 0,
+        "quarterly": 0,
+        "yearly": -33
+       }
+      }
+     },
+     {
+      "year": 2026,
+      "month": 9,
+      "keyword_info": {
+       "se_type": "google",
+       "last_updated_time": "2026-10-19 14:16:22 +00:00",
+       "competition": 0.43,
+       "competition_level": "MEDIUM",
+       "cpc": 0.3,
+       "search_volume": 27100,
+       "low_top_of_page_bid": 0.24,
+       "high_top_of_page_bid": 1.8,
+       "categories": [
+        10015,
+        10015,
+        10128
+       ],
+       "monthly_searches": [
+        {
+         "year": 2026,
+         "month": 9,
+         "search_volume": 18100
+        },
+        {
+         "year": 2026,
+         "month": 8,
+         "search_volume": 22200
+        },
+        {
+         "year": 2026,
+         "month": 7,
+         "search_volume": 18100
+        }
+       ],
+       "search_volume_trend": {
+        "monthly": -18,
+        "quarterly": 0,
+        "yearly": -45
+       }
+      }
+     }
+    ]
+   },
+   {
+    "se_type": "google",
+    "keyword": "kimono rental japan",
+    "location_code": 2840,
+    "language_code": "en",
+    "history": [
+     {
+      "year": 2026,
+      "month": 11,
+      "keyword_info": {
+       "se_type": "google",
+       "last_updated_time": "2026-12-16 03:48:38 +00:00",
+       "competition": 0.16,
+       "competition_level": "LOW",
+       "cpc": 0.69,
+       "search_volume": 390,
+       "low_top_of_page_bid": 0.21,
+       "high_top_of_page_bid": 1.07,
+       "categories": [
+        10015,
+        10135,
+        10719
+       ],
+       "monthly_searches": [
+        {
+         "year": 2026,
+         "month": 11,
+         "search_volume": 210
+        },
+        {
+         "year": 2026,
+         "month": 10,
+         "search_volume": 210
+        },
+        {
+         "year": 2026,
+         "month": 9,
+         "search_volume": 260
+        }
+       ],
+       "search_volume_trend": {
+        "monthly": 0,
+        "quarterly": -19,
+        "yearly": -34
+       }
+      }
+     },
+     {
+      "year": 2026,
+      "month": 10,
+      "keyword_info": {
+       "se_type": "google",
+       "last_updated_time": "2026-11-22 17:48:42 +00:00",
+       "competition": 0.19,
+       "competition_level": "LOW",
+       "cpc": 1.85,
+       "search_volume": 480,
+       "low_top_of_page_bid": 0.45,
+       "high_top_of_page_bid": 1.57,
+       "categories": [
+        10015,
+        10135,
+        10719
+       ],
+       "monthly_searches": [
+        {
+         "year": 2026,
+         "month": 10,
+         "search_volume": 210
+        },
+        {
+         "year": 2026,
+         "month": 9,
+         "search_volume": 260
+        },
+        {
+         "year": 2026,
+         "month": 8,
+         "search_volume": 390
+        }
+       ],
+       "search_volume_trend": {
+        "monthly": -19,
+        "quarterly": -46,
+        "yearly": -56
+       }
+      }
+     },
+     {
+      "year": 2026,
+      "month": 8,
+      "keyword_info": {
+       "se_type": "google",
+       "last_updated_time": "2026-09-14 17:07:19 +00:00",
+       "competition": 0.08,
+       "competition_level": "LOW",
+       "cpc": 1.83,
+       "search_volume": 480,
+       "low_top_of_page_bid": 0.33,
+       "high_top_of_page_bid": 0.96,
+       "categories": [
+        10015,
+        10135,
+        10719
+       ],
+       "monthly_searches": [
+        {
+         "year": 2026,
+         "month": 8,
+         "search_volume": 390
+        },
+        {
+         "year": 2026,
+         "month": 7,
+         "search_volume": 320
+        },
+        {
+         "year": 2026,
+         "month": 6,
+         "search_volume": 590
+        }
+       ],
+       "search_volume_trend": {
+        "monthly": 22,
+        "quarterly": -34,
+        "yearly": 0
+       }
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

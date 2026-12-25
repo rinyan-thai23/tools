@@ -1,0 +1,169 @@
+{
+ "id": "s02a",
+ "path": "serp/google/maps/live/advanced",
+ "request": {
+  "keyword": "ryokan",
+  "location_code": 2392,
+  "language_code": "en",
+  "depth": 20
+ },
+ "status": "Ok.",
+ "cost": 0.002,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "ryokan",
+  "type": "maps",
+  "se_domain": "google.com",
+  "location_code": 2392,
+  "language_code": "en",
+  "check_url": "https://google.co.jp/maps/search/ryokan/@36.204824,138.252924,4z?hl=en&gl=JP&uule=w+CAIQIFISCS8Zf9cPTmc0EURSZnzUdUL1",
+  "datetime": "2026-12-25 07:31:41 +00:00",
+  "spell": null,
+  "refinement_chips": null,
+  "item_types": [
+   "maps_search"
+  ],
+  "se_results_count": 0,
+  "items_count": 20,
+  "items": [
+   {
+    "type": "maps_search",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "domain": "kuroiwaryokan.com",
+    "title": "Kuroiwa Ryokan",
+    "original_title": "黒岩旅館",
+    "url": "http://kuroiwaryokan.com/",
+    "contact_url": null,
+    "contributor_url": "https://maps.google.com/maps/contrib/102277154932590648388",
+    "book_online_url": null,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.6,
+     "votes_count": 101,
+     "rating_max": null
+    },
+    "hotel_rating": 3,
+    "price_level": null,
+    "snippet": "1248 Nishiuchi, Ueda, Nagano 386-0323",
+    "address": "1248 Nishiuchi, Ueda, Nagano 386-0323",
+    "address_info": {
+     "borough": "Nishiuchi",
+     "address": "1248 Nishiuchi",
+     "city": "Ueda",
+     "zip": "386-0323",
+     "region": "Nagano",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJB2Ds48CmHWARxet917yyckk",
+    "phone": "+81268-44-2428",
+    "total_photos": 528,
+    "category": "Japanese inn",
+    "additional_categories": null,
+    "category_ids": null,
+    "work_hours": null,
+    "feature_id": "0x601da6c0e3ec6007:0x4972b2bcd77debc5",
+    "cid": "5292489036252703685",
+    "latitude": 36.303833,
+    "longitude": 138.13773,
+    "is_claimed": true,
+    "local_justifications": null,
+    "is_directory_item": false
+   },
+   {
+    "type": "maps_search",
+    "rank_group": 2,
+    "rank_absolute": 2,
+    "domain": "www.uematsuya.com",
+    "title": "Uematsuya",
+    "original_title": "信州別所温泉 旅宿 上松や",
+    "url": "http://www.uematsuya.com/",
+    "contact_url": null,
+    "contributor_url": "https://maps.google.com/maps/contrib/110309832490025885727",
+    "book_online_url": null,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.3,
+     "votes_count": 830,
+     "rating_max": null
+    },
+    "hotel_rating": 4,
+    "price_level": null,
+    "snippet": "1628 Besshoonsen, Ueda, Nagano 386-1431",
+    "address": "1628 Besshoonsen, Ueda, Nagano 386-1431",
+    "address_info": {
+     "borough": "Besshoonsen",
+     "address": "1628 Besshoonsen",
+     "city": "Ueda",
+     "zip": "386-1431",
+     "region": "Nagano",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJWTzBh2OhHWARBaaBYDJQ6TE",
+    "phone": "+81268-38-2300",
+    "total_photos": 3505,
+    "category": "Hotel",
+    "additional_categories": [
+     "Japanese inn",
+     "Japanese restaurant",
+     "Resort hotel"
+    ],
+    "category_ids": null,
+    "work_hours": null,
+    "feature_id": "0x601da16387c13c59:0x31e950326081a605",
+    "cid": "3596493954729747973",
+    "latitude": 36.350266999999995,
+    "longitude": 138.154932,
+    "is_claimed": true,
+    "local_justifications": null,
+    "is_directory_item": false
+   },
+   {
+    "type": "maps_search",
+    "rank_group": 3,
+    "rank_absolute": 3,
+    "domain": "www.nanjyoryokan.com",
+    "title": "Nanjyo-Ryokan",
+    "original_title": "別所温泉 南條旅館",
+    "url": "http://www.nanjyoryokan.com/",
+    "contact_url": null,
+    "contributor_url": "https://maps.google.com/maps/contrib/117460227040239785786",
+    "book_online_url": null,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.3,
+     "votes_count": 320,
+     "rating_max": null
+    },
+    "hotel_rating": 3,
+    "price_level": null,
+    "snippet": "212 Besshoonsen, Ueda, Nagano 386-1431",
+    "address": "212 Besshoonsen, Ueda, Nagano 386-1431",
+    "address_info": {
+     "borough": "Besshoonsen",
+     "address": "212 Besshoonsen",
+     "city": "Ueda",
+     "zip": "386-1431",
+     "region": "Nagano",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJFWsK3mGhHWARtDqBzUnY11E",
+    "phone": "+81268-38-2800",
+    "total_photos": 1486,
+    "category": "Hotel",
+    "additional_categories": [
+     "Japanese inn"
+    ],
+    "category_ids": null,
+    "work_hours": null,
+    "feature_id": "0x601da161de0a6b15:0x51d7d849cd813ab4",
+    "cid": "5897420048556964532",
+    "latitude": 36.3492697,
+    "longitude": 138.1594403,
+    "is_claimed": true,
+    "local_justifications": null,
+    "is_directory_item": false
+   }
+  ]
+ }
+}

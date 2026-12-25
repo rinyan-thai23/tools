@@ -1,0 +1,154 @@
+{
+ "id": "o02",
+ "path": "on_page/content_parsing/live",
+ "request": {
+  "url": "https://www.japan.travel/en/"
+ },
+ "status": "Ok.",
+ "cost": 0.00015,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "crawl_progress": "finished",
+  "crawl_status": null,
+  "items_count": 1,
+  "items": [
+   {
+    "type": "content_parsing_element",
+    "fetch_time": "2026-12-25 07:34:19 +00:00",
+    "status_code": 200,
+    "page_content": {
+     "header": {
+      "primary_content": null,
+      "secondary_content": [
+       {
+        "url": "https://www.japan.travel/de/de/reisebranche-und-medien/",
+        "urls": [
+         {
+          "url": "https://www.japan.travel/de/de/reisebranche-und-medien/",
+          "anchor_text": "Kontakt für Reiseprofis und Medien"
+         }
+        ]
+       },
+       {
+        "url": "https://www.japanmeetings.org/",
+        "urls": [
+         {
+          "url": "https://www.japanmeetings.org/",
+          "anchor_text": "Meetings & Events"
+         }
+        ]
+       },
+       {
+        "url": "https://www.japan.travel/de/de/destinations/hokkaido/hokkaido/sapporo-and-around/",
+        "urls": [
+         {
+          "url": "https://www.japan.travel/de/de/destinations/hokkaido/hokkaido/sapporo-and-around/",
+          "anchor_text": "Sapporo & Umgebung"
+         }
+        ]
+       }
+      ],
+      "table_content": null
+     },
+     "footer": null,
+     "main_topic": [
+      {
+       "h_title": "Wichtiger Hinweis",
+       "main_title": "${v.title}",
+       "author": null,
+       "language": "de",
+       "level": 2,
+       "primary_content": [
+        {
+         "url": null,
+         "urls": null
+        },
+        {
+         "url": null,
+         "urls": null
+        }
+       ],
+       "secondary_content": [
+        {
+         "url": "https://asset.japan.travel/image/upload/v1776649369/pdf/260414_To_All_Passengers_Regarding_Bringing_Power_Banks_on_Board_En.pdf",
+         "urls": [
+          {
+           "url": "https://asset.japan.travel/image/upload/v1776649369/pdf/260414_To_All_Passengers_Regarding_Bringing_Power_Banks_on_Board_En.pdf",
+           "anchor_text": "To All Passengers: Regarding Bringing Power Banks on Board"
+          }
+         ]
+        },
+        {
+         "url": "https://www.japan.travel/en/news/JapanSafeTravel",
+         "urls": [
+          {
+           "url": "https://www.japan.travel/en/news/JapanSafeTravel",
+           "anchor_text": "Japan Safe Travel Information"
+          }
+         ]
+        }
+       ],
+       "table_content": null
+      }
+     ],
+     "secondary_topic": [
+      {
+       "h_title": "${v.title}",
+       "main_title": "${v.title}",
+       "author": null,
+       "language": "de",
+       "level": 2,
+       "primary_content": null,
+       "secondary_content": [
+        {
+         "url": null,
+         "urls": null
+        }
+       ],
+       "table_content": null
+      },
+      {
+       "h_title": "${v.title}",
+       "main_title": "${v.title}",
+       "author": null,
+       "language": "de",
+       "level": 2,
+       "primary_content": null,
+       "secondary_content": [
+        {
+         "url": null,
+         "urls": null
+        },
+        {
+         "url": null,
+         "urls": null
+        }
+       ],
+       "table_content": null
+      },
+      {
+       "h_title": "Planning a Trip to Japan?",
+       "main_title": "${v.title}",
+       "author": null,
+       "language": "de",
+       "level": 2,
+       "primary_content": [
+        {
+         "url": null,
+         "urls": null
+        }
+       ],
+       "secondary_content": null,
+       "table_content": null
+      }
+     ],
+     "ratings": null,
+     "offers": null,
+     "comments": null,
+     "contacts": null
+    },
+    "page_as_markdown": null
+   }
+  ]
+ }
+}

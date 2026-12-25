@@ -1,0 +1,80 @@
+{
+ "id": "a03",
+ "path": "app_data/google/app_reviews/task_post",
+ "request": {
+  "app_id": "com.navitime.inbound.walk",
+  "location_code": 2840,
+  "language_code": "en",
+  "depth": 10
+ },
+ "status": "Ok.",
+ "cost": 0.00075,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "app_id": "com.navitime.inbound.walk",
+  "type": "reviews",
+  "se_domain": "play.google.com",
+  "location_code": 2840,
+  "language_code": "en",
+  "check_url": "https://play.google.com/store/apps/details?id=com.navitime.inbound.walk&hl=en&gl=us&showAllReviews=true",
+  "datetime": "2026-12-25 07:38:43 +00:00",
+  "rating": {
+   "rating_type": "Max5",
+   "value": 4.2,
+   "votes_count": 14557,
+   "rating_max": 5
+  },
+  "reviews_count": 14557,
+  "items_count": 150,
+  "items": [
+   {
+    "type": "google_play_reviews_search",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "position": "left",
+    "version": "12.2.5",
+    "rating": {
+     "rating_type": "Max5",
+     "value": 1,
+     "votes_count": null,
+     "rating_max": 5
+    },
+    "timestamp": "2026-10-09 01:22:54 +00:00",
+    "id": "0411bc75-ed9c-4768-a3a1-b5d88c791a4e",
+    "helpful_count": 11
+   },
+   {
+    "type": "google_play_reviews_search",
+    "rank_group": 2,
+    "rank_absolute": 2,
+    "position": "left",
+    "version": "13.0.0",
+    "rating": {
+     "rating_type": "Max5",
+     "value": 1,
+     "votes_count": null,
+     "rating_max": 5
+    },
+    "timestamp": "2026-11-25 05:06:52 +00:00",
+    "id": "39644694-542d-42a4-9820-c77c6e7e52b7",
+    "helpful_count": 3
+   },
+   {
+    "type": "google_play_reviews_search",
+    "rank_group": 3,
+    "rank_absolute": 3,
+    "position": "left",
+    "version": "12.3.3",
+    "rating": {
+     "rating_type": "Max5",
+     "value": 1,
+     "votes_count": null,
+     "rating_max": 5
+    },
+    "timestamp": "2026-11-18 15:52:16 +00:00",
+    "id": "ca9fe6f4-5401-48a2-8cc3-49b9e953f90e",
+    "helpful_count": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "i02",
+ "path": "ai_optimization/chat_gpt/llm_responses/live",
+ "request": {
+  "user_prompt": "I'm planning my first trip to Japan and want to avoid crowds. Which regional towns, where should I stay and eat, and what experiences or souvenirs? Keep it short.",
+  "model_name": "gpt-5.5"
+ },
+ "status": "Ok.",
+ "cost": 0.017385,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "model_name": "gpt-5.5-2026-04-23",
+  "input_tokens": 51,
+  "output_tokens": 551,
+  "reasoning_tokens": 38,
+  "web_search": false,
+  "money_spent": 0.016785,
+  "datetime": "2026-12-25 07:40:57 +00:00",
+  "items": [
+   {
+    "type": "reasoning",
+    "sections": [
+     {
+      "type": "summary_text"
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "sections": [
+     {
+      "type": "text",
+      "annotations": null
+     }
+    ]
+   }
+  ],
+  "fan_out_queries": null,
+  "search_results": null
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "e03",
+ "path": "business_data/google/my_business_info/live",
+ "request": {
+  "keyword": "cid:10000494920889307185",
+  "location_code": 2392,
+  "language_code": "en"
+ },
+ "status": "Ok.",
+ "cost": 0.0054,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "cid:10000494920889307185",
+  "se_domain": "google.com",
+  "location_code": 2392,
+  "language_code": "en",
+  "check_url": "https://www.google.com/maps?cid=10000494920889307185&hl=en&gl=JP",
+  "datetime": "2026-12-25 07:40:09 +00:00",
+  "item_types": [
+   "google_business_info"
+  ],
+  "items_count": 1,
+  "items": [
+   {
+    "type": "google_business_info",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "position": "left",
+    "title": "Isuzu-so",
+    "original_title": "伊鈴荘",
+    "description": "Pared-back rooms in an unassuming inn overlooking a bay, featuring kaiseki dining & an onsen.",
+    "category": "Japanese inn",
+    "category_ids": null,
+    "additional_categories": [
+     "Hotel"
+    ],
+    "cid": "10000494920889307185",
+    "feature_id": "0x60175f246ea24c25:0x8ac8e52549b49031",
+    "address": "781-1 Kakisaki, Shimoda, Shizuoka 415-0013",
+    "address_info": {
+     "borough": "Kakisaki",
+     "address": "781-1 Kakisaki",
+     "city": "Shimoda",
+     "zip": "415-0013",
+     "region": "Shizuoka",
+     "country_code": "JP"
+    },
+    "place_id": "ChIJJUyibiRfF2ARMZC0SSXlyIo",
+    "phone": "+81558-22-3886",
+    "url": "https://www.isuzusou.com/",
+    "contact_url": null,
+    "contributor_url": null,
+    "book_online_url": null,
+    "domain": "www.isuzusou.com",
+    "total_photos": 35,
+    "snippet": "781-1 Kakisaki, Shimoda, Shizuoka 415-0013",
+    "latitude": 34.673185,
+    "longitude": 138.9748471,
+    "is_claimed": false,
+    "questions_and_answers_count": null,
+    "attributes": null,
+    "place_topics": {
+     "Futon sheets": 3,
+     "sound of waves": 2,
+     "Mold": 4,
+     "In-room dining": 2,
+     "sashimi": 3,
+     "sea": 6,
+     "Customer reviews": 2,
+     "B&B": 2,
+     "Staff service": 2,
+     "location": 2
+    },
+    "rating": {
+     "rating_type": "Max5",
+     "value": 2.9,
+     "votes_count": 31,
+     "rating_max": null
+    },
+    "hotel_rating": 3,
+    "price_level": null,
+    "people_also_search": null,
+    "work_time": null,
+    "popular_times": null,
+    "local_business_links": null,
+    "is_directory_item": false,
+    "directory": null,
+    "services": null
+   }
+  ]
+ }
+}

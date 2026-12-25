@@ -1,0 +1,63 @@
+{
+ "id": "s06",
+ "path": "serp/google/autocomplete/live/advanced",
+ "request": {
+  "keyword": "japan trip",
+  "location_code": 2840,
+  "language_code": "en"
+ },
+ "status": "Ok.",
+ "cost": 0.002,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "japan trip",
+  "type": "autocomplete",
+  "se_domain": "google.com",
+  "location_code": 2840,
+  "language_code": "en",
+  "check_url": "https://www.google.com/search?q=japan+trip&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+  "datetime": "2026-12-25 07:33:19 +00:00",
+  "spell": null,
+  "refinement_chips": null,
+  "item_types": [
+   "autocomplete"
+  ],
+  "se_results_count": 0,
+  "items_count": 15,
+  "items": [
+   {
+    "type": "autocomplete",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "relevance": 900,
+    "suggestion": "japan trip cost",
+    "suggestion_type": "QUERY",
+    "search_query_url": "https://www.google.com/search?q=japan+trip+cost&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+    "thumbnail_url": null,
+    "highlighted": null
+   },
+   {
+    "type": "autocomplete",
+    "rank_group": 2,
+    "rank_absolute": 2,
+    "relevance": 601,
+    "suggestion": "japan trip planner",
+    "suggestion_type": "QUERY",
+    "search_query_url": "https://www.google.com/search?q=japan+trip+planner&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+    "thumbnail_url": null,
+    "highlighted": null
+   },
+   {
+    "type": "autocomplete",
+    "rank_group": 3,
+    "rank_absolute": 3,
+    "relevance": 600,
+    "suggestion": "japan trip cost for 2 people",
+    "suggestion_type": "QUERY",
+    "search_query_url": "https://www.google.com/search?q=japan+trip+cost+for+2+people&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+    "thumbnail_url": null,
+    "highlighted": null
+   }
+  ]
+ }
+}

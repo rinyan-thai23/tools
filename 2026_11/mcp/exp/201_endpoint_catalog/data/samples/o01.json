@@ -1,0 +1,214 @@
+{
+ "id": "o01",
+ "path": "on_page/instant_pages",
+ "request": {
+  "url": "https://www.japan.travel/en/"
+ },
+ "status": "Ok.",
+ "cost": 0.00015,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "crawl_progress": "finished",
+  "crawl_status": null,
+  "crawl_gateway_address": "168.119.99.192",
+  "items_count": 1,
+  "items": [
+   {
+    "resource_type": "html",
+    "status_code": 200,
+    "location": null,
+    "url": "https://www.japan.travel/de/de/",
+    "meta": {
+     "title": "Die Japan National Tourism Organization (Nationale Tourismusorganisation Japans)",
+     "charset": 65001,
+     "follow": true,
+     "generator": null,
+     "htags": {
+      "h2": [
+       "${v.title}",
+       "${v.title}",
+       "Planning a Trip to Japan?"
+      ],
+      "h1": [
+       "Travel Japan - Der offizielle Japan Reiseführer"
+      ],
+      "h4": [
+       "Gastautorenbeitrag im JNTO-Blog",
+       "Von der GREEN x EXPO 2027 für die Japanreise inspirieren lassen",
+       "Gastautorenbeitrag im JNTO-Blog"
+      ]
+     },
+     "description": "Die offizielle Website der Japan National Tourism Organization ist der ultimative Infospot für Japan, mit Touristeninformationen für Tokyo, Kyoto, Osaka, Hiroshima, Hokkaido und andere beliebte Reiseziele in Japan. Wir bieten eine Vielfalt …",
+     "favicon": "https://www.japan.travel/static/favicon.992861e8417e.ico",
+     "meta_keywords": null,
+     "canonical": "https://www.japan.travel/de/de/",
+     "internal_links_count": 398,
+     "external_links_count": 32,
+     "inbound_links_count": 0,
+     "images_count": 62,
+     "images_size": 0,
+     "scripts_count": 6,
+     "scripts_size": 0,
+     "stylesheets_count": 0,
+     "stylesheets_size": 0,
+     "title_length": 80,
+     "description_length": 303,
+     "render_blocking_scripts_count": 0,
+     "render_blocking_stylesheets_count": 2,
+     "cumulative_layout_shift": 0,
+     "meta_title": null,
+     "content": {
+      "plain_text_size": 1899,
+      "plain_text_rate": 0.006877469496847374,
+      "plain_text_word_count": 243,
+      "automated_readability_index": 39.35648148148148,
+      "coleman_liau_readability_index": 21.67868312757201,
+      "dale_chall_readability_index": 14.059702057613169,
+      "flesch_kincaid_readability_index": -34.641249999999985,
+      "smog_readability_index": 27.533962783879772,
+      "description_to_content_consistency": 0.3513513505458832,
+      "title_to_content_consistency": 0.75,
+      "meta_keywords_to_content_consistency": null
+     },
+     "deprecated_tags": null,
+     "duplicate_meta_tags": [
+      "google-site-verification"
+     ],
+     "spell": null,
+     "social_media_tags": {
+      "twitter:card": "summary_large_image",
+      "og:description": "Die offizielle Website der Japan National Tourism Organization ist der ultimative Infospot für Japan, mit Touristeninformationen für Tokyo, Kyoto, Osaka, Hiroshima, Hokkaido und andere beliebte Reiseziele in Japan. Wir bieten eine Vielfalt …",
+      "og:title": "Die Japan National Tourism Organization (Nationale Tourismusorganisation Japans)",
+      "ob:title": "Die Japan National Tourism Organization (Nationale Tourismusorganisation Japans)",
+      "og:type": "website",
+      "og:image": "https://res.cloudinary.com/jnto/image/upload/w_1000,h_667,c_fill,f_auto,fl_lossy,q_auto/c_fill,f_auto,q_auto,fl_lossy/v1516745065/lazyload-placeholder_muhsz3.jpg",
+      "og:site_name": "Japan National Tourism Organization (JNTO)"
+     }
+    },
+    "page_timing": {
+     "time_to_interactive": 16,
+     "dom_complete": 16,
+     "largest_contentful_paint": 0,
+     "first_input_delay": 0,
+     "connection_time": 7,
+     "time_to_secure_connection": 9,
+     "request_sent_time": 0,
+     "waiting_time": 0,
+     "download_time": 0,
+     "duration_time": 16,
+     "fetch_start": 0,
+     "fetch_end": 16
+    },
+    "onpage_score": 89.76,
+    "total_dom_size": 276596,
+    "custom_js_response": null,
+    "custom_js_client_exception": null,
+    "resource_errors": {
+     "errors": [
+      {
+       "line": 5105,
+       "column": 70,
+       "message": "Comment ended with an unexpected character.",
+       "status_code": 501
+      },
+      {
+       "line": 6686,
+       "column": 108,
+       "message": "The tag has been closed unexpectedly.",
+       "status_code": 501
+      }
+     ],
+     "warnings": [
+      {
+       "line": 6,
+       "column": 3,
+       "message": "Has node with more than 60 childs.",
+       "status_code": 1
+      },
+      {
+       "line": 0,
+       "column": 0,
+       "message": "Has more that 1500 nodes.",
+       "status_code": 2
+      }
+     ]
+    },
+    "broken_resources": false,
+    "broken_links": false,
+    "duplicate_title": false,
+    "duplicate_description": false,
+    "duplicate_content": false,
+    "click_depth": 0,
+    "size": 276596,
+    "encoded_size": 0,
+    "total_transfer_size": 0,
+    "fetch_time": "2026-12-25 07:34:18 +00:00",
+    "cache_control": {
+     "cachable": true,
+     "ttl": 1513
+    },
+    "checks": {
+     "no_content_encoding": false,
+     "high_loading_time": false,
+     "from_sitemap": false,
+     "is_redirect": false,
+     "is_4xx_code": false,
+     "is_5xx_code": false,
+     "is_broken": false,
+     "is_www": true,
+     "is_https": true,
+     "is_http": false,
+     "high_waiting_time": false,
+     "has_micromarkup": false,
+     "has_micromarkup_errors": false,
+     "no_doctype": false,
+     "has_html_doctype": true,
+     "canonical": true,
+     "no_encoding_meta_tag": false,
+     "no_h1_tag": false,
+     "https_to_http_links": true,
+     "size_greater_than_3mb": false,
+     "meta_charset_consistency": false,
+     "has_meta_refresh_redirect": false,
+     "has_render_blocking_resources": true,
+     "low_content_rate": true,
+     "high_content_rate": false,
+     "low_character_count": false,
+     "high_character_count": false,
+     "small_page_size": false,
+     "large_page_size": false,
+     "low_readability_rate": true,
+     "irrelevant_description": false,
+     "irrelevant_title": false,
+     "irrelevant_meta_keywords": false,
+     "title_too_long": true,
+     "has_meta_title": false,
+     "title_too_short": false,
+     "deprecated_html_tags": false,
+     "duplicate_meta_tags": true,
+     "duplicate_title_tag": false,
+     "no_image_alt": true,
+     "no_image_title": true,
+     "no_description": false,
+     "no_title": false,
+     "no_favicon": false,
+     "seo_friendly_url": false,
+     "flash": false,
+     "frame": false,
+     "lorem_ipsum": false,
+     "seo_friendly_url_characters_check": true,
+     "seo_friendly_url_dynamic_check": true,
+     "seo_friendly_url_keywords_check": false,
+     "seo_friendly_url_relative_length_check": true
+    },
+    "content_encoding": "gzip",
+    "media_type": "text/html",
+    "server": "nginx",
+    "is_resource": false,
+    "url_length": 31,
+    "relative_url_length": 7,
+    "last_modified": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,404 @@
+{
+ "id": "e09",
+ "path": "business_data/google/hotel_info/live/advanced",
+ "request": {
+  "hotel_identifier": "ChgIns6PyrS8s5PhARoLL2cvMXRzMXMzeDcQAQ",
+  "location_code": 2392,
+  "language_code": "en"
+ },
+ "status": "Ok.",
+ "cost": 0.004,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "hotel_identifier": "ChgIns6PyrS8s5PhARoLL2cvMXRzMXMzeDcQAQ",
+  "location_code": 2392,
+  "language_code": "en",
+  "check_url": "https://www.google.co.jp/travel/hotels/entity/ChgIns6PyrS8s5PhARoLL2cvMXRzMXMzeDcQAQ?hl=en&gl=JP&gws_rd=cr&uule=w+CAIQIFISCS8Zf9cPTmc0EURSZnzUdUL1&ts=CAESCAoCCAMKAggDGiAKAhoAEhoSFAoHCOoPEAwYGhIHCOoPEAwYGxgBMgIQACoJCgU6A1VTRBoA",
+  "datetime": "2026-12-25 07:36:54 +00:00",
+  "title": "Gion Ryokan Karaku",
+  "stars": 4,
+  "stars_description": "4-star hotel",
+  "address": "499 Gionmachi Minamigawa, Higashiyama Ward, Kyoto, 605-0074",
+  "phone": "0755412525",
+  "about": {
+   "description": "Unfussy rooms, some with mountain views, plus a modest restaurant & a garden.",
+   "sub_descriptions": [
+    "Offering views of the Higashiyama mountains, this relaxed hotel is a 1-minute walk from the Yasaka Shrine and a 10-minute walk from Gion-Shijo train station.",
+    "Unassuming rooms with tatami floors offer futons and traditional short-legged tables, as well as Wi-Fi, flat-screen TVs and safes. Some offer mountain or city views.",
+    "Amenities include a casual restaurant and a garden. Both parking and breakfast are available."
+   ],
+   "check_in_time": null,
+   "check_out_time": null,
+   "full_address": "Gion Ryokan Karaku, 499 Gionmachi Minamigawa, Higashiyama Ward, Kyoto, 605-0074",
+   "domain": "www.gion-karaku.com",
+   "url": "https://www.gion-karaku.com/",
+   "amenities": [
+    {
+     "category": "internet",
+     "category_label": "Internet",
+     "items": [
+      {
+       "amenity": "wifi",
+       "amenity_label": "Wi-Fi",
+       "hint": "free",
+       "hint_label": "Free",
+       "is_available": true
+      },
+      {
+       "amenity": "wifi_in_public_areas",
+       "amenity_label": "Wi-Fi in public areas",
+       "hint": null,
+       "hint_label": null,
+       "is_available": true
+      }
+     ]
+    },
+    {
+     "category": "food_and_drink",
+     "category_label": "Food & drink",
+     "items": [
+      {
+       "amenity": "restaurant",
+       "amenity_label": "Restaurant",
+       "hint": null,
+       "hint_label": null,
+       "is_available": true
+      },
+      {
+       "amenity": "table_service",
+       "amenity_label": "Table service",
+       "hint": null,
+       "hint_label": null,
+       "is_available": true
+      },
+      {
+       "amenity": "breakfast",
+       "amenity_label": "Breakfast",
+       "hint": "extra_charge",
+       "hint_label": "Extra charge",
+       "is_available": true
+      }
+     ]
+    },
+    {
+     "category": "policies_and_payments",
+     "category_label": "Policies & payments",
+     "items": [
+      {
+       "amenity": "smoke_free_property",
+       "amenity_label": "Smoke-free property",
+       "hint": null,
+       "hint_label": null,
+       "is_available": true
+      },
+      {
+       "amenity": "credit_cards",
+       "amenity_label": "Credit cards",
+       "hint": null,
+       "hint_label": null,
+       "is_available": true
+      },
+      {
+       "amenity": "cash",
+       "amenity_label": "Cash",
+       "hint": null,
+       "hint_label": null,
+       "is_available": true
+      }
+     ]
+    }
+   ],
+   "popular_amenities": [
+    {
+     "amenity": "wifi",
+     "amenity_label": "Wi-Fi",
+     "hint": "free",
+     "hint_label": "Free",
+     "is_available": true
+    },
+    {
+     "amenity": "air_conditioning",
+     "amenity_label": "Air conditioning",
+     "hint": null,
+     "hint_label": null,
+     "is_available": true
+    },
+    {
+     "amenity": "breakfast",
+     "amenity_label": "Breakfast",
+     "hint": "extra_charge",
+     "hint_label": "Extra charge",
+     "is_available": true
+    }
+   ]
+  },
+  "location": {
+   "neighborhood": "Gion",
+   "neighborhood_description": "Gion is Kyoto’s geisha district, with hostesses in colorful kimonos often sighted on the wooden Tatsumi Bridge, or amid upscale Japanese restaurants and boutiques on Hanamikoji Street. Gion Corner hosts traditional Kyomai dances, while Kenn…",
+   "maps_url": "https://maps.google.com/maps?hl=en&gl=JP&um=1&ie=UTF-8&fb=1&sa=X&ll=35.0019564,135.7791938&z=15&ftid=0x0:0xe126cde34943e71e&q=Gion+Ryokan+Karaku",
+   "overall_score": 4.5,
+   "score_by_categories": {
+    "overall": 4.5,
+    "things_to_do": 4.9,
+    "restaurants": 4.8,
+    "transit": 1.6,
+    "airport_access": 2.8
+   },
+   "latitude": 35.0019564,
+   "longitude": 135.7791938,
+   "location_chain": [
+    {
+     "card_id": "/m/018jgx",
+     "feature_id": "0x5fff7420f91f1b61:0x590a7bc238b19538",
+     "cid": "6416076693247726904",
+     "title": "Kyoto"
+    },
+    {
+     "card_id": "/m/09d4_",
+     "feature_id": "0x6001a8d6cd3cc3f1:0xc0961d366bbb1d3d",
+     "cid": "13877311421361626429",
+     "title": "Kyoto"
+    },
+    {
+     "card_id": "/m/03y5sc",
+     "feature_id": "0x600108c3c1c67b67:0xdcb04aa1398efb4",
+     "cid": "993893271285067700",
+     "title": "Gion"
+    }
+   ]
+  },
+  "reviews": {
+   "value": 4.1,
+   "votes_count": 242,
+   "mentions": [
+    {
+     "title": "Breakfast",
+     "positive_score": 0.4197434,
+     "positive_count": 14,
+     "negative_count": 3,
+     "total_count": 18,
+     "visible_by_default": true
+    },
+    {
+     "title": "Service",
+     "positive_score": 0.59708077,
+     "positive_count": 24,
+     "negative_count": 5,
+     "total_count": 31,
+     "visible_by_default": true
+    },
+    {
+     "title": "Location",
+     "positive_score": 0.5597779,
+     "positive_count": 20,
+     "negative_count": 2,
+     "total_count": 24,
+     "visible_by_default": true
+    }
+   ],
+   "other_sites_reviews": [
+    {
+     "title": "Tripadvisor",
+     "url": "https://www.tripadvisor.com/ShowUserReviews-g298564-d1092030-r1089345127?m=68573&staydates=2027_01_03_2027_01_04&uguests=1_2_0&supdv=desktop&supuc=JP&supul=en",
+     "rating": {
+      "rating_type": "Max5",
+      "value": 4,
+      "votes_count": 54,
+      "rating_max": null
+     }
+    },
+    {
+     "title": "Tripadvisor",
+     "url": "https://www.tripadvisor.com/ShowUserReviews-g298564-d1092030-r1063572128?m=68573&staydates=2027_01_03_2027_01_04&uguests=1_2_0&supdv=desktop&supuc=JP&supul=en",
+     "rating": {
+      "rating_type": "Max5",
+      "value": 4,
+      "votes_count": 53,
+      "rating_max": null
+     }
+    },
+    {
+     "title": "Trip.com",
+     "url": "https://www.trip.com/hotels/detail?hotelid=706187&Allianceid=810504&Sid=1394411&utm_medium=cpc&utm_campaign=HPA&utm_source=google#review",
+     "rating": {
+      "rating_type": "Max5",
+      "value": 4.400000095367432,
+      "votes_count": 47,
+      "rating_max": null
+     }
+    }
+   ]
+  },
+  "prices": {
+   "price": 145,
+   "price_without_discount": null,
+   "currency": "USD",
+   "discount_text": null,
+   "check_in": "2026-12-26 00:00:00 +00:00",
+   "check_out": "2026-12-27 00:00:00 +00:00",
+   "visitors": 2,
+   "items": [
+    {
+     "type": "hotel_info_price",
+     "title": "Booking.com",
+     "price": 145,
+     "currency": "USD",
+     "url": "https://google.co.jp/aclk?sa=l&ai=DChsSEwi077eYhu6YAxW8I0QIHdkOCwYYACICCAEQFxoCZHo&co=1&ase=2&gclid=EAIaIQobChMItO-3mIbumAMVvCNECB3ZDgsGEAoYASABEgI2kvD_BwE&cid=CAASugHkaBo0ute8P5CuaetkGVsR5TNvWphlR0yl71ndvnQ9qdT8573wxdObTDmioVjePt3lr7x8mEfz…",
+     "domain": "google.co.jp",
+     "is_paid": true,
+     "official_site": false,
+     "free_cancellation_until": null,
+     "offers": [
+      {
+       "type": "hotel_info_price_offer",
+       "title": "Japanese-Style Superior Room",
+       "price": 145,
+       "currency": "USD",
+       "url": null,
+       "max_visitors": 2,
+       "offer_images": [
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_wwcoxE3vugXzfz4iobIo1qhI6lDi15qu7hVdkldYBqGmUIfd5zxKswFW96cL6tdDMCxHFXQj8cDmfjSbTZtTjjRZga9T3qz5SiPmUgL6me_alWDaVKCOs21cMhmyRBA2nrIvc68DsyigYoVyguzDxCVGdtQ8qeDUh_oaJJWvTOZb6rE8SpXzfvsmTehS2Tp2J5…",
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_ydt-_heI43Bj-3t93-QhpXmviqpjX6OPEhod5vzprn2qFlHrS8s_0259yZXTdSlVR9g12eacgVEGDQ9pSmR4Xt95Ll7LYnI1ZiiEBViiKJwrrWfyE_LWw4AujwMa_uDHSBPHnhMRUPDy-HZhmSnkhu1ew_3FyMd6u-QQHD1fLZLHrhxzEvmFD0Ob4BKPzvirar…",
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_xv_YpoeHGjv65njAZML2eWVXUa3ceiqrC8q9mBip2wLoF8OY7Bn4dsQyubHVsugfuEy0-zdL_iIEEMJ0tEucGK8tn8N8O2G4PVWzoKaFf5GRUh8BR4GFsWh8fKX1Sf3Aovlry-vQfBScu_ZcqLymsPTjj1MGLCNpFZBMUuGNbfLuAGTacFb5ez29bILkElBK6z…"
+       ],
+       "free_cancellation_until": null
+      },
+      {
+       "type": "hotel_info_price_offer",
+       "title": "Japanese-Style Superior Room",
+       "price": 200,
+       "currency": "USD",
+       "url": null,
+       "max_visitors": 3,
+       "offer_images": [
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_wwcoxE3vugXzfz4iobIo1qhI6lDi15qu7hVdkldYBqGmUIfd5zxKswFW96cL6tdDMCxHFXQj8cDmfjSbTZtTjjRZga9T3qz5SiPmUgL6me_alWDaVKCOs21cMhmyRBA2nrIvc68DsyigYoVyguzDxCVGdtQ8qeDUh_oaJJWvTOZb6rE8SpXzfvsmTehS2Tp2J5…",
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_ydt-_heI43Bj-3t93-QhpXmviqpjX6OPEhod5vzprn2qFlHrS8s_0259yZXTdSlVR9g12eacgVEGDQ9pSmR4Xt95Ll7LYnI1ZiiEBViiKJwrrWfyE_LWw4AujwMa_uDHSBPHnhMRUPDy-HZhmSnkhu1ew_3FyMd6u-QQHD1fLZLHrhxzEvmFD0Ob4BKPzvirar…",
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_xv_YpoeHGjv65njAZML2eWVXUa3ceiqrC8q9mBip2wLoF8OY7Bn4dsQyubHVsugfuEy0-zdL_iIEEMJ0tEucGK8tn8N8O2G4PVWzoKaFf5GRUh8BR4GFsWh8fKX1Sf3Aovlry-vQfBScu_ZcqLymsPTjj1MGLCNpFZBMUuGNbfLuAGTacFb5ez29bILkElBK6z…"
+       ],
+       "free_cancellation_until": null
+      },
+      {
+       "type": "hotel_info_price_offer",
+       "title": "Japanese-Style Superior Room",
+       "price": 243,
+       "currency": "USD",
+       "url": null,
+       "max_visitors": 4,
+       "offer_images": [
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_wwcoxE3vugXzfz4iobIo1qhI6lDi15qu7hVdkldYBqGmUIfd5zxKswFW96cL6tdDMCxHFXQj8cDmfjSbTZtTjjRZga9T3qz5SiPmUgL6me_alWDaVKCOs21cMhmyRBA2nrIvc68DsyigYoVyguzDxCVGdtQ8qeDUh_oaJJWvTOZb6rE8SpXzfvsmTehS2Tp2J5…",
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_ydt-_heI43Bj-3t93-QhpXmviqpjX6OPEhod5vzprn2qFlHrS8s_0259yZXTdSlVR9g12eacgVEGDQ9pSmR4Xt95Ll7LYnI1ZiiEBViiKJwrrWfyE_LWw4AujwMa_uDHSBPHnhMRUPDy-HZhmSnkhu1ew_3FyMd6u-QQHD1fLZLHrhxzEvmFD0Ob4BKPzvirar…",
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_xv_YpoeHGjv65njAZML2eWVXUa3ceiqrC8q9mBip2wLoF8OY7Bn4dsQyubHVsugfuEy0-zdL_iIEEMJ0tEucGK8tn8N8O2G4PVWzoKaFf5GRUh8BR4GFsWh8fKX1Sf3Aovlry-vQfBScu_ZcqLymsPTjj1MGLCNpFZBMUuGNbfLuAGTacFb5ez29bILkElBK6z…"
+       ],
+       "free_cancellation_until": null
+      }
+     ]
+    },
+    {
+     "type": "hotel_info_price",
+     "title": "Agoda",
+     "price": 148,
+     "currency": "USD",
+     "url": "https://google.co.jp/aclk?sa=l&ai=DChsSEwi077eYhu6YAxW8I0QIHdkOCwYYACICCAEQARoCZHo&co=1&ase=2&gclid=EAIaIQobChMItO-3mIbumAMVvCNECB3ZDgsGEAoYAiABEgKHvvD_BwE&cid=CAASugHkaBo0ute8P5CuaetkGVsR5TNvWphlR0yl71ndvnQ9qdT8573wxdObTDmioVjePt3lr7x8mEfz…",
+     "domain": "google.co.jp",
+     "is_paid": true,
+     "official_site": false,
+     "free_cancellation_until": null,
+     "offers": [
+      {
+       "type": "hotel_info_price_offer",
+       "title": "Japanese Style Superior Room",
+       "price": 148,
+       "currency": "USD",
+       "url": null,
+       "max_visitors": 2,
+       "offer_images": [
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_xnGZHuByzl9XxhoDkA2ueoVO6Dc8OSdGQLPyhysV4v-Lcib4P4mIfMAr7zyS3nZ262G8zjvtgZsKkU30jcoLq3YhLpETAqflsX4M9LuxWrvp3L1Bi5Lyue47dLhF9dqGG_bQs8TlDtJgzOPn28nF7kjYH-gf1OgA"
+       ],
+       "free_cancellation_until": null
+      },
+      {
+       "type": "hotel_info_price_offer",
+       "title": "Japanese Style Superior Room",
+       "price": 190,
+       "currency": "USD",
+       "url": null,
+       "max_visitors": 2,
+       "offer_images": [
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_xnGZHuByzl9XxhoDkA2ueoVO6Dc8OSdGQLPyhysV4v-Lcib4P4mIfMAr7zyS3nZ262G8zjvtgZsKkU30jcoLq3YhLpETAqflsX4M9LuxWrvp3L1Bi5Lyue47dLhF9dqGG_bQs8TlDtJgzOPn28nF7kjYH-gf1OgA"
+       ],
+       "free_cancellation_until": null
+      },
+      {
+       "type": "hotel_info_price_offer",
+       "title": "Japanese Style Superior Room",
+       "price": 205,
+       "currency": "USD",
+       "url": null,
+       "max_visitors": 3,
+       "offer_images": [
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_xnGZHuByzl9XxhoDkA2ueoVO6Dc8OSdGQLPyhysV4v-Lcib4P4mIfMAr7zyS3nZ262G8zjvtgZsKkU30jcoLq3YhLpETAqflsX4M9LuxWrvp3L1Bi5Lyue47dLhF9dqGG_bQs8TlDtJgzOPn28nF7kjYH-gf1OgA"
+       ],
+       "free_cancellation_until": null
+      }
+     ]
+    },
+    {
+     "type": "hotel_info_price",
+     "title": "Expedia.co.jp",
+     "price": 184,
+     "currency": "USD",
+     "url": "https://google.co.jp/aclk?sa=l&ai=DChsSEwi077eYhu6YAxW8I0QIHdkOCwYYACICCAEQDxoCZHo&co=1&ase=2&gclid=EAIaIQobChMItO-3mIbumAMVvCNECB3ZDgsGEAoYAyABEgIRKfD_BwE&cid=CAASugHkaBo0ute8P5CuaetkGVsR5TNvWphlR0yl71ndvnQ9qdT8573wxdObTDmioVjePt3lr7x8mEfz…",
+     "domain": "google.co.jp",
+     "is_paid": true,
+     "official_site": false,
+     "free_cancellation_until": null,
+     "offers": [
+      {
+       "type": "hotel_info_price_offer",
+       "title": "Standard Room, Non Smoking",
+       "price": 184,
+       "currency": "USD",
+       "url": null,
+       "max_visitors": 2,
+       "offer_images": [
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_w3ZmI2-174cksfClp7q_zutP9ebH8rbZLQbAFJopLoCvk0Lkm1U9MsQY-esEzdMzgtF9twwjGJmKAOaz0PVPo6anRHRMXR3zLdc4ayL_3AwjvJclZ8bABh0pT8M4z_ZMvESK8zSNBE3g_UWP569nHYsxnXmaY",
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_yQ6SGdS3ci0IkDJJBOzjwXDsKMqRixTGbBPoUkCO_5QUuELoDE4LzllkstW8eUtf2qMX8LrqpE1tUnepUmleO3fNS0E8DN9hM3CF3nqnh0mNDg751Xd0K-n4o9N3v5GVVnN_QG2tRPJs2C7hr5-oafOwHy2es",
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_wkAvmIFMb_NzJpq1v1NKzjRzoo6db2pYOiuvQYtUhvdUz4OxKmsf3EYfzX6qj0hvtzv7GuAuQPEJksji6zQU5ERITWR0mFhqtyVvmFJVnxp_OS9UhLnmsrJwkCYEDF2Nst1ZlzGv3UHi5OBVJDmBzDaAdMYqw"
+       ],
+       "free_cancellation_until": null
+      },
+      {
+       "type": "hotel_info_price_offer",
+       "title": "Standard Room, Non Smoking",
+       "price": 229,
+       "currency": "USD",
+       "url": null,
+       "max_visitors": 2,
+       "offer_images": [
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_w3ZmI2-174cksfClp7q_zutP9ebH8rbZLQbAFJopLoCvk0Lkm1U9MsQY-esEzdMzgtF9twwjGJmKAOaz0PVPo6anRHRMXR3zLdc4ayL_3AwjvJclZ8bABh0pT8M4z_ZMvESK8zSNBE3g_UWP569nHYsxnXmaY",
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_yQ6SGdS3ci0IkDJJBOzjwXDsKMqRixTGbBPoUkCO_5QUuELoDE4LzllkstW8eUtf2qMX8LrqpE1tUnepUmleO3fNS0E8DN9hM3CF3nqnh0mNDg751Xd0K-n4o9N3v5GVVnN_QG2tRPJs2C7hr5-oafOwHy2es",
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_wkAvmIFMb_NzJpq1v1NKzjRzoo6db2pYOiuvQYtUhvdUz4OxKmsf3EYfzX6qj0hvtzv7GuAuQPEJksji6zQU5ERITWR0mFhqtyVvmFJVnxp_OS9UhLnmsrJwkCYEDF2Nst1ZlzGv3UHi5OBVJDmBzDaAdMYqw"
+       ],
+       "free_cancellation_until": null
+      },
+      {
+       "type": "hotel_info_price_offer",
+       "title": "Japanese Tatami Room with Twin Beds, Non Smoking",
+       "price": 187,
+       "currency": "USD",
+       "url": null,
+       "max_visitors": 2,
+       "offer_images": [
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_xFUs_-5AtbENhNG_QLvlD7kOhsBt0CPRiCzUm63QzPfQF_vWphUJJwwzL4l3HSJvsyDloKlTWG_2kdA0sIZoRnHcqwn8ysz2MQYMtDvv6w39J7cOE7KzBH-0Ir3PHbc6rPNIM3kuDN_v9SDJne_Sdm24ray_s",
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_y454NX862HGTx8L-F9xIA8HaQhnxR9mehj0duADHOiRDw3aPPfILvlek5y9XgqKWU8XRWkz0bryJ53jw5gHDidJTzTLhXLasrAwkDaZBjebvjYr3TvVh7taxO1PH24DoHDA5aQJDX12t0RldxRztW3VfT3BMc",
+        "https://lh3.googleusercontent.com/hrppk/ANjXD_xcNX-HPCgFVjbo18XO4WHigVoqYf7P79RF6nCCpQhNNBGo6dMwuc6yM897uIXhoaaJCosXh9E5J9UsChL6j-FBdZDy4kwBQ9XrDr5NDvMVmQNqRWZnTQ_ax7VFEy3R4IT154343E7J06W-ngYi5qq6nTe27WM"
+       ],
+       "free_cancellation_until": null
+      }
+     ]
+    }
+   ],
+   "prices_by_dates": null
+  }
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "id": "k03",
+ "path": "keywords_data/dataforseo_trends/demography/live",
+ "request": {
+  "keywords": [
+   "ryokan",
+   "japan ramen",
+   "kimono rental japan",
+   "dagashi"
+  ],
+  "location_code": 2840,
+  "type": "web",
+  "time_range": "past_12_months"
+ },
+ "status": "Ok.",
+ "cost": 0.0024,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keywords": [
+   "ryokan",
+   "japan ramen",
+   "kimono rental japan"
+  ],
+  "type": "trends",
+  "location_code": 2840,
+  "language_code": null,
+  "datetime": "2026-12-25 07:33:43 +00:00",
+  "items_count": 1,
+  "items": [
+   {
+    "position": 1,
+    "type": "demography",
+    "keywords": [
+     "ryokan",
+     "japan ramen",
+     "kimono rental japan"
+    ],
+    "demography": {
+     "age": [
+      {
+       "keyword": "ryokan",
+       "values": [
+        {
+         "type": "18-24",
+         "value": 100
+        },
+        {
+         "type": "25-34",
+         "value": 96
+        },
+        {
+         "type": "35-44",
+         "value": 81
+        }
+       ]
+      },
+      {
+       "keyword": "japan ramen",
+       "values": [
+        {
+         "type": "18-24",
+         "value": 100
+        },
+        {
+         "type": "25-34",
+         "value": 99
+        },
+        {
+         "type": "35-44",
+         "value": 73
+        }
+       ]
+      },
+      {
+       "keyword": "kimono rental japan",
+       "values": [
+        {
+         "type": "18-24",
+         "value": 100
+        },
+        {
+         "type": "25-34",
+         "value": 5
+        },
+        {
+         "type": "35-44",
+         "value": 16
+        }
+       ]
+      }
+     ],
+     "gender": [
+      {
+       "keyword": "ryokan",
+       "values": [
+        {
+         "type": "female",
+         "value": 100
+        },
+        {
+         "type": "male",
+         "value": 89
+        }
+       ]
+      },
+      {
+       "keyword": "japan ramen",
+       "values": [
+        {
+         "type": "female",
+         "value": 86
+        },
+        {
+         "type": "male",
+         "value": 100
+        }
+       ]
+      },
+      {
+       "keyword": "kimono rental japan",
+       "values": [
+        {
+         "type": "female",
+         "value": 100
+        },
+        {
+         "type": "male",
+         "value": 40
+        }
+       ]
+      }
+     ]
+    },
+    "demography_comparison": {
+     "age": {
+      "18-24": [
+       69,
+       9,
+       2
+      ],
+      "25-34": [
+       79,
+       10,
+       0
+      ],
+      "35-44": [
+       84,
+       10,
+       0
+      ],
+      "45-54": [
+       98,
+       2,
+       0
+      ],
+      "55-64": [
+       67,
+       0,
+       0
+      ]
+     },
+     "gender": {
+      "female": [
+       87,
+       9,
+       0
+      ],
+      "male": [
+       78,
+       10,
+       0
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

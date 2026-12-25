@@ -1,0 +1,190 @@
+{
+ "id": "c01",
+ "path": "content_analysis/search/live",
+ "request": {
+  "keyword": "ryokan",
+  "limit": 5
+ },
+ "status": "Ok.",
+ "cost": 0.02418,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "offset_token": "eyJDdXJyZW50T2Zmc2V0Ijo1LCJSYXdSZXF1ZXN0Ijp7ImtleXdvcmQiOiJyeW9rYW4iLCJsaW1pdCI6NSwicmFua19zY2FsZSI6Im9uZV90aG91c2FuZCIsImFpZCI6MTI4OTY5LCJ0YXNrX2lkIjoiMTIyNTA3MzUtMTI4OS0wNDYzLTAwMDAtMTRhNWY3MTU3ZmQyIn0sIlNlYXJjaEFmdGVyRGF0YSI6eyJWZXJzaW9u…",
+  "total_count": 318652,
+  "items_count": 5,
+  "items": [
+   {
+    "type": "content_analysis_search",
+    "url": "https://www.uds-hotels.com/yuen/sapporo/",
+    "domain": "www.uds-hotels.com",
+    "main_domain": "uds-hotels.com",
+    "url_rank": 329,
+    "spam_score": 0,
+    "domain_rank": 387,
+    "fetch_time": "2026-12-16 23:24:54 +00:00",
+    "country": "JP",
+    "language": "ja",
+    "score": 622011.06,
+    "page_category": [
+     10017,
+     10151,
+     10142
+    ],
+    "page_types": [
+     "cms",
+     "blogs"
+    ],
+    "ratings": null,
+    "social_metrics": null,
+    "content_info": {
+     "content_type": "page_content",
+     "title": "ONSEN RYOKAN 由縁 札幌",
+     "main_title": "ONSEN RYOKAN 由縁 札幌",
+     "previous_title": null,
+     "level": 1,
+     "author": null,
+     "snippet": "EDIT THE ESSENCE OF THE RYOKAN\n｢ONSEN RYOKAN 由縁 札幌｣は",
+     "snippet_length": 52,
+     "social_metrics": null,
+     "highlighted_text": null,
+     "language": "zh-CN",
+     "sentiment_connotations": {
+      "anger": null,
+      "happiness": null,
+      "love": null,
+      "sadness": null,
+      "share": null,
+      "fun": null
+     },
+     "connotation_types": {
+      "positive": 0,
+      "negative": 0,
+      "neutral": 0
+     },
+     "text_category": [
+      10017,
+      10142,
+      10769
+     ],
+     "date_published": null,
+     "content_quality_score": 62,
+     "semantic_location": "main",
+     "rating": null,
+     "group_date": "2021-07-19 15:49:58 +00:00"
+    }
+   },
+   {
+    "type": "content_analysis_search",
+    "url": "https://www.poetseers.org/spiritual-and-devotional-poets/buddhist/ryokan/",
+    "domain": "www.poetseers.org",
+    "main_domain": "poetseers.org",
+    "url_rank": 162,
+    "spam_score": 0,
+    "domain_rank": 347,
+    "fetch_time": "2026-06-09 00:11:35 +00:00",
+    "country": "WW",
+    "language": null,
+    "score": 606758.6,
+    "page_category": null,
+    "page_types": [
+     "cms",
+     "blogs"
+    ],
+    "ratings": null,
+    "social_metrics": null,
+    "content_info": {
+     "content_type": "page_content",
+     "title": "Ryokan",
+     "main_title": "Ryokan",
+     "previous_title": null,
+     "level": 1,
+     "author": null,
+     "snippet": "“Why do you so earnestly seek\nthe truth in distant places?\nLook for delusion and truth in the\nbottom of your own heart.”\n– Ryokan\nTaigu Ryokan (1758-1831) (nicknamed Great Fool) lives on as one of Japan’s best loved poets, the wise fool who…",
+     "snippet_length": 1656,
+     "social_metrics": null,
+     "highlighted_text": null,
+     "language": "en",
+     "sentiment_connotations": {
+      "anger": 0.07540871202945709,
+      "happiness": 0.21308502554893494,
+      "love": 0.22261446714401245,
+      "sadness": 0.18212060630321503,
+      "share": 0.10227253288030624,
+      "fun": 0.20455864071846008
+     },
+     "connotation_types": {
+      "positive": 0.4685805141925812,
+      "negative": 0.301383376121521,
+      "neutral": 0.23006604611873627
+     },
+     "text_category": null,
+     "date_published": null,
+     "content_quality_score": 94,
+     "semantic_location": "header",
+     "rating": null,
+     "group_date": "2019-03-22 04:05:20 +00:00"
+    }
+   },
+   {
+    "type": "content_analysis_search",
+    "url": "https://www.uds-hotels.com/yuen/shinjuku/",
+    "domain": "www.uds-hotels.com",
+    "main_domain": "uds-hotels.com",
+    "url_rank": 322,
+    "spam_score": 0,
+    "domain_rank": 387,
+    "fetch_time": "2026-11-07 15:04:30 +00:00",
+    "country": "WW",
+    "language": "ja",
+    "score": 594423.75,
+    "page_category": [
+     10017,
+     10142,
+     10769
+    ],
+    "page_types": [
+     "cms",
+     "blogs"
+    ],
+    "ratings": null,
+    "social_metrics": null,
+    "content_info": {
+     "content_type": "page_content",
+     "title": "ONSEN RYOKAN 由縁 新宿",
+     "main_title": "ONSEN RYOKAN 由縁 新宿",
+     "previous_title": null,
+     "level": 1,
+     "author": null,
+     "snippet": "edit the essence of the ryokan\n「ONSEN RYOKAN 由縁 新宿」は\nONSEN SUITE TWIN ROOM\n日本発サスティナブルブランド “MiYO Organic” の循環素材の竹を使用した アメニティセットを導入ております。\nONSEN SUITE DOUBLE ROOM",
+     "snippet_length": 159,
+     "social_metrics": null,
+     "highlighted_text": null,
+     "language": "ja",
+     "sentiment_connotations": {
+      "anger": 0.015925398096442223,
+      "happiness": 0.5068621039390564,
+      "love": 0.17495590448379517,
+      "sadness": 0.05318925157189369,
+      "share": 0.04450035095214844,
+      "fun": 0.20462702214717865
+     },
+     "connotation_types": {
+      "positive": 0.1095351055264473,
+      "negative": 0.5135113000869751,
+      "neutral": 0.376983642578125
+     },
+     "text_category": [
+      10017,
+      10142,
+      10769
+     ],
+     "date_published": null,
+     "content_quality_score": 48,
+     "semantic_location": "main",
+     "rating": null,
+     "group_date": "2021-07-19 16:21:41 +00:00"
+    }
+   }
+  ]
+ }
+}

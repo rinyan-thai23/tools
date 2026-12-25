@@ -1,0 +1,97 @@
+{
+ "id": "s03",
+ "path": "serp/google/local_finder/live/advanced",
+ "request": {
+  "keyword": "ramen",
+  "location_coordinate": "35.6812,139.7671,15z",
+  "language_code": "en",
+  "depth": 20
+ },
+ "status": "Ok.",
+ "cost": 0.002,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "keyword": "ramen",
+  "type": "local_finder",
+  "se_domain": "google.com",
+  "location_code": 2392,
+  "language_code": "en",
+  "check_url": "https://www.google.com/search?q=ramen&uule=j+WzEsMTIsMTc5ODE4Mzk1NTY0OTAwMCxudWxsLFszNTY4MTE5OTksMTM5NzY3MTAwMF0sbnVsbCw5MzAwMCxudWxsLDZd&hl=en&gl=JP&udm=1",
+  "datetime": "2026-12-25 07:32:47 +00:00",
+  "spell": null,
+  "refinement_chips": null,
+  "item_types": [
+   "local_pack"
+  ],
+  "se_results_count": 0,
+  "items_count": 20,
+  "items": [
+   {
+    "type": "local_pack",
+    "rank_group": 1,
+    "rank_absolute": 1,
+    "page": 1,
+    "position": "left",
+    "title": "Menya NOBUNAGA",
+    "description": "Chuo City, Tokyo \n\"Prob the best chicken broth ramen I ever had, very thick and delicious icy.\" \n",
+    "domain": null,
+    "phone": null,
+    "booking_url": null,
+    "url": null,
+    "is_paid": false,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.8,
+     "votes_count": 4200,
+     "rating_max": 5
+    },
+    "cid": "16965060569737105295",
+    "rectangle": null
+   },
+   {
+    "type": "local_pack",
+    "rank_group": 2,
+    "rank_absolute": 2,
+    "page": 1,
+    "position": "left",
+    "title": "Rokurinsha Tokyo Ramen Street",
+    "description": "Marunouchi, 1 Chome−9−1 東京駅一番街 B1F Tokyo Ramen Street, 内 \n\"The most complex and savory ramen broth I've ever had - more like a gravy.\" \n",
+    "domain": null,
+    "phone": null,
+    "booking_url": null,
+    "url": null,
+    "is_paid": false,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4.1,
+     "votes_count": 5500,
+     "rating_max": 5
+    },
+    "cid": "11140097630059971228",
+    "rectangle": null
+   },
+   {
+    "type": "local_pack",
+    "rank_group": 3,
+    "rank_absolute": 3,
+    "page": 1,
+    "position": "left",
+    "title": "Tokyo Ramen Street",
+    "description": "Marunouchi, 1 Chome−9−1 東京駅一番街 B1 \n\"Their ramen was so beautiful, the broth was the best I have tasted, EVER!\" \n",
+    "domain": null,
+    "phone": null,
+    "booking_url": null,
+    "url": null,
+    "is_paid": false,
+    "rating": {
+     "rating_type": "Max5",
+     "value": 4,
+     "votes_count": 5300,
+     "rating_max": 5
+    },
+    "cid": "10979141230727447234",
+    "rectangle": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "l12",
+ "path": "dataforseo_labs/google/bulk_traffic_estimation/live",
+ "request": {
+  "targets": [
+   "japan-guide.com",
+   "japan.travel"
+  ],
+  "location_code": 2840,
+  "language_code": "en"
+ },
+ "status": "Ok.",
+ "cost": 0.01224,
+ "note": "先頭数件だけの短い実例。生データはtar.gz（口コミ系を除く）",
+ "result": {
+  "se_type": "google",
+  "location_code": 2840,
+  "language_code": "en",
+  "total_count": 2,
+  "items_count": 2,
+  "items": [
+   {
+    "se_type": "google",
+    "target": "japan.travel",
+    "metrics": {
+     "organic": {
+      "etv": 477938.37478707393,
+      "count": 66933
+     },
+     "paid": {
+      "etv": 2.3980700969696045,
+      "count": 2
+     },
+     "local_pack": null,
+     "featured_snippet": null
+    }
+   },
+   {
+    "se_type": "google",
+    "target": "japan-guide.com",
+    "metrics": {
+     "organic": {
+      "etv": 510137.4999445481,
+      "count": 91595
+     },
+     "paid": {
+      "etv": 0,
+      "count": 0
+     },
+     "local_pack": null,
+     "featured_snippet": null
+    }
+   }
+  ]
+ }
+}
