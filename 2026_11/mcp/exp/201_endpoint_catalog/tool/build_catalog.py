@@ -2,13 +2,13 @@ import json,re
 s=json.load(open('data/summary.json'))
 # (ids, 領域, endpoint, ①中身, ③鮮度, ④キー, ⑤欠け・注意, ⑥他で簡単か, 使える度)
 R=[
-(['s01a','s01b','s01c','s01d'],'SERP','google/organic/live/advanced','海外（米国・英語）から見た検索結果。順位・URL・タイトル・スニペット・関連質問など。4棚で1回ずつ','取得した瞬間。ただし載っている記事の日付は2018〜2026が混在（古い記事が上位に居座る）','keyword／domain／url','件数は13〜17（広告・関連枠込み）。順位は取るたび少し変わる（未確認）','手作業なら簡単。毎回回すなら有料が必要','◎ 「大手に誰が勝っているか」が見える'),
-(['s02a','s02b'],'SERP','google/maps/live/advanced','地図検索の上位20店（日本全体・英語）。店名・住所・評価・口コミ数・電話・サイト・cid','取得した瞬間','cid／place_id／domain','40店中：サイトなし9／電話なし5／営業時間なし21。価格帯は全件なし','手作業なら簡単','◎ 店リストの入口。cidで他とつながる'),
+(['s01a','s01b','s01c','s01d'],'SERP','google/organic/live/advanced','海外（米国・英語）から見た検索結果。順位・URL・タイトル・スニペット・関連質問など。4棚で1回ずつ','取得した瞬間。ただし載っている記事の日付は2018〜2026が混在（古い記事が上位に居座る）','keyword／domain／url','organicのurl／domainが google.com/goto…（中継URL）に隠れる（40件中40件）。本当のサイト名は breadcrumb と website_name に入っている。件数は13〜17（広告・関連枠込み）。2回目で上位10のうち8が共通・位置ぴったり6（第2弾）','手作業なら簡単。毎回回すなら有料が必要','◎ 「大手に誰が勝っているか」が見える'),
+(['s02a','s02b'],'SERP','google/maps/live/advanced','地図検索の上位20店（日本全体・英語）。店名・住所・評価・口コミ数・電話・サイト・cid','取得した瞬間','cid／place_id／domain','2回目で20店とも同じ順（第2弾）。40店中：サイトなし9／電話なし5／営業時間なし21。価格帯は全件なし','手作業なら簡単','◎ 店リストの入口。cidで他とつながる'),
 (['s03'],'SERP','google/local_finder/live/advanced','ローカルファインダーの上位20店（東京駅周辺・ramen）','取得した瞬間','cid','項目は地図より少ない（19欄）','手作業なら簡単','○ 地図とほぼ同じ。単独の出番は小さい'),
 (['s04'],'SERP','google/news/live/advanced','ニュース10件（「インバウンド 地方」日本語）。見出し・媒体・日付','2026-06〜2026-12。直近まで入る','url／domain','10件。日付あり','無料のニュース検索で足りる','○ 記事の「今週の話題」欄に使える'),
 (['s05'],'SERP','google/images/live/advanced','画像検索（dagashi）。画像URL・出典サイト','取得した瞬間','domain','105件。画像は権利があるので転載できない','手作業なら簡単','△ 出典ドメインの分布くらい'),
 (['s06'],'SERP','google/autocomplete/live/advanced','入力途中の候補15個（japan trip …）','取得した瞬間','keyword','候補のみ。回数は付かない','無料のツールで足りる','○ 記事のネタ出し用。安い'),
-(['s07'],'SERP','google/ai_mode/live/advanced','GoogleのAIモードの回答文＋出典。「混雑を避ける初訪日」への答え','取得した瞬間（毎回変わるはず。2回目は未確認）','keyword／出典url','1件。回答は長文','AIモードは手作業で見られるが記録は面倒','◎ 「AIにどう答えられるか」の証拠になる'),
+(['s07'],'SERP','google/ai_mode/live/advanced','GoogleのAIモードの回答文＋出典。「混雑を避ける初訪日」への答え','取得した瞬間。2回目は文が約半分の長さで、挙がる町も一部入れ替わった（第2弾）','keyword／出典url','1件。回答は長文','AIモードは手作業で見られるが記録は面倒','◎ 「AIにどう答えられるか」の証拠になる'),
 (['k01'],'Keywords Data','google_ads/search_volume/live','12語の月間検索回数（米国）・12か月推移・広告単価(cpc)・競合度','直近月（2026-11）まで','keyword／location','12語中、検索回数なし：2（minshuku guesthouse japan／dagashi japanese snacks＝小さすぎて出ない）。1回$0.09で最大1000語','Google広告の画面で見られるが無料は大まかな幅のみ','◎ 棚の大きさ比べの主役。ryokan 60,500／ramen 22,200／kimono rental 390'),
 (['k02'],'Keywords Data','dataforseo_trends/explore/live','最大5語の週ごとの関心の推移（相対値0〜100）','直近まで（2026-12末まで）','keyword','相対値で件数ではない','Googleトレンドで手作業可','◎ 季節の山を見る。1回$0.0012と激安'),
 (['k03'],'Keywords Data','dataforseo_trends/demography/live','語ごとの年齢層・性別の分布','直近12か月','keyword','相対値。ryokanは18〜24が最大、ramenは55歳以上がほぼゼロ。母集団は不明','ほぼ他にない','◎ 「誰が探すか」が見える珍しい項目'),
@@ -38,7 +38,7 @@ R=[
 (['c02'],'Content Analysis','sentiment_analysis/live','語の評判の感情分布（嬉しい／怒りなど）とサイト別件数','集計時点','keyword','出力が入れ子で読みにくい','ほぼ他にない','△ 数値の根拠はまだ弱い'),
 (['c03'],'Content Analysis','phrase_trends/live','語の言及数の月次推移','2025-12〜（直近まで）','keyword／date','','ほぼ他にない','○'),
 (['e01a','e01b','e01c','e01d'],'Business Data','business_listings/search/live','全国（国コードJP）の店リスト。旅館9,740／ラーメン41,395／着物店5,526／お菓子屋383。店名・住所・座標・電話・サイト・評価・営業時間・属性','last_updated 2025-11〜2026-12（多くは2026-07〜）。first_seenは2024年以降のみ＝開業日には使えない','cid／place_id／domain／座標','20店中：サイトなし5・電話なし3・説明なし8・営業時間なし7・価格帯なし17','Googleマップを集めれば取れるが手間大','◎ 全国の店数・サイト有無・評価の出発点。1店$0.00036'),
-(['e02a','e02b'],'Business Data','business_listings/categories_aggregation/live','カテゴリの集計。旅館：9,740件・サイトあり5,839（約6割）・近い業種・属性（サウナ付き221など）','last_updated 同上','category','見積り$0.012に対し実費$0.048（約4倍）','ほぼ他にない（自前で数える必要）','◎ 「全国で何店・サイトがない店はどれくらい」が1回で出る'),
+(['e02a','e02b'],'Business Data','business_listings/categories_aggregation/live','カテゴリの集計。旅館：9,740件・サイトあり5,839（約6割）・近い業種・属性（サウナ付き221など）','last_updated 同上','category','費用は店数に比例（全国9,740店$0.048／群馬331店$0.028／群馬のお菓子屋2店$0.012）。県で絞れる（第2弾）','ほぼ他にない（自前で数える必要）','◎ 「全国で何店・サイトがない店はどれくらい」が1回で出る'),
 (['e03'],'Business Data','google/my_business_info/live','1店の詳細（cid指定）。説明・カテゴリ・営業時間・属性・評価の内訳','取得した瞬間','cid／place_id','cidで引ける。キーワード指定は「結果なし」になりやすい（旅館名だけでは出ず）','Googleマップで見られる','○ 個別相談の1店診断に'),
 (['e04'],'Business Data','google/questions_and_answers/live','店への質問と回答','—','cid','1店試して「結果なし」。$0.0054はかかる','Googleマップで見られる','△ 質問が付く店は少ないかも（1店だけの結果）'),
 (['e05'],'Business Data','trustpilot/search/task_post→task_get','Trustpilot上の会社検索（JAPANiCAN：口コミ12件・★2.5）','取得時点','domain','日本の小さな店は載っていない可能性が高い','手作業で簡単','△ 日本の事業者向きではない'),
@@ -53,7 +53,7 @@ R=[
 (['a02'],'App Data','apple/app_searches/task_post→task_get','App Storeのアプリ検索100件','取得した瞬間','app_id','','手作業で簡単','○'),
 (['a03'],'App Data','google/app_reviews/task_post→task_get','アプリの口コミ（150件）。日付・★','2018〜2026-12','app_id','本文は保存せず（ルール）。新しい順ではない可能性','手作業で簡単','△ 事業者向けの材料にしにくい'),
 (['i01'],'AI Optimization','ai_keyword_data/keywords_search_volume/live','「AIへの質問」としての語の月間回数（ryokan：5,355）と12か月推移','直近月（2026-11）まで','keyword','値の欄名は ai_search_volume（検索回数とは別名）。小さい語は欠ける','ほぼ他にない','◎ 「AIで探される量」。検索回数との並びが面白い'),
-(['i02'],'AI Optimization','chat_gpt/llm_responses/live','ChatGPT（gpt-5.5）に質問した回答文＋使用トークン','取得した瞬間','prompt','回答は毎回変わる（未確認）。実費は見積りの1.7倍','手作業で見られるが、記録・比較が面倒','◎ 事業者名・地名が出るかをチェックできる'),
+(['i02'],'AI Optimization','chat_gpt/llm_responses/live','ChatGPT（gpt-5.5）に質問した回答文＋使用トークン','取得した瞬間','prompt','2回目で町の名前が半分ほど入れ替わった（第2弾）。実費は見積りの1.7倍','手作業で見られるが、記録・比較が面倒','◎ 事業者名・地名が出るかをチェックできる'),
 (['i03'],'AI Optimization','perplexity/llm_responses/live','Perplexity（sonar）の回答＋参照サイト一覧（検索つき）','取得した瞬間','prompt／出典url','','手作業で見られる','◎ 出典＝AIが引くサイトが分かる'),
 (['i04'],'AI Optimization','chat_gpt/llm_scraper/live/advanced','ChatGPT画面の回答（markdown）＋出典＋関連検索。259KB','取得した瞬間','prompt','サイズが大きい','手作業で見られる','◎ 実際の画面の再現。出典の分布が取れる'),
 ]

@@ -70,3 +70,14 @@ date	genre	step	service	est_usd	actual_usd	diff_usd	note
 2026-12-25T07:40	endpoint_catalog	e04	business_data/google/questions_and_answers	0.0054	0.00540	0.00000	失敗 40102 No Search Results. stay
 2026-12-25T07:40	endpoint_catalog	m02	merchant/amazon/asin	0.005	0.00500	0.00000	ok buy
 2026-12-25T07:40	endpoint_catalog	i02	ai_optimization/chat_gpt/llm_responses	0.01	0.01739	0.00739	ok all
+2026-12-25T08:02	endpoint_catalog	v03	business_data/business_listings/search	0.0124	0.01236	-0.00004	ok stay
+2026-12-25T08:02	endpoint_catalog	v04	business_data/business_listings/search	0.0124	0.01236	-0.00004	ok stay
+2026-12-25T08:02	endpoint_catalog	v05	business_data/business_listings/search	0.0124	0.01236	-0.00004	ok stay
+2026-12-25T08:02	endpoint_catalog	v01	business_data/business_listings/categories_aggregation	0.048	0.02784	-0.02016	ok stay
+2026-12-25T08:02	endpoint_catalog	v02	business_data/business_listings/categories_aggregation	0.048	0.01236	-0.03564	ok buy
+2026-12-25T08:02	endpoint_catalog	s01a_2	serp/google/organic	0.002	0.00400	0.00200	ok stay
+2026-12-25T08:02	endpoint_catalog	s02a_2	serp/google/maps	0.002	0.00200	0.00000	ok stay
+2026-12-25T08:02	endpoint_catalog	s07_2	serp/google/ai_mode	0.004	0.00400	0.00000	ok all
+2026-12-25T08:02	endpoint_catalog	i02_2	ai_optimization/chat_gpt/llm_responses	0.01	0.01786	0.00786	ok all
+2026-12-25T08:02	endpoint_catalog	i03_2	ai_optimization/perplexity/llm_responses	0.01	0.00594	-0.00406	ok all
+2026-12-25T08:03	endpoint_catalog	i04_2	ai_optimization/chat_gpt/llm_scraper	0.004	0.00400	0.00000	ok all
