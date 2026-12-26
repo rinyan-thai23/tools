@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><title>外国人のお客さんを迎える、地図の点検表。</title><meta name="description" content="スマホ1台で10か所。コピーして、店のみんなで使えます。"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap"><link rel="stylesheet" href="../style.css"></head><body>
+<header><div class="w"><a class="logo" href="../">地図の入口しらべ</a><nav aria-label="メニュー"><a href="../#articles">記事</a><a href="../#check">自己診断</a><a href="../#english">英語の案内文</a></nav></div></header>
+<main><article><h1>外国人のお客さんを迎える、地図の点検表。</h1>
+<p>家を出る前に、「かぎ、さいふ、スマホ」と確かめることがありますよね。お店の地図にも、そんな点検表をつくりました。</p>
+<p>お客さんが歩く順番に、10か所。スマホで自分の店をGoogleマップに出してから、始めてください。</p>
+<h2>見つけてもらえるか</h2>
+<ul class="ck"><li><label><input type="checkbox">スマホの表示を英語にして、業種の名前で探すと、店が出てくる</label></li><li><label><input type="checkbox">店の場所の印が、正しい所にある</label></li><li><label><input type="checkbox">「ビジネス オーナーですか？」の文字が出ていない</label></li></ul>
+<h2>入口は開いているか</h2>
+<ul class="ck"><li><label><input type="checkbox">ホームページかSNSか、予約ページへのリンクがある</label></li><li><label><input type="checkbox">リンクを押すと、本当に自分の店のページが開く</label></li><li><label><input type="checkbox">営業時間と休みの日が、いまのものになっている</label></li></ul>
+<h2>読んで分かるか</h2>
+<ul class="ck"><li><label><input type="checkbox">開いたページに、英語の案内がある</label></li><li><label><input type="checkbox">いくらかかるかが、英語で分かる</label></li><li><label><input type="checkbox">予約がいるのか、いらないのかが分かる</label></li><li><label><input type="checkbox">現金だけなのか、カードも使えるのかが分かる</label></li></ul>
+<p><button type="button" id="cp">点検表をコピー</button></p>
+<h2>全部できていなくても、大丈夫</h2>
+<p>営業中の700店でしらべたら、英語のページまでたどり着ける店は7店に1店でした。できていない店のほうが、ずっと多いのです。</p>
+<p>直す順番は、<b>上から</b>がおすすめです。家の中をきれいにする前に、まず玄関のかぎを開ける。かぎが閉まったままでは、だれも入れません。</p>
+<p><b>一番に急いでほしいのは、5つ目</b>の「自分の店のページが開く」です。調査では、店と関係のなさそうなサイトに飛ぶ店が4店ありました。もし知らないサイトが開いたら、何も入力せずに閉じて、リンクを直してください。</p>
+<h2>使い方のアイデア</h2>
+<ul><li>季節の変わり目に、年4回チェックする</li><li>店長とスタッフで別々にやって、答えをくらべる</li><li>組合や商店街の集まりで、となりの店どうし見せ合う</li></ul>
+<p>自分の店は、見慣れているぶん気づきにくいもの。となりの店の人に見てもらうのも、よい方法です。</p><a class="next" href="../six/"><small>次に読む</small>英語にするのは、この6つだけでいい。</a><p class="note">しらべ方：2026年12月、旅館・ラーメン店・着物レンタル・土産店を全国42〜46都道府県から200店ずつ取り、閉店・休業中などを除いた営業中700店を集計しました。完全な無作為の見本ではないので、全国の正確な割合ではありません。店名は出していません。英語のページは、機械で「English」などの案内をたどり、中身が英語か確かめた数です。見落としがありえるので「少なくとも」と読んでください。</p></article></main>
+<footer><div class="w">地図の入口しらべ　2026年12月の調査。数字は見本の集計で、全国の正確な割合ではありません。</div></footer><script>document.getElementById('cp').onclick=async e=>{const t='【地図の点検表】\n'+[...document.querySelectorAll('.ck label')].map(l=>(l.querySelector('input').checked?'☑ ':'□ ')+l.textContent.trim()).join('\n');try{await navigator.clipboard.writeText(t);e.target.textContent='コピーしました'}catch{e.target.textContent='コピーできませんでした'}setTimeout(()=>e.target.textContent='点検表をコピー',2500)}</script>
+</body></html>
