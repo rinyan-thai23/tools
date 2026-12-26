@@ -10,3 +10,4 @@
 - 単価は `appendix/user_data`（無料）の単価表から取った。口座情報は保存していない。
 - 結果・費用・採点・次の確認候補：`CATALOG.md`。実行は `tool/run_catalog.mjs`（`--go`なしは見積りのみ）。実費は約$1.67（上限$3。第2弾＝県別とゆれ、第3弾＝他国・観光地・サイト英語対応を含む）。
 - 生データ：`data/raw_endpoints.tar.gz`（口コミ系e07・a03は除く。本文はリポジトリに入れない）。短い実例：`data/samples/`。
+- **最新のまとめ（見本記事＋テーマ一覧）：`ARTICLE_AND_THEMES.md`**
