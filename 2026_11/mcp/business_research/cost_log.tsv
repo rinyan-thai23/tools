@@ -206,3 +206,23 @@ date	genre	step	service	est_usd	actual_usd	diff_usd	note
 2026-12-26T07:02	endpoint_catalog	w_fukuoka_eat_ja_2	serp/google/maps	0.002	0.00200	0.00000	ok eat
 2026-12-26T07:02	endpoint_catalog	w_kyoto_eat_en_2	serp/google/maps	0.002	0.00200	0.00000	ok eat
 2026-12-26T07:02	endpoint_catalog	w_fukuoka_eat_en_2	serp/google/maps	0.002	0.00200	0.00000	ok eat
+2026-12-26T11:41	endpoint_catalog	t_list_stay_0	business_listings/search	0.03	0.03000	0.00000	ok offset 0
+2026-12-26T11:41	endpoint_catalog	t_list_buy_0	business_listings/search	0.03	0.03000	0.00000	ok offset 0
+2026-12-26T11:41	endpoint_catalog	t_list_eat_0	business_listings/search	0.03	0.03000	0.00000	ok offset 0
+2026-12-26T11:41	endpoint_catalog	t_list_stay_1	business_listings/search	0.03	0.03000	0.00000	ok offset 2435
+2026-12-26T11:41	endpoint_catalog	t_list_stay_2	business_listings/search	0.03	0.03000	0.00000	ok offset 4870
+2026-12-26T11:41	endpoint_catalog	t_list_exp_0	business_listings/search	0.03	0.03000	0.00000	ok offset 0
+2026-12-26T11:41	endpoint_catalog	t_list_stay_3	business_listings/search	0.03	0.03000	0.00000	ok offset 7305
+2026-12-26T11:41	endpoint_catalog	t_list_buy_1	business_listings/search	0.03	0.03000	0.00000	ok offset 2500
+2026-12-26T11:41	endpoint_catalog	t_list_eat_1	business_listings/search	0.03	0.03000	0.00000	ok offset 2500
+2026-12-26T11:41	endpoint_catalog	t_list_exp_2	business_listings/search	0.03	0.03000	0.00000	ok offset 522
+2026-12-26T11:41	endpoint_catalog	t_list_exp_1	business_listings/search	0.03	0.03000	0.00000	ok offset 261
+2026-12-26T11:41	endpoint_catalog	t_list_exp_3	business_listings/search	0.03	0.03000	0.00000	ok offset 783
+2026-12-26T11:41	endpoint_catalog	t_list_buy_2	business_listings/search	0.03	0.03000	0.00000	ok offset 5000
+2026-12-26T11:41	endpoint_catalog	t_list_buy_3	business_listings/search	0.03	0.03000	0.00000	ok offset 7500
+2026-12-26T11:41	endpoint_catalog	t_list_eat_2	business_listings/search	0.03	0.03000	0.00000	ok offset 5000
+2026-12-26T11:41	endpoint_catalog	t_list_eat_3	business_listings/search	0.03	0.03000	0.00000	ok offset 7500
+2026-12-26T11:42	endpoint_catalog	t_sites	on_page/instant_pages+raw_html	0.00120	0.00120	0.00000	8ページ urls_top.json
+2026-12-26T11:44	endpoint_catalog	t_sites	on_page/instant_pages+raw_html	0.07305	0.07260	-0.00045	484ページ urls_top.json
+2026-12-26T11:45	endpoint_catalog	t_sites	on_page/instant_pages+raw_html	0.01800	0.01800	0.00000	120ページ urls_en.json
+2026-12-26T11:45	endpoint_catalog	t_sites	on_page/instant_pages+raw_html	0.00855	0.00855	0.00000	57ページ urls_retry.json
