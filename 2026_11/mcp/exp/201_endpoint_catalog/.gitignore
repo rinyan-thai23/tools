@@ -1,3 +1,4 @@
 data/run_state.json
 data/_local_raw/
 data/summary.json
+data/run_state_*.json
