@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>地図の入口しらべ</title>
+<meta name="claude:search" content="外国人のお客さんがGoogleマップから店にたどり着けるかを、全国700店の見本などで調べた読み物サイト。記事3本、お店の自己診断、英語の案内文をつくる道具が入っている。朱色の商店街の絵が目印。インバウンド対策、MEO、多言語対応のチェックリストとしても使える。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="外国人のお客さんは、地図からあなたの店に入れますか？ 全国700店の見本でしらべました。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1c1513);--ink:light-dark(#241a17,#f6ebe6);--sub:light-dark(#6a5a54,#bfaea7);--red:#c93a22;--bar:light-dark(#c93a22,#e8573c);--soft:light-dark(#f8e9e3,#2d211d);--line:light-dark(#dfcec7,#4a3a34);--lit:#ffe58a;--link:light-dark(#a82c17,#ff9a83)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;line-break:strict}
+h1,h2,h3{font-family:"Dela Gothic One","Hiragino Sans",sans-serif;font-weight:400;line-height:1.35;margin:0;text-wrap:balance;word-break:auto-phrase}
+a{color:var(--link)}p{margin:0 0 1.2em}
+.w{max-width:1120px;margin:auto;padding-inline:max(16px,4vw)}
+header{background:var(--red);color:#fff}header .w{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;padding-block:10px}
+header a{color:#fff;text-decoration:none;min-height:44px;display:flex;align-items:center;font-weight:700;font-size:15px}
+header a.logo{font:400 18px "Dela Gothic One",sans-serif;margin-right:auto}header nav{display:flex;gap:18px}header a:hover,header a[aria-current]{text-decoration:underline;text-underline-offset:6px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}header :focus-visible,.hero :focus-visible{outline-color:#fff}
+.hero{background:var(--red);color:#fff;overflow:hidden}.hero h1{font-size:clamp(32px,5.2vw,52px);line-height:1.25;padding-top:clamp(20px,4vw,48px)}
+.hero p{max-width:34em;margin:14px 0 18px}.hero .btn{margin-bottom:28px}.hero svg{display:block;width:100%;height:auto}
+.btn,button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 22px;border:0;border-radius:6px;background:var(--red);color:#fff;font:700 16px/1.4 "Zen Kaku Gothic New",sans-serif;text-decoration:none;cursor:pointer}
+.hero .btn{background:#fff;color:#a82c17}.btn:hover,button:hover{filter:brightness(1.08)}
+section{padding-block:clamp(32px,5vw,64px)}h2{font-size:clamp(23px,3vw,30px);margin-bottom:.8em}
+.list a{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:4px 28px;align-items:center;padding:24px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
+.list a:last-child{border-bottom:1px solid var(--line)}.list b{font:400 40px/1.1 "Dela Gothic One",sans-serif;color:var(--bar)}.list b small{font-size:20px}.list h3{font-size:clamp(19px,2.4vw,24px)}.list span{color:var(--sub);font-size:15px}.list a:hover h3{text-decoration:underline;text-underline-offset:5px}
+.two h3{margin-bottom:.4em}.soft{background:var(--soft)}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px}
+article{max-width:38em;margin:auto;padding:clamp(28px,5vw,60px) 16px}article h1{font-size:clamp(29px,4.6vw,42px);margin-bottom:.8em}article h2{font-size:clamp(21px,3vw,26px);margin:2em 0 .8em}
+.big{font-size:1.18em;font-weight:700}
+figure{margin:2em 0;padding:22px;background:var(--soft);border-radius:8px}figcaption{font-weight:700;line-height:1.5;margin-bottom:16px}
+.r{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:4px 12px;align-items:center;font-size:15px;line-height:1.4;padding:6px 0}.t{display:flex;align-items:center;gap:8px}.t i{height:20px;background:var(--bar);border-radius:0 4px 4px 0;flex:none}.t b{white-space:nowrap}
+.r:hover i{filter:brightness(1.15)}.note{font-size:14px;line-height:1.7;color:var(--sub);border-top:1px solid var(--line);padding-top:18px;margin-top:2.4em}
+ol li,ul li{margin-bottom:.7em}
+.next{display:block;margin-top:2em;padding:22px;background:var(--red);color:#fff;border-radius:8px;text-decoration:none;font-weight:700}.next small{display:block;font-weight:400;font-size:14px}
+fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:18px 0}legend{float:left;width:100%;font-weight:700;line-height:1.5;margin-bottom:10px}.op{clear:both;display:flex;flex-wrap:wrap;gap:8px}
+.op label{display:flex;align-items:center;gap:8px;min-height:46px;padding:6px 16px;border:1px solid var(--line);border-radius:6px;cursor:pointer;background:var(--bg)}.op label:has(:checked){border-color:var(--bar);box-shadow:inset 0 0 0 1px var(--bar);font-weight:700}.op input{accent-color:var(--bar);width:18px;height:18px;margin:0}
+.res{background:var(--soft);border-radius:8px;padding:24px;margin-top:20px}.res h3{font-size:22px;margin-bottom:.6em}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}.f label{font-size:14px;font-weight:700}.f input,.f select{display:block;width:100%;min-height:46px;margin-top:4px;padding:8px 12px;border:1px solid var(--sub);border-radius:6px;background:var(--bg);color:var(--ink);font:16px "Zen Kaku Gothic New",sans-serif}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.7 "Zen Kaku Gothic New",sans-serif;margin:0 0 18px}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:14px;padding-block:28px}
+[hidden]{display:none!important}
+@media(max-width:560px){header a.logo{width:100%}.list a{grid-template-columns:1fr}.r{grid-template-columns:1fr}figure{padding:18px 16px}header nav{gap:16px}}
+</style></head><body>
+<header><div class="w"><a class="logo" href="#top">地図の入口しらべ</a><nav aria-label="メニュー"><a href="#articles">記事</a><a href="#check">自己診断</a><a href="#english">英語の案内文</a></nav></div></header>
+<main>
+<div data-v="top">
+ <div class="hero"><div class="w"><h1>外国人のお客さんは、<br>地図からあなたの店に入れますか？</h1>
+ <p>全国の旅館・ラーメン店・着物レンタル・土産店、700店の見本でしらべました。英語のページまでたどり着けたのは、およそ7店に1店でした。</p><a class="btn" href="#check">1分で自分の店をしらべる</a></div>
+ <svg id="street" viewBox="0 0 1200 330" role="img" aria-label="商店街に7軒の店が並び、1軒だけ明かりがついて戸が開いている絵"></svg></div>
+ <section class="w list" id="al"><h2>しらべたこと</h2>
+ <a href="#ramen"><b>7<small>店</small></b><div><h3>日本語では人気店。英語で探すと、地図から消えていた。</h3><span>5都市のラーメン店、のべ50店で実験</span></div></a>
+ <a href="#link"><b>4<small>店</small></b><div><h3>地図のリンクを押したら、知らないサイトに飛んだ。</h3><span>店の「入口」が、別の場所につながっていた話</span></div></a>
+ <a href="#seven"><b>14<small>%</small></b><div><h3>英語のページまで行ける店は、7店に1店だった。</h3><span>4つの業種をくらべたら、差は約5倍</span></div></a></section>
+ <section class="soft"><div class="w two"><div><h2>店のための道具</h2><p>読むだけで終わらないように、その場で使えるものを2つ置きました。入力した内容は、どこにも送られません。</p></div>
+ <div><h3>自己診断</h3><p>6つの質問で、お客さんがどこで止まるかが分かります。</p><a href="#check">診断をはじめる</a></div><div><h3>英語の案内文</h3><p>場所・値段・支払い方法を選ぶと、英語の案内ができます。</p><a href="#english">案内文をつくる</a></div></div></section>
+</div>
+
+<article data-v="ramen" hidden><h1>日本語では人気店。英語で探すと、地図から消えていた。</h1>
+<p>あなたの店を、<b>英語で</b>探したことはありますか？</p><p>日本語なら、地図の上のほうに出てくる。だから安心。そう思っていませんか。</p><p>試しに、5つの街でラーメン屋さんを探してみました。同じ場所で、日本語と英語、両方で。</p><p>結果は、まるで<b>別の街の地図</b>でした。</p>
+<h2>50店のうち7店が、消えた</h2><p>札幌・浅草・金沢・京都・福岡で、日本語の「ラーメン」で上位10店を書き出しました。のべ50店です。</p><p>次に、英語の画面で「ramen」と探しました。すると<b>7店が、100番目まで見ても出てきません</b>。</p><p>「たまたまでは？」と思いますよね。もう一度やりました。消えたのは、同じ7店でした。</p>
+<figure><figcaption>上位10店のうち、何店が同じだったか（5都市の平均）</figcaption><div class="bars" data-b='[["日本語を2回",9.2,"9.2店"],["英語を2回",9.4,"9.4店"],["日本語と英語",6.0,"6.0店"]]' data-m="10"></div></figure>
+<h2>渡されている案内板が、違う</h2><p>駅前に、観光案内板が2枚あるとします。1枚は日本語、もう1枚は英語。ふつうは、同じ店が載っていると思います。</p><p>でも実際は、10店のうち4店ほどが入れ替わっていました。英語でだけ上位に入った店には、ハラル対応（イスラム教の人が食べやすい料理）の店が何軒もありました。</p><p>店の前を通る外国人は、あなたと<b>違う案内板</b>を見ているかもしれません。</p>
+<h2>なぜ消えたのか</h2><p>正直に言うと、まだ分かりません。</p><p>地図にホームページをのせている店も、消えていました。口コミは少なめの店が多かったのですが、500件を超えていても消えた店があります。「これをやれば必ず出ます」とは言えません。</p><p>でも、<b>いま出ているかどうか</b>は、今日わかります。スマホの表示を英語にして、自分の業種を英語で探してみてください。</p>
+<a class="next" href="#link"><small>次に読む</small>地図のリンクを押したら、知らないサイトに飛んだ。</a>
+<p class="note">しらべ方：2026年12月、5都市の中心部1か所ずつで、Googleマップを日本語と英語で検索（上位100件・各2回）。ラーメン店だけの結果で、全国や他の業種に当てはまるとは限りません。場所や人によって結果は変わります。</p></article>
+
+<article data-v="link" hidden><h1>地図のリンクを押したら、知らないサイトに飛んだ。</h1>
+<p>Googleマップで、あるラーメン屋さんを見つけました。ホームページへのリンクもあります。</p><p>調べてみると、その行き先は、<b>店とは関係のなさそうな海外のサイト</b>でした。</p><p class="big">店の人は、気づいているのでしょうか。</p>
+<h2>同じことが、4店で起きていた</h2><p>全国の旅館・ラーメン店・着物レンタル・土産店、営業中の700店を見本に、地図のリンクの行き先をしらべました。</p><p>自分のサイトにつないでいる497店のうち、4店が、店と関係のなさそうなサイトに飛ぶようになっていました。ラーメン店が3店、着物レンタルが1店です。ラーメン店の3店は、行き先が同じ海外サイトでした。</p><p>数は、とても少ないです。でも、もし自分の店だったら？</p><p>店の看板の矢印が、いつのまにか<b>知らない人の家を指していた</b>。そんな状態です。</p><p>原因は、まだ確かめられていません。昔のホームページの住所（ドメイン）を手放したあと、別の人の手に渡った、という可能性があります。</p>
+<h2>もっと多いのは「入口がない」店</h2><p>もう1つ数えたのが、リンクそのものがない店です。</p>
+<figure><figcaption>地図にホームページへのリンクがない店（営業中の店のうち）</figcaption><div class="bars" data-b='[["旅館",23.6,"24%"],["ラーメン店",23.3,"23%"],["土産店",21.1,"21%"],["着物レンタル",7.3,"7%"]]' data-m="30"></div></figure>
+<p>全体では19%。およそ<b>5店に1店</b>です。地図で見つけてもらえても、その先がありません。</p><p>SNSや予約サイトにつないでいる店も10%ありました。これは悪いことではありません。何もないより、ずっと親切です。</p>
+<h2>今日できる、3つの確認</h2><ol><li><b>自分の店のリンクを、スマホで押す。</b>知らないサイトが開いたら、何も入力せずにすぐ閉じてください。</li><li><b>違っていたら、直す。</b>Googleビジネスプロフィールの編集画面に、ウェブサイトの欄があります。</li><li><b>ホームページがなければ、よく更新しているSNSや予約ページをのせる。</b>それも立派な入口です。</li></ol>
+<p>昔つくって放ってあるホームページがある人は、その住所の契約が切れていないかも見ておくと安心です。</p>
+<a class="next" href="#seven"><small>次に読む</small>英語のページまで行ける店は、7店に1店だった。</a>
+<p class="note">しらべ方：2026年12月、4業種を全国42〜46都道府県から200店ずつ取り、閉店・休業中などを除いた700店を集計。完全な無作為の見本ではないので、全国の正確な割合ではありません。店への迷惑を避けるため、店名と行き先は出していません。</p></article>
+
+<article data-v="seven" hidden><h1>英語のページまで行ける店は、7店に1店だった。</h1>
+<p>外国人のお客さんが、地図であなたの店を見つけました。</p><p>写真を見て、「ここ、いいな」と思う。ホームページを押す。</p><p class="big">全部、日本語でした。</p><p>そっと閉じて、となりの店を見る。もしかしたら今日も、どこかで起きています。</p>
+<h2>700人が歩くと、96人しか着かない</h2><p>営業中の700店を見本に、地図から英語のページまで行けるかをしらべました。700店を、道を歩く700人だと思って見てください。</p>
+<figure><figcaption>地図から英語のページまで、何店が残ったか</figcaption><div class="bars" data-b='[["地図にある",700,"700店"],["リンクがある",569,"569店"],["自分のサイトがある",497,"497店"],["英語のページがある",96,"96店"]]' data-m="700"></div></figure>
+<p>一番大きく減るのは、最後の1歩です。ホームページはある。でも、英語がない。</p>
+<h2>同じ日本でも、業種で約5倍ちがう</h2>
+<figure><figcaption>英語のページまで行ける店（営業中の全店のうち）</figcaption><div class="bars" data-b='[["着物レンタル",20.8,"21%"],["旅館",18.5,"19%"],["土産店",10.3,"10%"],["ラーメン店",4.4,"4%"]]' data-m="26"></div></figure>
+<p>先を行くのは、着物レンタルと旅館。どちらも、外国人のお客さんを思いうかべやすい商売です。</p><p>ラーメン店は、23店に1店ほど。英語のページまで行ける店は、ほとんどありませんでした。</p><p>見方を変えると、<b>英語の案内が1枚あるだけで、目立てる</b>かもしれません。</p>
+<h2>全部を訳さなくていい</h2><p>店の歴史も、店長のあいさつも、あとで大丈夫。先に知りたいのは、たぶんこの6つです。</p><ul><li>何の店か</li><li>どこにあるか</li><li>いつ開いているか</li><li>いくらか</li><li>予約はいるか</li><li>カードは使えるか</li></ul><p>ドアに「OPEN」の札をかけるようなものです。長い説明より、まず<b>入っていいと分かること</b>。</p><p>この6つを入れると英語の文になる道具を、用意しました。</p><p><a class="btn" href="#english">英語の案内文をつくる</a></p>
+<a class="next" href="#check"><small>次にやってみる</small>6つの質問で、自分の店をしらべる</a>
+<p class="note">しらべ方：「地図の入口しらべ」の700店調査（2026年12月）。「English」などの案内をたどり、中身が英語かを確かめました。自動翻訳だけの店と、観光協会など店以外の英語ページは数えていません。機械で読めなかったサイトが61あり、見落としもありえるので、「少なくとも」の数です。英語の質や、英語で予約できるかはしらべていません。</p></article>
+
+<article data-v="check" hidden><h1>お客さんは、どこで止まる？</h1><p>スマホで自分の店をGoogleマップに出して、答えてください。上から順に、お客さんが歩く道になっています。</p><form id="q"></form><div class="res" id="res" aria-live="polite"></div></article>
+
+<article data-v="english" hidden><h1>英語の案内文をつくる</h1><p>あなたの店に合わせて書きかえてください。下の英語が、すぐに変わります。最初に入っているのは見本です。</p>
+<form id="en" class="f"><label>店の名前（ローマ字）<input id="e-name" value="Hinata Ramen"></label><label>何の店<select id="e-type"></select></label><label>近くの駅（ローマ字）<input id="e-st" value="Asakusa"></label><label>駅から歩いて何分<input id="e-min" type="number" min="1" max="90" value="5"></label><label>開く時間<input id="e-op" type="time" value="11:00"></label><label>閉まる時間<input id="e-cl" type="time" value="21:00"></label><label>休みの日<select id="e-off"></select></label><label>いくらから（円）<input id="e-yen" type="number" min="0" step="100" value="900"></label><label>予約<select id="e-res"><option value="0">いらない</option><option value="1">したほうがよい</option><option value="2">かならず必要</option></select></label><label>支払い<select id="e-pay"><option value="0">現金だけ</option><option value="1">現金とカード</option><option value="2">カードなど、現金以外だけ</option></select></label></form>
+<div class="res"><pre id="e-out" lang="en"></pre><button type="button" id="e-copy">英語をコピー</button></div>
+<p class="note">決まった形の文に当てはめています。のせる前に、時間・値段・休みの日が正しいか確かめてください。英語が分かる人に一度見てもらうと、より安心です。</p></article>
+</main>
+<footer><div class="w">地図の入口しらべ　2026年12月の調査。数字は見本の集計で、全国の正確な割合ではありません。</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+// 商店街の絵
+const N=[['宿','#355c7d'],['茶','#5b4a3f'],['麺','#23405a'],['飯','#6b3f3a'],['着物','#4a3b63'],['土産','#3f5148'],['湯','#2f4858']];let g='<rect width="1200" height="330" fill="#a82c17"/><path d="M0 150L90 110 200 140 330 90 470 135 610 95 760 140 900 100 1040 138 1200 105V330H0Z" fill="#8f2412"/>';
+N.forEach(([t,c],i)=>{const x=14+i*169,o=i==4,h=[212,196,222,204,216,198,210][i],y=300-h;
+g+=`<g><rect x="${x}" y="${y}" width="158" height="${h}" fill="${o?'#f3d9a8':'#d9c3b4'}"/><rect x="${x+112}" y="${y}" width="46" height="${h}" fill="#000" opacity=".1"/><path d="M${x-8} ${y}L${x+14} ${y-26}H${x+144}L${x+166} ${y}Z" fill="#3a2a26"/><path d="M${x-8} ${y}h174v7H${x-8}z" fill="#241a17"/>
+<rect x="${x+20}" y="${y+20}" width="118" height="40" rx="3" fill="${o?'#fff':'#b59d8f'}"/><text x="${x+79}" y="${y+49}" text-anchor="middle" font-family="Dela Gothic One,sans-serif" font-size="26" fill="${o?'#c93a22':'#5c4a43'}">${t}</text>`;
+if(o)g+=`<rect x="${x+20}" y="${y+76}" width="118" height="${h-76}" fill="#ffe58a"/><path d="M${x+20} 300l-26 30h170l-26-30z" fill="#ffe58a" opacity=".55"/><rect x="${x+20}" y="${y+106}" width="16" height="${h-106}" fill="#7a4a2b"/><path d="M${x+62} 300v-42q0-14 17-14t17 14v42z" fill="#5b3420"/><circle cx="${x+79}" cy="${y+137}" r="13" fill="#5b3420"/>${[0,1,2,3].map(k=>`<path d="M${x+20+k*29.5} ${y+72}h27.5v34q-14 5-27.5 0z" fill="${c}"/>`).join('')}<circle cx="${x+148}" cy="${y+88}" r="13" fill="#fff"/><path d="M${x+148} ${y+62}v13" stroke="#241a17" stroke-width="2"/>`;
+else{g+=`<rect x="${x+20}" y="${y+76}" width="118" height="${h-76}" fill="#8b766b"/>`;for(let k=y+86;k<298;k+=12)g+=`<path d="M${x+20} ${k}h118" stroke="#6d5a51" stroke-width="2"/>`;g+=`<rect x="${x+72}" y="286" width="14" height="5" fill="#d9c3b4"/>`}
+g+='</g>'});$('street').innerHTML=g+'<rect y="300" width="1200" height="30" fill="#241a17" opacity=".55"/>';
+document.querySelectorAll('.bars').forEach(e=>{const m=+e.dataset.m;e.innerHTML=JSON.parse(e.dataset.b).map(([l,v,t])=>`<div class="r" title="${l}：${t}"><span>${l}</span><span class="t"><i style="width:calc((100% - 5em)*${v/m})"></i><b>${t}</b></span></div>`).join('')});
+// 画面の切りかえ
+const vs=[...document.querySelectorAll('[data-v]')],go=()=>{const h=location.hash.slice(1),v=vs.some(e=>e.dataset.v==h)?h:'top';vs.forEach(e=>e.hidden=e.dataset.v!=v);document.querySelectorAll('header nav a').forEach(a=>{const on=a.hash=='#'+h||(a.hash=='#articles'&&['ramen','link','seven'].includes(h));on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});if(h=='articles')$('al').scrollIntoView();else scrollTo(0,0)};
+addEventListener('hashchange',go);go();
+const copy=async(b,t)=>{const o=b.dataset.o||(b.dataset.o=b.textContent);try{await navigator.clipboard.writeText(t);b.textContent='コピーしました'}catch{b.textContent='コピーできませんでした。文字を選んでコピーしてください'}setTimeout(()=>b.textContent=o,2500)};
+// 自己診断
+const Q=[['スマホを英語にして業種名で探すと、店が出る','英語で探しても、店が見つからない','まず店の情報をそろえます。業種・営業時間・写真が今のものか確かめてください。それで必ず出るとは限りませんが、土台になります。'],
+['地図に、ホームページなどのリンクがある','店の先を見る入口がない','Googleビジネスプロフィールのウェブサイト欄に、ホームページかSNSか予約ページをのせてください。'],
+['リンクを押すと、自分の店のページが開く','入口が、別の場所につながっている','すぐに正しい住所に直してください。知らないサイトが開いた時は、何も入力せずに閉じてください。'],
+['開いたページに、英語の案内がある','入口まで来て、読めずに帰る','1枚で十分です。このサイトの「英語の案内文」でつくって、のせてみてください。'],
+['値段・場所・休みの日が、英語で分かる','店は分かるのに、決め手がない','この3つだけ先に足してください。長い紹介文は、あとで大丈夫です。'],
+['日本語が読めなくても、予約や来店の方法が分かる','行きたいのに、進み方が分からない','「予約はいりません」の1文だけでも助かります。予約がいる店は、英語で受けられる方法を1つ決めて書いてください。']];
+$('q').innerHTML=Q.map((q,i)=>`<fieldset><legend>${q[0]}</legend><div class="op">${['はい','いいえ','分からない'].map((t,k)=>`<label><input type="radio" name="q${i}" id="q${i}-${k}" value="${k}">${t}</label>`).join('')}</div></fieldset>`).join('')+'<div class="f"><label>業種<input id="c-biz" placeholder="例：カフェ"></label><label>地域<input id="c-area" placeholder="例：松山市"></label></div>';
+const ans=()=>Q.map((_,i)=>document.querySelector(`[name=q${i}]:checked`)?.value);
+const text=()=>'業種：'+($('c-biz').value||'未入力')+'\n地域：'+($('c-area').value||'未入力')+'\n'+ans().map((a,i)=>Q[i][0]+'：'+(a==null?'未回答':['はい','いいえ','分からない'][a])).join('\n');
+const show=()=>{const a=ans(),left=a.filter(x=>x==null).length,s=a.findIndex(x=>x=='1'),u=a.findIndex(x=>x=='2');let h;
+if(left==6)h='<h3>答えると、ここに結果が出ます</h3><p>途中でも、止まる場所が見つかれば表示します。</p>';
+else if(s>=0)h=`<h3>${Q[s][1]}</h3><p>${Q[s][2]}</p>`+(a.filter(x=>x=='1').length>1?`<p>ほかにも${a.filter(x=>x=='1').length-1}か所あります。手前から直すと、むだがありません。</p>`:'');
+else if(left)h=`<h3>ここまでは順調です</h3><p>あと${left}問です。</p>`;
+else if(u>=0)h=`<h3>まず、これを確かめてください</h3><p>${Q[u][0]}。ここが分かると、次にやることが決まります。</p>`;
+else h='<h3>入口は、最後まで開いています</h3><p>とてもよい状態です。季節の営業時間や値段が変わった時に、英語のほうも直すのを忘れないでください。</p>';
+$('res').innerHTML=h+(left<6?'<button type="button" id="c-copy">結果をコピー</button>':'')};
+$('q').addEventListener('input',show);$('q').addEventListener('submit',e=>e.preventDefault());$('res').addEventListener('click',e=>{if(e.target.id=='c-copy')copy(e.target,text())});show();
+// 英語の案内文
+const T=[['ラーメン店','a ramen restaurant','Ramen starts at'],['レストラン・食堂','a restaurant','Meals start at'],['居酒屋','an izakaya (Japanese-style pub)','Dishes start at'],['カフェ','a cafe','Drinks start at'],['旅館','a ryokan (traditional Japanese inn)','Rooms start at'],['着物レンタル','a kimono rental shop','Plans start at'],['土産店','a souvenir shop','Items start at'],['体験教室','a hands-on workshop','Classes start at']],O=[['なし',''],...[['月','Mondays'],['火','Tuesdays'],['水','Wednesdays'],['木','Thursdays'],['金','Fridays'],['土','Saturdays'],['日','Sundays']].map(([a,b])=>[a+'曜日',b]),['決まっていない','x']];
+$('e-type').innerHTML=T.map((t,i)=>`<option value="${i}">${t[0]}</option>`).join('');$('e-off').innerHTML=O.map((t,i)=>`<option value="${i}"${i==3?' selected':''}>${t[0]}</option>`).join('');
+const tm=v=>{if(!v)return'';let[h,m]=v.split(':').map(Number);return(h%12||12)+':'+String(m).padStart(2,'0')+(h<12?' a.m.':' p.m.')};
+const make=()=>{const v=i=>$('e-'+i).value.trim(),t=T[+v('type')],inn=v('type')=='4',o=O[+v('off')][1],L=[],m=+v('min'),op=tm(v('op')),cl=tm(v('cl'));
+L.push(`Welcome to ${v('name')||'our shop'}!`,`We are ${t[1]}${v('st')&&m?`, about a ${m}-minute walk from ${v('st')} Station`:v('st')?` near ${v('st')} Station`:''}.`);
+if(op&&cl)L.push(`${inn?'Front desk hours':'Hours'}: ${op} to ${cl}`);L.push(o=='x'?'Closing days vary. Please check before you visit.':o?`Closed on ${o}`:'Open every day');
+if(+v('yen')>0)L.push(`${t[2]} ${(+v('yen')).toLocaleString('en-US')} yen${inn?' per night':''}.`);
+L.push(['No reservation needed. Just walk in!','We recommend making a reservation.','Reservations are required.'][+v('res')],['Cash only (Japanese yen).','We accept cash and credit cards.','Cashless payment only. We do not accept cash.'][+v('pay')]);return L.join('\n')};
+const draw=()=>$('e-out').textContent=make();$('en').addEventListener('input',draw);$('en').addEventListener('submit',e=>e.preventDefault());$('e-copy').onclick=e=>copy(e.target,make());draw();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
