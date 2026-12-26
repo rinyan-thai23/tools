@@ -53,3 +53,4 @@
 - 000 の調査レポート：https://lab.byokkit.com/c/000/report/ （LPではなく簡易コンサルの見本）
 - 009・010・012 は構想のみ（ページなし）
 | 600 | 「Xが面倒」キーワード調査（246語・狙い目79語・TSV） | 見本完了 | https://lab.byokkit.com/c/600/ | レポート https://lab.byokkit.com/c/600/report/ ・TSV https://lab.byokkit.com/c/600/report/mendou_keywords.tsv |
+| 201 | データ図鑑／地図の入口しらべ（インバウンド向け事業者・全国） | 見本完了 | https://lab.byokkit.com/c/201/ | ページ https://lab.byokkit.com/c/201/report/ ・動画台本 https://lab.byokkit.com/c/201/report/video/ ・テーマ一覧 https://lab.byokkit.com/c/201/report/themes/ |
